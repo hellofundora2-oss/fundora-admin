@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-hkGpaALj3gOrGzgVo8rji4zsPd0UD09k5z78O5SyiMA='; style-src 'sha256-hZtgnLVgptVm8kfC1QuxdBs9wEDVJ0CMBwLI06z/l9E='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-4m2vrEH69w2cWRyqe3BStCXsthWWzfchvdp7WQ71U5c='; style-src 'sha256-rzNV4Uy0XAFUI5j4eOvKmTbgMxKRoE0hUavUnzLTWrU='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://hellofundora2-oss.github.io/fundoraai/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="color-scheme" content="dark light">
+<meta name="fundora-admin-version" content="2026-12-27.2215">
 <title>Fundora admin</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE4NyAxNTkgOTAwIDkwMCIgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJmZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMjg4IiB4Mj0iMCIgeTI9IjkzMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDA4NjhjIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiMwMDc1N2EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMDU1NTciLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSIxODciIHk9IjE1OSIgd2lkdGg9IjkwMCIgaGVpZ2h0PSI5MDAiIHJ4PSIyMDAiIGZpbGw9IiNmZmYiLz48cGF0aCBmaWxsPSJ1cmwoI2ZnKSIgZD0iTTI4NCA3MDcgMzk2IDYwN1Y5MzBIMjg0WiBNNDM4IDU2MiA1NTAgNDYxVjkzMEg0MzhaIE01OTIgMzkwIDY5NCAyODhIOTkxTDkyMSA0MDFINzA0VjUyMkg4ODRMODE2IDYzNEg3MDRWOTMwSDU5MloiLz48L3N2Zz4=">
 <script>if(window.top!==window.self)document.documentElement.style.display='none';try{if(localStorage.getItem('fdadm:theme')==='light')document.documentElement.dataset.fnd='light'}catch(e){}</script>
@@ -14,69 +15,154 @@
 :root{--k-tr:#6E9BC9;--k-ed:#8B93DC}:root[data-fnd=light]{--k-tr:#183B56;--k-ed:#5B6B85}
 :root{color-scheme:dark;--bg:#0B1424;--ink:#E6EDF5;--soft:#9FB0C4;--line:#22324B;--card:#132036;--coral:#16A085;--hero:#101D32;--lime:#16A085;--plum:#183B56;--onplum:#FFFFFF;--tint:#10302C;--good:#22A06B;--warn:#F4B544;--bad:#E45B64;--mint:#2ED3A8;--amb:#F4B544;--ok:#3DD68C;--no:#FF7A83;--field:#0F1A2D;--head:#0E1829;--sel:#1C2C45;--edge:#2C4366;--cell:#1B2A42;--h1:#14494D;--h2:#13756C;--h3:#18A184;--h4:#5DF0C8;--note:#0F2A2A;--hi:rgba(255,255,255,.07);--sh:0 14px 30px -18px rgba(0,0,0,.6)}
 :root[data-fnd=light]{color-scheme:only light!important;--bg:#EDF3F5;--ink:#10212E;--soft:#4A5F6E;--line:#CFDCE1;--card:#FFFFFF;--coral:#0B7F69;--hero:#E3EDF0;--plum:#2B6A8C;--tint:#DDF3EC;--good:#17805A;--warn:#A86A00;--bad:#C93A45;--mint:#0A7560;--amb:#8A5800;--ok:#17704F;--no:#B92F3A;--field:#F7FAFB;--head:#FFFFFF;--sel:#DCEBEE;--edge:#B9CBD2;--cell:#E4ECEF;--h1:#C6E9DF;--h2:#86CFBC;--h3:#3BA78F;--h4:#0B6B58;--note:#DFF2EE;--hi:rgba(255,255,255,.9);--sh:0 14px 28px -20px rgba(16,50,66,.35)}
+:root{--c-far:#13243B;--c-a:#1E3350;--c-b:#18383F;--c-c:#263D60;--c-w:#0C1728;--c-l:#FFCF70;--c-road:#0A1322;--c-ln:#30486B;--c-tr:#17513F;--c-dk:#0A1220;--c-sk:#DCE8F4;--c-ck:#E6EEF7;--c-fl:#F4B544}
+:root[data-fnd=light]{--c-far:#D2E1E6;--c-a:#94B3C1;--c-b:#83B4AD;--c-c:#A8BECC;--c-w:#DFEAEE;--c-l:#F5A623;--c-road:#BFD0D8;--c-ln:#7F9BA9;--c-tr:#569F88;--c-dk:#4E6775;--c-sk:#F7B733;--c-ck:#FFFFFF;--c-fl:#F0A020}
+:root:not([data-fnd=light]) .icb .mn,:root[data-fnd=light] .icb .sn{display:none}
 *,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%}html,body{margin:0;overflow-x:clip}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.5 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;min-height:100dvh}
-h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0;overflow-wrap:anywhere}h1{font-size:clamp(26px,3vw,34px)}h2{font-size:20px}p{margin:0}
-a{color:var(--mint);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}html,body{margin:0;overflow-x:clip}
+body{color:var(--ink);font:400 16px/1.5 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;min-height:100dvh;position:relative;isolation:isolate;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0;overflow-wrap:anywhere}h1{font-size:clamp(26px,3vw,36px)}h2{font-size:20px}h3{font-size:17px}p{margin:0}em{font-style:normal}
+a{color:var(--mint);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button{cursor:pointer}label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
 :focus-visible{outline:2px solid var(--mint);outline-offset:2px}main:focus{outline:0}
 .soft{color:var(--soft)}.small{font-size:14px;color:var(--soft)}.err{color:var(--no)}.err:empty{display:none}
-/* log in */
-.lg{min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px;text-align:center}.lg svg{width:74px;height:auto}.lg p{max-width:36ch;text-wrap:balance}.lg h1{font-size:30px}
-.gbt{min-height:50px;width:min(330px,100%);padding:0 24px;border-radius:999px;border:1px solid #747775;background:#fff;color:#1f1f1f;font-size:17px;font-weight:600}.gbt:disabled{opacity:.6;cursor:default}
+#bg-a,#bg-d{pointer-events:none;display:block;width:100%}#bg-a{position:absolute;left:0;top:0;height:620px;z-index:-1}#bg-d{position:fixed;inset:0;height:100%;z-index:-1;-webkit-mask-image:linear-gradient(#000 25%,rgba(0,0,0,.3));mask-image:linear-gradient(#000 25%,rgba(0,0,0,.3))}
+/* the opening: bar, bar, F, then the whole name */
+#intro{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 50%,#1d4258 0,#102639 42%,#0A1424 80%);cursor:pointer;animation:inOut .5s ease-in 4.3s both}#intro svg{width:min(86vw,860px);height:auto;overflow:visible}
+#intro .mk{transform-box:fill-box;transform-origin:center;animation:inMove .75s cubic-bezier(.6,0,.2,1) 1.95s both}#intro .i{animation:inUp .5s cubic-bezier(.2,.75,.25,1) .2s both}#intro .i2{animation-delay:.65s}#intro .i3{animation-delay:1.1s;animation-duration:.65s}
+#intro .l{animation:inLet .45s cubic-bezier(.2,.75,.25,1) both}#intro .l1{animation-delay:2.55s}#intro .l2{animation-delay:2.66s}#intro .l3{animation-delay:2.77s}#intro .l4{animation-delay:2.88s}#intro .l5{animation-delay:2.99s}#intro .l6{animation-delay:3.1s}
+#intro.fast{animation:inOut .25s ease-in .75s both}#intro.fast svg *{animation-duration:.4s!important;animation-delay:0s!important}
+@keyframes inUp{from{clip-path:inset(100% 0 0 0);transform:translateY(60px)}to{clip-path:inset(0);transform:none}}@keyframes inMove{from{transform:translateX(1009px) scale(1.7)}to{transform:none}}@keyframes inLet{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:none}}@keyframes inOut{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden}}
+/* log in: the city sleeps below. With every lock that opens, more windows light up */
+.lg{--b:calc(max(0px,(100vw - 1320px)/2) + max(3vw,16px));max-width:1320px;min-height:100dvh;margin:0 auto;padding:clamp(20px,4vh,44px) max(3vw,16px) 0;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:clamp(28px,5vw,80px)}#login{overflow-x:clip}
+.lgc{align-self:center;margin-bottom:clamp(20px,4vh,44px);display:grid;gap:16px;justify-items:center;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,2.6vw,34px);box-shadow:inset 0 1px 0 var(--hi),var(--sh)}
+.lgv{display:grid;grid-template-rows:1fr auto;gap:20px;min-width:0}.lgv h2{font-size:clamp(34px,4.8vw,64px);line-height:1.04;letter-spacing:-.03em;margin-top:clamp(10px,7vh,80px);max-width:9.5em;text-wrap:balance}.lgv .cty{margin-right:calc(var(--b)*-1);pointer-events:none}
+@media(min-width:901px){.lgv .cty svg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px);mask-image:linear-gradient(90deg,transparent,#000 70px)}}
+@media(max-width:900px){.lg{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto;gap:0;padding-top:20px}.lgc{width:min(460px,100%);justify-self:center;margin-bottom:26px}.lgv{gap:0}.lgv h2{display:none}.lgv .cty{margin-left:calc(var(--b)*-1)}}
+.lgc>svg{width:58px;height:auto}.lgc h1{font-size:28px}.lgc>p{max-width:38ch;text-wrap:balance}.lgs{display:grid;gap:14px;width:100%;justify-items:center}form.lgs{text-align:left;justify-items:stretch}form.lgs .tx{justify-self:center}
+.gbt{min-height:50px;width:100%;padding:0 24px;border-radius:999px;border:1px solid #747775;background:#fff;color:#1f1f1f;font-size:17px;font-weight:600}.gbt:disabled{opacity:.6;cursor:default}
+.lks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.lks li{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:12px;padding:9px 6px;font-size:14px;font-weight:500;color:var(--soft);transition:color .3s,border-color .3s,background .3s}
+.lks svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.lks .sh{transition:transform .35s cubic-bezier(.3,1.5,.5,1);transform-origin:16.500px 11px}.lks .tk{opacity:0}.lks .on{color:var(--ok);border-color:var(--ok);background:var(--note)}.lks .on .sh{transform:rotate(32deg)}.lks .on .tk{opacity:1}
+.pw{position:relative}.lgs input,.npw input{width:100%;min-height:48px;padding:8px 14px;border:1.5px solid var(--edge);border-radius:12px;background:var(--field)}.pw input{padding-right:52px}.pw button{position:absolute;right:3px;top:3px;width:44px;height:42px;border:0;background:none;display:grid;place-items:center;border-radius:10px;color:var(--soft)}
+.pw svg,.icb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.sl{opacity:0}[aria-pressed=true]>svg .sl{opacity:1}#pwt{margin-top:6px}#pwt:empty{display:none}
+.tx{border:0;background:none;padding:9px 6px;margin:-6px 0;font-weight:600;color:var(--mint);text-decoration:underline;text-underline-offset:3px}
 /* the frame */
-header{position:sticky;top:0;z-index:5;background:var(--head);border-bottom:1px solid var(--line)}.top{max-width:1320px;margin:0 auto;padding:10px max(3vw,16px);display:flex;align-items:center;gap:8px 16px}
+header{position:sticky;top:0;z-index:5;background:var(--head);border-bottom:1px solid var(--line)}.top{max-width:1320px;margin:0 auto;padding:10px max(3vw,16px);display:flex;align-items:center;gap:8px 12px}
 .logo{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:700;font-size:20px;flex:none}.logo svg{width:33px;height:auto}.badge{font-size:13px;font-weight:600;color:var(--amb);border:1px solid var(--edge);border-radius:999px;padding:3px 10px}
-.tabs{display:flex;gap:4px;flex:1}.tabs a{color:var(--soft);text-decoration:none;font-weight:500;font-size:15px;padding:9px 15px;border-radius:999px;white-space:nowrap}.tabs a[aria-current]{color:var(--mint);background:var(--sel)}
-.icb{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;padding:0}.icb svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.btn{min-height:40px;padding:6px 18px;border-radius:999px;border:1px solid var(--edge);background:none;font-weight:600;font-size:15px}.btn:disabled{opacity:.55;cursor:default}#bye svg{display:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-main{display:block;max-width:1320px;margin:0 auto;padding:28px max(3vw,16px) 70px}.head{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between;margin-bottom:22px}
-section{margin-top:34px}section>h2{margin-bottom:12px}
-@media(hover:hover){.tabs a:hover,.btn:hover,.icb:hover{color:var(--mint)}.gbt:hover:not(:disabled){background:#EEF2F6}tbody tr:hover{background:var(--sel)}}
+.tabs{display:flex;gap:2px;flex:1}.tabs a{color:var(--soft);text-decoration:none;font-weight:500;font-size:15px;padding:9px 13px;border-radius:999px;white-space:nowrap}.tabs a[aria-current]{color:var(--mint);background:var(--sel)}
+.tabs a>b:not([hidden]){display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;margin-left:6px;border-radius:10px;font-size:12px;font-weight:700;background:var(--amb);color:var(--bg)}.tabs a>b[data-s=bad]{background:var(--no)}
+.icb{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;padding:0}.icb[aria-pressed=true]{color:var(--mint);border-color:var(--mint)}#fresh.go svg{animation:sp .9s linear infinite}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 18px;border-radius:999px;border:1px solid var(--edge);background:none;color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}.btn.go{background:var(--coral);border-color:var(--coral);color:#fff}.lgs .btn.go{min-height:50px;font-size:17px}.btn:disabled{opacity:.55;cursor:default}#bye svg{display:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+main{display:block;max-width:1320px;margin:0 auto;padding:28px max(3vw,16px) 70px}.head{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between;margin-bottom:22px}section>.head{margin-bottom:12px}.head.me{margin-top:14px;align-items:center}
+section{margin-top:34px}section>h2{margin-bottom:12px}.gapb{margin-bottom:12px}.t1{margin-top:14px}.act{display:flex;flex-wrap:wrap;gap:10px}
+@media(hover:hover){.tabs a:hover,.btn:not(.go):hover,.icb:hover{color:var(--mint)}.btn.go:hover:not(:disabled){filter:brightness(1.1)}.gbt:hover:not(:disabled){background:#EEF2F6}tbody tr:hover{background:var(--sel)}}
+@media(prefers-reduced-motion:no-preference){main.in>*{animation:mn .34s cubic-bezier(.2,.8,.2,1) backwards}main.in>:nth-child(2){animation-delay:.04s}main.in>:nth-child(n+3){animation-delay:.08s}}@keyframes mn{from{opacity:0;transform:translateY(12px)}}
+/* this page is covered while something else is in front */
+html.cov body>:not(#intro){filter:blur(22px)}
+/* the city of clients */
+.cty{margin:0;position:relative;z-index:0}.cty>svg{display:block;width:100%;overflow:visible;position:relative;z-index:1}
+.trf{position:absolute;overflow:hidden;pointer-events:none;z-index:2}.trf.sky{z-index:0}.rd{position:absolute;left:0;will-change:transform}.rd svg{display:block;overflow:visible}
+.cty .wh{fill:var(--c-dk);stroke:#5C7698;stroke-width:1.3}.cty .bm{fill:#FFE3A6;opacity:.13}.cty .wl{fill:#FFE3A6}:root[data-fnd=light] .cty .bm{display:none}:root[data-fnd=light] .cty .wl{fill:#D6EAF6}:root[data-fnd=light] .cty .wh{stroke:#B9CBD2}
+.cty .w{fill:var(--c-w);transition:fill .45s;transition-delay:calc(var(--i)*9ms)}.cty .on{fill:var(--c-l)}.cty .m{fill:color-mix(in srgb,var(--c-l) 52%,var(--c-w))}.cty .o{fill:color-mix(in srgb,var(--mint) 42%,var(--c-w))}
+.cty .bl{outline:none;transition:opacity .25s}#ov-f .bl{cursor:pointer}.cty .fr{fill:transparent;stroke:transparent;stroke-width:2;rx:6px}.cty .bl:focus-visible .fr{stroke:var(--mint)}.cty .pk .bl:not([aria-pressed=true]):not(.sig){opacity:.36}
+.cty .lb{font:500 13px Inter,sans-serif;fill:var(--soft)}.cty .lm{fill:var(--c-ln);opacity:.55}.cty .lm.on{fill:var(--c-l);opacity:1}.cty .hl{fill:var(--c-l);opacity:0}.cty .hl.on{opacity:.2}
+.cty .day{display:none}:root[data-fnd=light] .cty .day{display:inline}:root[data-fnd=light] .cty .ngt{display:none}
+.cty .sgr{fill:#4a2029}.cty .sgg{fill:#14402f}.cty .glr,.cty .glg{opacity:0}.cty .glr{fill:#FF5A66}.cty .glg{fill:#3DD68C}.cty:is([data-s=ok],[data-s=look]) .sgg{fill:#3DD68C}.cty:is([data-s=ok],[data-s=look]) .glg{opacity:.28}.cty[data-s=bad] .sgr{fill:#FF5A66}.cty[data-s=bad] .glr{opacity:.34}
+#ov-f{margin:-8px 0 26px}#ov-f>svg{width:100vw;margin-left:calc(50% - 50vw)}.cty figcaption{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;justify-content:space-between;font-size:15px;color:var(--soft);margin-top:10px;min-height:24px}.cty figcaption b{color:var(--ink)}
+@media(hover:hover){#ov-f .bl:hover .bd{filter:brightness(1.18)}#ov-f .w:is(.on,.m,.o):hover{stroke:var(--ink);stroke-width:2}}
+@media(prefers-reduced-motion:no-preference){.cty .bl2{animation:twk 1.3s steps(2) infinite}.cty[data-s=bad] .glr{animation:twk 1.4s ease-in-out infinite}}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){.cty .stm path{animation:steam 3.4s ease-in infinite}.cty .stm path:nth-child(2){animation-delay:1.1s}.cty .stm path:nth-child(3){animation-delay:2.2s}.cty .star{animation:twk 4.5s ease-in-out infinite}.cty .star:nth-child(3n){animation-delay:1.4s}.cty .star:nth-child(3n+1){animation-delay:2.7s}}
+@keyframes steam{0%{opacity:0;transform:translateY(3px)}30%{opacity:.75}100%{opacity:0;transform:translateY(-9px)}}@keyframes twk{50%{opacity:.15}}
+#tip{position:fixed;left:0;top:0;z-index:8;pointer-events:none;background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:8px 12px;box-shadow:var(--sh);font-size:14px;max-width:280px}#tip b,#tip span{display:block}#tip span{color:var(--soft)}
+.hi{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;margin-bottom:10px;position:relative;z-index:2}.stt{display:flex;align-items:center;gap:8px;color:var(--soft);font-weight:500}.stt[data-s=ok]{color:var(--ok)}.stt[data-s=bad],.stt[data-s=bad] a{color:var(--no)}.stt[data-s=look],.stt[data-s=look] a{color:var(--amb)}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.al{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:color-mix(in srgb,var(--no) 13%,var(--card));border:1px solid var(--no);border-radius:16px;padding:14px 16px;margin-bottom:12px}.al .ic{color:var(--no)}@media(max-width:760px){.al{grid-template-columns:auto minmax(0,1fr)}.al .act{grid-column:2}}
 /* figures */
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}.nums>div{box-shadow:0 0 0 .5px var(--line);padding:16px 18px}.nums b{display:block;font-size:clamp(22px,2.4vw,30px);line-height:1.2;letter-spacing:-.02em;overflow-wrap:anywhere}.nums span{color:var(--soft);font-size:14px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 40px}.cols h3{font-size:16px;margin-bottom:10px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:inset 0 1px 0 var(--hi)}.nums>div{box-shadow:0 0 0 .5px var(--line);padding:16px 18px}.nums b{display:block;font-size:clamp(22px,2.4vw,30px);line-height:1.2;letter-spacing:-.02em;overflow-wrap:anywhere}.nums span{color:var(--soft);font-size:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 40px}.cols h3{margin-bottom:10px}.cols.art{margin-top:34px;align-items:start}.cols.art>section{margin-top:0}
 .br{display:grid;grid-template-columns:minmax(92px,38%) minmax(0,1fr) auto;gap:12px;align-items:center;padding:5px 0;font-size:15px}.br i{height:14px;background:var(--cell);border-radius:4px;overflow:hidden}.br i::before{content:"";display:block;height:100%;width:var(--w,0);background:var(--coral);border-radius:4px}.br b{min-width:2ch;text-align:right;font-weight:600}
-.wk{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;align-items:end}.wk div{display:grid;gap:5px;justify-items:center;font-size:13px;color:var(--soft)}.wk span{white-space:nowrap}.wk i{width:100%;max-width:58px;height:calc(var(--h,0)*1px + 2px);background:var(--coral);border-radius:4px 4px 0 0}.wk b{color:var(--ink);font-weight:600;min-height:20px}
+.wk{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;align-items:end}.wk div{display:grid;gap:5px;justify-items:center;font-size:13px;color:var(--soft)}.wk span{white-space:nowrap}.wk i{width:100%;max-width:58px;height:calc(var(--h,0)*1px + 2px);background:var(--coral);border-radius:4px 4px 0 0;transform-origin:bottom}.wk b{color:var(--ink);font-weight:600;min-height:20px}.wk.dd i{background:var(--amb)}
+@media(prefers-reduced-motion:no-preference){main.in .wk i{animation:gr .7s cubic-bezier(.2,.8,.2,1) .15s backwards}main.in .br i::before{animation:gw .7s cubic-bezier(.2,.8,.2,1) .15s backwards;transform-origin:left}}@keyframes gr{from{transform:scaleY(0)}}@keyframes gw{from{transform:scaleX(0)}}
+.river{display:block;width:100%;background:none}.river text{font:600 13px Inter,sans-serif;fill:var(--ink)}.river .s{font-weight:400;fill:var(--soft);font-size:12px}.river .bed{opacity:.3}
+.gau{display:grid;justify-items:start;gap:2px}.gau svg{width:min(250px,100%)}.gau p{color:var(--soft)}.gau b{font-size:30px;letter-spacing:-.02em;color:var(--ink)}
+.heat{display:grid;grid-template-columns:76px repeat(7,minmax(0,1fr));gap:5px;font-size:13px;color:var(--soft);align-items:center}.heat .d{text-align:center}.heat i{height:28px;border-radius:7px}
+.tow{overflow-x:auto;scrollbar-width:thin}.tow svg{display:block}.tow text{font:600 13px Inter,sans-serif;fill:var(--ink)}.tow .s{font-weight:400;fill:var(--soft)}.tow .fl{fill:var(--coral)}.tow .d{fill:var(--good)}.tow .wn{fill:var(--c-l)}.tow .bp{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:3 5}.tow .cr{fill:none;stroke:var(--c-fl);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:no-preference){.tow .dr{animation:drop .5s cubic-bezier(.3,1.3,.5,1) backwards;animation-delay:calc(var(--d)*1ms)}}@keyframes drop{from{transform:translateY(-54px);opacity:0}}
+.av{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;color:#fff;font-weight:700;font-size:16px}.av.b{width:58px;height:58px;font-size:25px}.who{display:flex;gap:12px;align-items:center}.who>div{min-width:0}.who.b{gap:16px}
+.new{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}.new a{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}.new b{display:block;overflow-wrap:anywhere}@media(hover:hover){.new a:hover{transform:translateY(-3px);border-color:var(--mint)}}
+/* problems */
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 24px;box-shadow:inset 0 1px 0 var(--hi),var(--sh)}.hero .soft{margin-top:4px}
+.sgn{display:grid;gap:6px;background:var(--c-dk);border:1px solid var(--c-ln);border-radius:16px;padding:9px}:root[data-fnd=light] .sgn{background:#22343F}.sgn i{width:20px;height:20px;border-radius:50%;background:#2b3a50;transition:background .3s,box-shadow .3s}.hero[data-s=ok] .g{background:#3DD68C;box-shadow:0 0 16px #3DD68C}.hero[data-s=look] .y{background:#F4B544;box-shadow:0 0 16px #F4B544}.hero[data-s=bad] .r{background:#FF5A66;box-shadow:0 0 16px #FF5A66}
+@media(max-width:760px){.hero{grid-template-columns:auto minmax(0,1fr);padding:18px}.hero .act{grid-column:1/-1}}
+.chk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;margin-top:12px}.chk>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 15px;font-size:14px}.chk b{font-size:15px;font-weight:600}.chk p{color:var(--soft)}.chk .ic{margin-top:1px}.chk [data-s=ok] .ic{color:var(--ok)}.chk [data-s=bad]{border-color:var(--no)}.chk [data-s=bad] :is(.ic,p){color:var(--no)}.chk [data-s=q] .ic{color:var(--amb)}
+.bugs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:12px;align-items:start}.bug{display:grid;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}.bug[data-s="3"]{border-color:color-mix(in srgb,var(--no) 60%,var(--line))}.bh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}.bh .soft{font-size:14px;margin-top:3px}.bh .ic{width:34px;height:34px;padding:6px;border-radius:50%;background:var(--sel)}.s3{color:var(--no)}.s2,.s1{color:var(--amb)}.s0{color:var(--ok)}
+summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--mint);padding:6px 0}dl.mini{font-size:14px;margin-top:8px;gap:5px 14px}
+.offs{position:fixed;left:-999px;top:0;width:10px;height:10px;opacity:0}
 /* lists */
 .bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.bar input,.bar select{min-height:44px;border-radius:12px;border:1px solid var(--edge);background:var(--field);padding:8px 14px}.bar input{flex:1 1 260px;min-width:0}.bar select{-webkit-appearance:none;appearance:none;padding-right:40px;background:var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1.500 1.500 7 7l5.500-5.500' fill='none' stroke='%238398AE' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 15px center}
-.tw{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}table{width:100%;border-collapse:collapse;font-size:15px}caption{text-align:left;padding:0 0 10px}th{font-weight:500;color:var(--soft);font-size:14px;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}.w,td .small{overflow-wrap:anywhere}td.n{white-space:nowrap}tbody tr:first-child td{border-top:0}.r{text-align:right}td.r{white-space:nowrap}td a{font-weight:600;color:var(--ink)}td .small{display:block}
-.none{padding:34px 20px;text-align:center;color:var(--soft)}.more{margin-top:14px}
-.tag{font-size:13px;color:var(--amb)}.note{background:var(--note);border-radius:14px;padding:14px 16px;font-size:15px}ol{margin:0;padding-left:22px;display:grid;gap:8px}code{font:500 14px Inter,sans-serif;background:var(--cell);padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:34px 44px}.two{align-items:start}.two>div>section:first-child{margin-top:0}
-dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 20px;font-size:15px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.tw{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}table{width:100%;border-collapse:collapse;font-size:15px}th{font-weight:500;color:var(--soft);font-size:14px;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}.w,td .small{overflow-wrap:anywhere}td.n{white-space:nowrap}tbody tr:first-child td{border-top:0}.r{text-align:right}td.r{white-space:nowrap}td a{font-weight:600;color:var(--ink)}td .small{display:block}.big td{vertical-align:middle}
+.none{padding:34px 20px;text-align:center;color:var(--soft)}.none.box{border:1px dashed var(--edge);border-radius:18px}.more{margin-top:14px}
+.tag{font-size:13px;color:var(--amb)}.note{background:var(--note);border-radius:14px;padding:14px 16px;font-size:15px}.note.more{margin-top:26px}ol{margin:0;padding-left:22px;display:grid;gap:8px}code{font:500 14px Inter,sans-serif;background:var(--cell);padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:34px 44px;margin-top:34px;align-items:start}.two>section,.two>div>section:first-child{margin-top:0}.npw{display:grid;gap:14px;max-width:420px}.npw .btn{justify-self:start}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 20px;font-size:15px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}.mo{margin-bottom:24px}.mo .head{margin-bottom:10px}
 .grp td{color:var(--soft);font-size:14px;padding-bottom:4px;border-top:1px solid var(--line)}.sum td{font-weight:700}
-#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 18px;max-width:calc(100vw - 32px);font-size:15px;z-index:9}
-.spin{width:26px;height:26px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--mint);animation:sp .9s linear infinite;margin:40px auto}@keyframes sp{to{transform:rotate(1turn)}}@media(prefers-reduced-motion:reduce){.spin{animation:none}}
-@media(max-width:860px){.top{flex-wrap:wrap;gap:8px}.logo{gap:7px}.badge{padding:2px 8px}.logo{margin-right:auto}.tabs{order:3;flex-basis:100%;gap:2px}.tabs a{flex:1 1 auto;text-align:center;padding:9px 6px;font-size:14px}}
+.lw{display:flex;gap:10px;align-items:center}.lw .ic{color:var(--soft);width:19px;height:19px}.wr .lw,.wr .lw .ic{color:var(--no)}.wr .lw{font-weight:600}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 18px;max-width:calc(100vw - 32px);font-size:15px;z-index:9}#conf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}
+.spin{width:26px;height:26px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--mint);animation:sp .9s linear infinite;margin:40px auto}.spin.sm{width:18px;height:18px;margin:2px}@keyframes sp{to{transform:rotate(1turn)}}@media(prefers-reduced-motion:reduce){.spin,#fresh.go svg{animation:none}}
+html.wave::view-transition-old(root),html.wave::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@media(max-width:1080px){.top{flex-wrap:wrap;gap:8px}.logo{gap:7px;margin-right:auto}.badge{padding:2px 8px}.tabs{order:3;flex-basis:100%;gap:2px}.tabs a{flex:1 1 auto;text-align:center;padding:9px 5px;font-size:14px}}
 /* on a phone each client is a block of its own */
-@media(max-width:760px){main{padding-top:20px}.big thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.big tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:14px 16px;border-top:1px solid var(--line)}.big tbody tr:first-child{border-top:0}.big td{padding:0;border:0;text-align:left;white-space:normal}.big td:first-child{grid-column:1/-1}.big td[data-l]::before{content:attr(data-l);display:block;color:var(--soft);font-size:13px}.wk div:nth-last-child(n+7){display:none}.bar select{flex:1 1 140px;min-width:0}.log tr{grid-template-columns:minmax(0,1fr)}.log td:nth-child(3){order:-1;font-size:16px}.log td .small{display:inline}.nums{grid-template-columns:1fr 1fr}td,th{padding-inline:10px}}
-@media(max-width:520px){#bye{width:40px;padding:0;display:grid;place-items:center;border-color:var(--line)}#bye span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#bye svg{display:block}}
-@media(max-width:380px){.badge{display:none}}</style>
+.al.ask{background:var(--note);border-color:var(--amb)}.al.ask .ic{color:var(--amb)}.btn.no,.btn.no:hover{border-color:color-mix(in srgb,var(--no) 65%,var(--line));color:var(--no)}.btn.no:hover{background:color-mix(in srgb,var(--no) 14%,transparent)}.al p{overflow-wrap:anywhere;min-width:0}.t1+.t1{margin-top:28px}
+/* the people with access, and the ones who ask for it */
+.tms{list-style:none;margin:0;padding:0;display:grid;gap:10px}.tm{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:inset 0 1px 0 var(--hi)}.tm>div:not(.act)>*{display:block}.tm b{font-size:17px}.tm .tag{font-weight:500}.em{overflow-wrap:anywhere}.tm .act{align-items:center;justify-content:flex-end}.tm .act p{max-width:300px}
+@media(max-width:760px){.tm{grid-template-columns:auto minmax(0,1fr)}.tm .act{grid-column:1/-1;justify-content:flex-start;margin-top:6px}.tm .act p{flex-basis:100%;max-width:none}}
+@media(max-width:760px){main{padding-top:20px}.big thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.big tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:14px 16px;border-top:1px solid var(--line)}.big tbody tr:first-child{border-top:0}.big td{padding:0;border:0;text-align:left;white-space:normal}.big td:first-child{grid-column:1/-1}.big td[data-l]::before{content:attr(data-l);display:block;color:var(--soft);font-size:13px}.wk div:nth-last-child(n+7){display:none}.wk.dd div:nth-last-child(n+8){display:none}.bar select{flex:1 1 140px;min-width:0}.log tr{grid-template-columns:minmax(0,1fr)}.log td:nth-child(3){order:-1;font-size:16px}.log td .small{display:inline}.nums{grid-template-columns:1fr 1fr}td,th{padding-inline:10px}#ov-f{margin:6px 0 22px}}
+@media(max-width:520px){#bye{width:40px;min-height:40px;padding:0;border-color:var(--line)}#bye span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#bye svg{display:block}.tabs a{padding-inline:2px;font-size:13.500px}.tabs a>b{margin-left:3px;min-width:18px;height:18px;padding:0 4px}.top{gap:8px 6px}.icb{width:38px;height:38px}.lgc{padding:20px 18px;gap:14px}.lgc>svg{width:50px}.lgc h1{font-size:25px}}
+@media(max-width:400px){.badge{display:none}.lks li{font-size:13px}}
+@media(max-width:345px){.icb,#bye{width:34px;height:34px;min-height:34px}.top{padding-inline:12px}}</style>
 </head>
 <body>
-<div id="login" hidden><div class="lg">
-  <svg viewBox="284 288 708 642" aria-hidden="true"><defs><linearGradient id="l1" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><path fill="url(#l1)" d="M284 707 396 607V930H284Z M438 562 550 461V930H438Z M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></svg>
-  <h1>Fundora admin</h1>
-  <p class="soft">Only people on the Fundora team can log in here.</p>
-  <button type="button" class="gbt" id="go">Continue with Google</button>
-  <p class="err" id="lx" role="alert"></p>
-  <p class="small">Every login is written in the log.</p>
-</div></div>
+<div id="intro" aria-hidden="true"><svg viewBox="284 288 2726 642"><defs><linearGradient id="flgi" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><g fill="url(#flgi)"><g transform="translate(905 0)"><path class="l l1" fill-rule="evenodd" d="M0 522H100V830H230V522H330V930H70L0 860Z"/></g><g transform="translate(1277 0)"><path class="l l2" fill-rule="evenodd" d="M0 930V522H260L330 592V930H230V622H100V930Z"/></g><g transform="translate(1649 0)"><path class="l l3" fill-rule="evenodd" d="M330 288V930H70L0 860V592L70 522H230V378ZM100 622V830H230V622Z"/></g><g transform="translate(2021 0)"><path class="l l4" fill-rule="evenodd" d="M70 522H330V860L260 930H0V592ZM100 622V830H230V622Z"/></g><g transform="translate(2393 0)"><path class="l l5" fill-rule="evenodd" d="M0 930V592L70 522H290L227 622H100V930Z"/></g><g transform="translate(2680 0)"><path class="l l6" fill-rule="evenodd" d="M56 522H260L330 592V930H70L0 860V750L64 686H230V608H0ZM100 766V846H230V766Z"/></g><g class="mk"><path class="i" d="M284 707 396 607V930H284Z"/><path class="i i2" d="M438 562 550 461V930H438Z"/><path class="i i3" d="M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></g></g></svg></div>
+<canvas id="bg-a" aria-hidden="true"></canvas><canvas id="bg-d" aria-hidden="true" hidden></canvas>
+<div id="login" hidden>
+  <div class="lg"><div class="lgc">
+    <svg viewBox="284 288 708 642" aria-hidden="true"><defs><linearGradient id="l1" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><path fill="url(#l1)" d="M284 707 396 607V930H284Z M438 562 550 461V930H438Z M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></svg>
+    <h1>Fundora admin</h1>
+    <ol class="lks" aria-label="Two locks"><li id="lk1"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Google account</li><li id="lk2"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Admin password</li></ol>
+    <div id="lg1" class="lgs"><p class="soft">Only people on the Fundora team can log in here.</p><button type="button" class="gbt" id="go">Continue with Google</button></div>
+    <form id="lg2" class="lgs" novalidate hidden>
+      <p class="soft" id="l2t"></p>
+      <div><label for="pw" id="pwl">Your admin password</label><div class="pw"><input id="pw" type="password" autocomplete="one-time-code" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="128" enterkeyhint="go"><button type="button" id="pws" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="sl" d="M4 4l16 16"/></svg></button></div><p class="small" id="pwt" aria-live="polite"></p></div>
+      <div id="pwr"><label for="pw2">Write it once more</label><input id="pw2" type="password" autocomplete="one-time-code" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="128" enterkeyhint="go"></div>
+      <button type="submit" class="btn go" id="pwb">Open the portal</button>
+      <button type="button" class="tx" id="pwx">Use another Google account</button>
+    </form>
+    <form id="lg3" class="lgs" novalidate hidden>
+      <p class="soft" id="l3t"></p>
+      <div id="l3f"><label for="l3n">Your name</label><input id="l3n" type="text" autocomplete="name" maxlength="40" enterkeyhint="send"></div>
+      <button type="submit" class="btn go" id="l3b">Ask for access</button>
+      <button type="button" class="tx" id="l3x">Use another Google account</button>
+    </form>
+    <p class="err" id="lx" role="alert"></p>
+    <p class="small">Every login and every refused try is written in the log.</p>
+  </div>
+  <div class="lgv"><h2>Your clients, behind two locks.</h2><figure class="cty" aria-hidden="true"><svg id="lcty"></svg></figure></div></div>
+</div>
 <div id="app" hidden>
 <header><div class="top">
   <a class="logo" href="#overview"><svg viewBox="284 288 708 642" aria-hidden="true"><defs><linearGradient id="l2" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><path fill="url(#l2)" d="M284 707 396 607V930H284Z M438 562 550 461V930H438Z M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></svg>Fundora <span class="badge">Admin</span></a>
-  <nav class="tabs" aria-label="Sections"><a href="#overview">Overview</a><a href="#clients">Clients</a><a href="#log">Log</a><a href="#team">Team</a></nav>
+  <nav class="tabs" aria-label="Sections"><a href="#overview">Overview</a><a href="#clients">Clients</a><a href="#problems">Problems<b id="pcn" hidden></b></a><a href="#log">Log</a><a href="#team">Team<b id="tcn" hidden></b></a></nav>
   <button type="button" class="icb" id="fresh" aria-label="Refresh" title="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.300 6.200M20 5v6h-6"/></svg></button>
+  <button type="button" class="icb" id="eye" aria-pressed="false" aria-label="Hide amounts" title="Hide amounts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="sl" d="M4 4l16 16"/></svg></button>
   <button type="button" class="icb" id="thm" aria-label="Switch between day and night colours" title="Day or night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8 8 0 0 1 9.500 4 8 8 0 1 0 20 14.500z"/></svg></button>
   <button type="button" class="btn" id="bye"><span>Log out</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h8M10 12h11M17 8l4 4-4 4"/></svg></button>
 </div></header>
 <main id="m" tabindex="-1"></main>
 </div>
+<div id="tip" hidden></div>
 <div id="toast" role="status" hidden></div>
 <script>'use strict';
 /* the project's public names. They open nothing by themselves: the lock inside the database decides who may read what */
-const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://hellofundora2-oss.github.io/fundora-admin/'};
+const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://hellofundora2-oss.github.io/fundora-admin/',site:'https://hellofundora2-oss.github.io/fundoraai/'},VER='2026-12-27.2215';
 const $=i=>document.getElementById(i);
 /* every piece of this page is made of elements and plain text, so nothing that a client typed can ever run as code */
 function h(tag,o,...kids){
@@ -85,7 +171,9 @@ function h(tag,o,...kids){
   e.append(...kids.flat(9).filter(x=>x!=null&&x!==false&&x!=='').map(x=>x instanceof Node?x:String(x)));return e}
 const isO=v=>!!v&&typeof v==='object'&&!Array.isArray(v),jp=t=>{try{return JSON.parse(t)}catch(e){return null}},nn=(v,hi=1e12)=>typeof v==='number'&&Number.isFinite(v)?Math.min(hi,Math.max(-hi,v)):0,st=(v,n=60)=>typeof v==='string'||typeof v==='number'?String(v).slice(0,n):'';
 const pad=n=>String(n).padStart(2,'0'),today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())},parseD=k=>new Date(k+'T00:00:00');
-const inr=n=>(n<0?'−':'')+'₹'+Math.round(Math.abs(+n||0)).toLocaleString('en-IN'),many=(n,a,b)=>n.toLocaleString('en-IN')+' '+(n===1?a:b||a+'s');
+/* the eye at the top hides every amount, for example on the bus or in a café */
+let HIDE=false;try{HIDE=localStorage.getItem('fdadm:hide')==='1'}catch(e){}
+const inr=n=>HIDE?'₹•••':(n<0?'−':'')+'₹'+Math.round(Math.abs(+n||0)).toLocaleString('en-IN'),many=(n,a,b)=>n.toLocaleString('en-IN')+' '+(n===1?a:b||a+'s');
 const day=(d,y=d.getFullYear()!==new Date().getFullYear())=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short',...(y?{year:'numeric'}:{})}),clock=d=>d.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'}),mon=ym=>parseD(ym+'-01').toLocaleDateString('en-IN',{month:'long',year:'numeric'});
 const days0=(a,b=new Date())=>Math.round((new Date(b.getFullYear(),b.getMonth(),b.getDate())-new Date(a.getFullYear(),a.getMonth(),a.getDate()))/864e5);
 const ago=t=>{if(!t)return 'not known';const d=new Date(t),k=days0(d);return k<=0?'today, '+clock(d):k===1?'yesterday, '+clock(d):k<7?k+' days ago':day(d)};
@@ -113,19 +201,39 @@ function okBs(v){
 function bsVal(it,ym){
   const ms=Object.keys(it.h).sort();if(!ms.length||it.s&&ym<it.s)return 0;const g=1+(+it.r||0)/1200,a=(BK[it.k][1]==='l'||BK[it.k][3]===3?-1:1)*(+it.m||0);let b='';for(const m of ms)if(m<=ym)b=m;
   let v=it.h[b||ms[0]];if(b)for(let i=ymDiff(b,ym);i>0;i--)v=Math.max(0,v*g+a);else for(let i=ymDiff(ym,ms[0]);i>0;i--)v=Math.max(0,(v-a)/g);return v}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,TW={};let landAt=0;
+const stopTw=k=>{const o=TW[k];if(o){cancelAnimationFrame(o.r);clearTimeout(o.t);delete TW[k]}};
+function tw(k,to,cb,ms=1000){const o=TW[k]||(TW[k]={v:0});cancelAnimationFrame(o.r);clearTimeout(o.t);const from=o.v,end=()=>{cancelAnimationFrame(o.r);o.v=to;cb(to)};
+  if(calm||document.hidden||from===to)return end();
+  const t0=Math.max(performance.now(),landAt),f=n=>{const p=Math.min(1,Math.max(0,(n-t0)/ms));if(p>=1){clearTimeout(o.t);return end()}o.v=from+(to-from)*(1-Math.pow(1-p,3));cb(o.v);o.r=requestAnimationFrame(f)};
+  cb(from);o.r=requestAnimationFrame(f);o.t=setTimeout(end,t0-performance.now()+ms+400)}
+/* how easy a password is to guess. Length counts most */
+const PWC='password qwerty qwertyui qwertyuiop asdfgh asdfghjkl zxcvbn iloveyou loveyou welcome letmein admin administrator abcdefgh abcd abc india indian bharat hindustan mumbai delhi bangalore krishna ganesh shivaji sairam jaishreeram shreeram jaimatadi omsairam radhakrishna radheradhe waheguru cricket football dhoni kohli sachin sunshine princess monkey dragon superman fundora google facebook instagram whatsapp secret master student college computer'.split(' ');
+function pwInfo(w,em='',n=''){
+  const l=w.length,x=w.toLowerCase(),core=x.replace(/[^a-z]+/g,''),me=(em+' '+n).toLowerCase().split(/[@._\s-]+/).filter(q=>q.length>3&&!/^(gmail|yahoo|outlook|hotmail|com)$/.test(q)),kinds=[/[a-z]/,/[A-Z]/,/\d/,/[^A-Za-z0-9]/].filter(r=>r.test(w)).length;
+  if(!l)return{s:0,t:'8 characters or more. Three words together work well.'};if(l<8)return{s:0,t:(8-l)+' more to go'};
+  if(/^(.{1,4})\1+.?$/.test(x)||/^\d{8,11}$/.test(x)||['abcdefghijklmnopqrstuvwxyz','qwertyuiopasdfghjklzxcvbnm','01234567890123456789','98765432109876543210'].some(q=>q.includes(x))||(l<14&&(PWC.includes(core)||PWC.some(q=>q.length>5&&core.startsWith(q)&&core.length-q.length<3)||me.some(q=>core===q||x===q||(core.startsWith(q)&&core.length-q.length<3)))))return{s:1,t:'Too easy to guess. Try three words together.'};
+  const p=l+(kinds-1)*2;return p>=19?{s:4,t:'Very strong'}:p>=13?{s:3,t:'Strong'}:{s:2,t:'Good. Longer is even better.'}}
+/* a message from a browser can carry a piece of what someone typed. Only words from our own code and the usual words of browsers stay, everything else becomes … */
+const USUAL=new Set('a an and are as at be been before after but by can can\'t cannot could did does error expected expression failed find for from got has have if in initialization initialized input into invalid is it iterable its json line column load loaded match maximum must name no node non not null number object of on operation or out over parameter pattern position property properties property\'s provided read reading reached reference string stack size exceeded call callback set setting should state such syntax syntaxerror referenceerror typeerror rangeerror domexception notfounderror invalidstateerror quotaexceedederror securityerror dataerror datacloneerror the that this to token type undefined unexpected end value values variable was while with without access accessed assignment constant constructor const let function defined declared evaluating execute executed exist exists available allowed permission denied quota storage window document element html import module memory network argument arguments array index length date time took opening more than valid selector instance'.split(' '));
+function plainWords(t,own){
+  return String(t==null?'':t).slice(0,500).replace(/\S*:\/\/\S*/g,'…').replace(/[A-Za-z_$][\w$]*(?:'t|'s)?|\d+(?:[.,:]\d+)*|[^\x20-\x7e]|["'`]/g,w=>/^\d/.test(w)?'#':/^[A-Za-z_$]/.test(w)?(USUAL.has(w.toLowerCase())||own(w)?w:'…'):/["'`]/.test(w)?"'":'…')
+    .replace(/…(?:[\s'#.,:;()_-]*…)+/g,'…').replace(/\s+/g,' ').trim().slice(0,160)}
 /* ---------- messages to Google ---------- */
 const fail=c=>Object.assign(new Error(c),{code:c});
 async function net(url,body,o={}){
   const c=new AbortController(),t=setTimeout(()=>c.abort(),20000),get=body==null;
   try{
-    const r=await fetch(url,{method:get?'GET':'POST',headers:{...(get?{}:{'Content-Type':o.form?'application/x-www-form-urlencoded':'application/json'}),...(o.tok?{Authorization:'Bearer '+o.tok}:{})},body:get?undefined:o.form?body:JSON.stringify(body),signal:c.signal,credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'strict-origin'}),j=await r.json().catch(()=>null);
-    if(!r.ok){const e=(Array.isArray(j)?j[0]:j)?.error||{};throw fail((!o.tok&&/^[A-Z_]+/.exec(e.message||'')||[])[0]||e.status||'HTTP_'+r.status)}
+    const r=await fetch(url,{method:get?'GET':'POST',headers:{...(get?{}:{'Content-Type':o.form?'application/x-www-form-urlencoded':'application/json'}),...(o.tok?{Authorization:'Bearer '+o.tok}:{})},body:get?undefined:o.form?body:JSON.stringify(body),signal:c.signal,credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'strict-origin',keepalive:!!o.keep}),j=await r.json().catch(()=>null);
+    if(!r.ok){const e=(Array.isArray(j)?j[0]:j)?.error||{};throw fail((!url.startsWith(FS)&&/^[A-Z_]+/.exec(e.message||'')||[])[0]||e.status||'HTTP_'+r.status)}
     return j}
   catch(e){throw typeof e.code==='string'?e:fail('NET')}
   finally{clearTimeout(t)}}
 const idt=(m,b)=>net('https://identitytoolkit.googleapis.com/v1/accounts:'+m+'?key='+FB.key,b);
-const SAY={NET:'No answer from the internet. Check your connection and try again.',PERMISSION_DENIED:'The lock did not allow this. Log out, log in again and try once more.',RESOURCE_EXHAUSTED:'The free daily limit of the database is used up. It starts again at about 1 in the afternoon.',USER_DISABLED:'This account is switched off.',OUT:'Please log in again.'},say=e=>SAY[e&&e.code]||'Something went wrong. Please try again in a minute.';
-/* who is logged in. This stays in the memory of this one page. A refresh, a closed page or 15 quiet minutes, and it is gone */
+const SAY={NET:'No answer from the internet. Check your connection and try again.',PERMISSION_DENIED:'The lock did not allow this. Log out, log in again and try once more.',RESOURCE_EXHAUSTED:'The free daily limit of the database is used up. It starts again at about 1 in the afternoon.',USER_DISABLED:'This account is switched off.',OUT:'Please log in again.',
+  SHUT:'You were logged out. Maybe you logged in on another phone or computer: only one login can be open at a time.',DAYFULL:'You opened 60 clients today. That is the limit for one day, so that nobody can copy everything at once. It starts again at 5:30 in the morning.'},say=e=>SAY[e&&e.code]||'Something went wrong. Please try again in a minute.';
+/* who is logged in. This stays in the memory of this one page. A refresh, a closed page or 15 quiet minutes, and it is gone.
+   S.open: both locks are open, the Google login and the admin password */
 let S=null,tkP=null,used=Date.now();
 const QUIET=9e5,LONG=4*36e5-3e5;
 const claims=t=>{try{return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))))||{}}catch(e){return {}}};
@@ -136,14 +244,189 @@ function tok(fresh){
 const FN='projects/'+FB.project+'/databases/(default)/documents',FS='https://firestore.googleapis.com/v1/'+FN;
 async function fs(p,body){try{return await net(FS+p,body,{tok:await tok()})}catch(e){if(e.code!=='UNAUTHENTICATED')throw e;return net(FS+p,body,{tok:await tok(true)})}}
 const run=async(p,q)=>(await fs(p+':runQuery',{structuredQuery:q})||[]).filter(x=>x.document).map(x=>x.document);
-const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),rnd=()=>hex(crypto.getRandomValues(new Uint8Array(20))),sha=async t=>hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)));
-const now_={fieldPath:'t',setToServerValue:'REQUEST_TIME'};
-/* one line for the log: 'in' for a login, 'open' for a client. The lock lets nobody change or delete it later */
-const logLine=(x,i)=>({update:{name:FN+'/log/'+rnd(),fields:{w:{stringValue:S.em},x:{stringValue:x},i:{stringValue:i}}},updateTransforms:[now_],currentDocument:{exists:false}});
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),rnd=()=>hex(crypto.getRandomValues(new Uint8Array(20))),enc=t=>new TextEncoder().encode(t),sha=async t=>hex(await crypto.subtle.digest('SHA-256',enc(t)));
+const now_={fieldPath:'t',setToServerValue:'REQUEST_TIME'},S_=v=>({stringValue:v}),I_=v=>({integerValue:String(v)}),idOf=d=>d.name.slice(d.name.lastIndexOf('/')+1),F_=(d,k)=>st(d.fields?.[k]?.stringValue,300),T_=(d,k='t')=>Date.parse(d.fields?.[k]?.timestampValue)||0;
+/* one line for the log: 'try' for the password, 'key' for a new password, 'in' for a login, 'open' for a client. The lock lets nobody change or delete it later */
+const logLine=(x,i='')=>({update:{name:FN+'/log/'+rnd(),fields:{w:S_(S.em),x:S_(x),i:S_(i)}},updateTransforms:[now_],currentDocument:{exists:false}});
+let toT;function toast(t){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toT);toT=setTimeout(()=>e.hidden=true,4000)}
+/* ---------- drawings ---------- */
+/* a drawing is written as text and turned into shapes here. Only shapes with plain values come through: nothing that could run, load or link */
+const SVN='http://www.w3.org/2000/svg',SHP=new Set('g path rect circle line text defs linearGradient stop clipPath'.split(' ')),SHA=/^(?:d|x|y|x1|x2|y1|y2|r|rx|cx|cy|width|height|transform|class|style|id|fill|opacity|stroke|stroke-width|stroke-linecap|stroke-linejoin|stroke-dasharray|text-anchor|offset|stop-color|stop-opacity|clip-path|role|tabindex|aria-[a-z]+|data-[a-z]+)$/;
+const DEC={amp:'&',lt:'<',gt:'>',quot:'"','#39':"'"},dec=t=>t.replace(/&(amp|lt|gt|quot|#39);/g,(m,k)=>DEC[k]),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svgEl=(t,o)=>{const e=document.createElementNS(SVN,t);for(const k in o||{})e.setAttribute(k,o[k]);return e};
+function shapes(t){
+  const top=document.createDocumentFragment(),st=[top];
+  for(const m of t.matchAll(/<\/[a-zA-Z]+>|<([a-zA-Z]+)((?:\s+[\w:-]+="[^"<]*")*)\s*(\/?)>|[^<]+/g)){
+    const p=st[st.length-1];if(m[0][0]!=='<'){if(m[0].trim())p.append(dec(m[0]));continue}if(m[0][1]==='/'){if(st.length>1)st.pop();continue}
+    if(!SHP.has(m[1]))throw new Error('no such shape');const e=svgEl(m[1]);
+    for(const a of m[2].matchAll(/([\w:-]+)="([^"]*)"/g)){if(!SHA.test(a[1]))throw new Error('no such value');if(a[1]==='style')e.style.cssText=dec(a[2]);else e.setAttribute(a[1],dec(a[2]))}
+    p.append(e);if(!m[3])st.push(e)}
+  return top}
+const draw=(v,t)=>v.replaceChildren(shapes(t));
+const touch=matchMedia('(pointer:coarse)').matches,still=calm||touch||matchMedia('(max-width:600px)').matches,total=l=>l.reduce((a,b)=>a+b,0);
+const lastN=n=>Array.from({length:n},(_,i)=>{const d=new Date();d.setDate(d.getDate()-(n-1-i));return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())});
+/* ---------- traffic: each one has its own lane, speed and starting time, so nothing drives in a line ---------- */
+/* drawings face right, 10 units = one window step of the city: [width, height, picture] */
+const RIDE={
+  auto:[28,20.5,'<path class="bm" d="M27 11l26-3.500v13z"/><path d="M0 17V9.500Q0 .5 9.500 .5H19.500Q24.500 .5 26.300 9L27.500 17Z" fill="#FFCF70"/><path d="M0 17V9.500H26.800L27.500 17Z" fill="#16A085"/><path d="M14.500 8.800V2.800H18.700Q21.900 3.800 22.900 8.800Z" fill="#0F1D30"/><circle class="wh" cx="5.500" cy="17" r="2.800"/><circle class="wh" cx="22.500" cy="17" r="2.800"/>'],
+  bike:[22,21.5,'<path class="bm" d="M18 10l22-3v11z"/><path d="M4.200 17.200L8 12.200H14.500L17.600 17.200" fill="none" stroke="#E45B64" stroke-width="2.600" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.800 12L13.600 8.600H16" fill="none" stroke="#8FA3B8" stroke-width="1.300" stroke-linecap="round"/><path d="M8.300 11.300L10.200 5.800" stroke="#5DADE2" stroke-width="4.200" stroke-linecap="round"/><path d="M10.700 7L14.300 9.100" stroke="#5DADE2" stroke-width="1.900" stroke-linecap="round"/><path d="M9 11.600L12.400 13L11.600 16.600" fill="none" stroke="#C9D6E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x=".6" y="5.400" width="6" height="5.800" rx="1" fill="#2ED3A8"/><circle cx="11.300" cy="3" r="2.700" fill="#F4B544"/><path d="M11.500 2.100H14V3.900H11.500Z" fill="#0F1D30"/><circle class="wh" cx="4.200" cy="17.400" r="3.200"/><circle class="wh" cx="17.600" cy="17.400" r="3.200"/>'],
+  car:[34.5,15.5,'<path class="bm" d="M33 7.500l30-4v14z"/><path d="M1 12V8.500Q1 6.500 3.500 6L7 5.500L11 1.200Q12 .3 13.800 .3H21.500Q23.300 .3 24.500 1.500L28.500 5.600L31.500 6.400Q33.500 7 33.500 9V12Z" fill="#E6EDF5"/><path d="M9.300 5.500L12.300 2.200H16.800V5.500ZM18.200 2.200H21.500Q22.500 2.200 23.200 2.900L25.700 5.500H18.200Z" fill="#1C2C45"/><path d="M1 8.200H33.400" stroke="#9FB0C4" stroke-width=".7"/><rect x="31.600" y="7.400" width="1.900" height="1.600" rx=".6" fill="#FFCF70"/><rect x="1" y="7" width="1.400" height="1.800" rx=".5" fill="#E45B64"/><circle class="wh" cx="8" cy="12.200" r="2.700"/><circle class="wh" cx="26.500" cy="12.200" r="2.700"/>'],
+  suv:[35,16.5,'<path class="bm" d="M33.500 8l30-4v14.500z"/><path d="M.8 13V6.800Q.8 5.200 2.600 5L5 4.700L7.500 1.100Q8.200 .3 9.500 .3H24Q25.500 .3 26.400 1.400L29.300 5L32.500 5.700Q34.200 6.200 34.200 8V13Z" fill="#E0565F"/><path d="M6.900 4.900L9 2.100H15V4.900ZM16.400 2.100H23.600Q24.500 2.100 25.100 2.900L26.700 4.900H16.400Z" fill="#1C2C45"/><path d="M.8 10H34.200" stroke="#B53E47" stroke-width="1"/><rect x="32.300" y="6.900" width="1.900" height="1.800" rx=".6" fill="#FFCF70"/><circle class="wh" cx="8.200" cy="13.200" r="2.900"/><circle class="wh" cx="26.800" cy="13.200" r="2.900"/>'],
+  bus:[65,28,'<path class="bm" d="M63 16l34-5v18z"/><path d="M1 24V3.500Q1 .5 4 .5H59Q62.500 .5 63 4L64 13V24Z" fill="#3D86C6"/><path d="M1 15.500H64V18.300H1Z" fill="#E6EDF5"/><g class="wl"><rect x="4.500" y="4" width="7.400" height="7.600" rx="1"/><rect x="13.600" y="4" width="7.400" height="7.600" rx="1"/><rect x="22.700" y="4" width="7.400" height="7.600" rx="1"/><rect x="31.800" y="4" width="7.400" height="7.600" rx="1"/><rect x="40.900" y="4" width="5.200" height="7.600" rx="1"/></g><rect x="47.800" y="4" width="6" height="18" rx="1" fill="#1C2C45"/><path d="M56 4H60Q60.900 4 61.100 5L62.200 13H56Z" fill="#BFE3F7"/><rect x="62" y="17.500" width="2" height="2.600" rx=".6" fill="#FFCF70"/><circle class="wh" cx="13.500" cy="23.800" r="3.700"/><circle class="wh" cx="43" cy="23.800" r="3.700"/>'],
+  plane:[128,25,'<defs><linearGradient id="ctr" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient></defs><path d="M0 12.400H70V13.600H0ZM0 15.200H70V16.200H0Z" fill="url(#ctr)"/><g transform="translate(66 0)"><path d="M30 9.500L23 3.500H27L38.500 9.500Z" fill="#B7C7D8"/><path d="M2 13Q1 10 5 10L46 9.500Q56 9.800 60 13Q61.500 14.500 58 15.500Q52 17 44 17H14Q6 17 2 13Z" fill="#F2F6FA"/><path d="M3 11L.8 2H6.500L14 10Z" fill="#16A085"/><path d="M5 12.500L.8 16.200H4L13 12.800Z" fill="#B7C7D8"/><path d="M26 14.200L14.500 23.500H20L38 14.600Z" fill="#C6D4E2"/><path d="M52 11.300H55.500Q57.500 12 58.300 13H52Z" fill="#1C2C45"/><path d="M16 12.400H49" stroke="#1C2C45" stroke-width="1.300" stroke-dasharray="1.300 1.700"/><circle class="bl2" cx="15" cy="23.300" r="1.300" fill="#FF5A66"/></g>']};
+/* what, which way, speed in window steps a second, and when it sets off in each round (0 to 1). The plane is the fastest, but only by a little */
+const RIDES=[['auto',1,4,0],['car',-1,6.4,.17],['bike',1,5.6,.31],['plane',1,8.8,.44],['bus',1,4.5,.6],['suv',-1,6,.77]];
+const PARKED={auto:.17,car:.86,bike:.33,plane:.7,bus:.62,suv:.06};
+function traffic(svg,u){
+  const fig=svg.parentNode,W=svg.clientWidth,H=svg.clientHeight-(svg._foot||0),road=u*2.1,G=H-road,k=u/10,px=n=>n.toFixed(1)+'px';fig.querySelectorAll('.trf').forEach(x=>x.remove());
+  const q=svg.getBoundingClientRect(),z=fig.getBoundingClientRect(),at=`left:${q.left-z.left}px;top:${q.top-z.top}px;width:${W}px;height:${H}px`,sky=document.createElement('div'),rd=document.createElement('div');sky.className='trf sky';rd.className='trf';[sky,rd].forEach(d=>{d.style.cssText=at;d.setAttribute('aria-hidden','true')});
+  const T=(W+RIDE.auto[0]*k+u*4)/(RIDES[0][2]*u)*2.15*1000;
+  RIDES.forEach(([n,dir,v,when])=>{
+    const[w,h,pic]=RIDE[n],fly=n==='plane',e=document.createElement('div'),pw=w*k*(fly?1.25:1),ph=h*k*(fly?1.25:1),y=fly?u*2.7:(dir>0?G+road*.5:G+road*.98)-ph;e.className='rd';e.style.cssText=`width:${px(pw)};height:${px(ph)};top:${px(y)}`;
+    {const s=svgEl('svg',{viewBox:`0 0 ${w} ${h}`,width:pw.toFixed(1),height:ph.toFixed(1)});draw(s,dir>0?pic:`<g transform="translate(${w} 0) scale(-1 1)">${pic}</g>`);e.append(s)};(fly?sky:rd).append(e);
+    if(calm){e.style.transform=`translateX(${px(W*PARKED[n])})`;return}
+    const go=(W+pw+u*4)/(v*u)*1000,A=dir>0?-pw-u*2:W+u*2,B=dir>0?W+u*2:-pw-u*2,rise=fly?-u*1.5:0,f=Math.min(.98,go/T);
+    const run=e.animate([{transform:`translate(${px(A)},0)`,offset:0},{transform:`translate(${px(B)},${px(rise)})`,offset:f},{transform:`translate(${px(B)},${px(rise)})`,offset:1}],{duration:T,iterations:Infinity,delay:when*T,fill:'backwards'});run.currentTime=T*.13});
+  fig.prepend(sky);svg.after(rd)}
 
-/* ---------- log in with Google ---------- */
+/* ---------- the city of clients: each building is a place, each lit window is someone who lives there ---------- */
+/* windows on every floor from the top down, what stands on the roof, and the colour */
+const TOWN=[[[5,5,5],'clock','a'],[[4,4,4,4,4],'tank','c'],[[1,3,3,3,3,3,3,3,3],'slant','b'],[[2,2,3,3],'plants','a'],[[3,3,3,3,3],'dish','c'],[[1,1,2,2,2,2],'flag','b'],[[1,2,2],'umbrella','a']],BIG=[2,1,0,4,3,5,6],WPER=[1,2,5,10,20,50,100,200,500,1000],TALL=24;
+/* the biggest place gets the biggest building. Buildings grow when more people move in. Only when they are as tall as they can be, one window stands for more than one client */
+function townPlan(G){
+  const cap=fl=>total(fl)+(TALL-fl.length)*Math.max(...fl),per=WPER.find(s=>G.every((g,i)=>Math.ceil(g.l.length/s)<=cap(TOWN[BIG[i]][0])))||5000,B=TOWN.map(([fl,roof,col])=>({fl:fl.slice(),roof,col,g:null,on:0}));
+  G.forEach((g,i)=>{const b=B[BIG[i]];b.g=g;b.on=Math.ceil(g.l.length/per);while(total(b.fl)<b.on)b.fl.push(Math.max(...b.fl))});return{per,B}}
+function townSVG(W,P,o){
+  const most=Math.max(9,...P.B.map(b=>b.fl.length)),u=Math.min(o.u||16,(W-8)/33.4),wide=W>=720,sky=wide?u*2.6:u*1.7,road=u*2.1,foot=o.names&&wide?26:0,H=Math.round(sky+u*(most+1.7)+road),G=H-road,f=n=>n.toFixed(1),c=k=>`var(--c-${k})`;
+  let sd=o.seed||7;const R=()=>(sd=sd*16807%2147483647)/2147483647;let t='';
+  const n=new Date(),hr=n.getHours()+n.getMinutes()/60,mx=W*(wide?.55+.2*(((hr+6)%12)/12):.7+.2*(((hr+6)%12)/12)),my=sky*(wide?.62:.75);
+  t+=`<g class="ngt">${Array.from({length:wide?30:12},()=>`<circle class="star" cx="${f(R()*W)}" cy="${f(R()*(G-u*5))}" r="${f(.6+R()*.8)}" fill="${c('sk')}" opacity="${f(.35+R()*.5)}"/>`).join('')}<path d="M${f(mx)} ${f(my-u*.95)}a${f(u*.95)} ${f(u*.95)} 0 1 0 ${f(u*.95)} ${f(u*1.15)} ${f(u*.78)} ${f(u*.78)} 0 0 1 ${f(-u*.95)} ${f(-u*1.15)}z" fill="${c('sk')}"/></g><circle class="day" cx="${f(mx)}" cy="${f(my)}" r="${f(u*.95)}" fill="${c('sk')}"/>`;
+  for(let x=0;x<W;){const w=Math.min(W-x,u*(1.7+R()*2.1)),h=u*(1.6+R()*(Math.abs(x/W-.5)<.3?4.6:3))*most/9;t+=`<rect x="${f(x)}" y="${f(G-h)}" width="${f(Math.min(W-x,w+.6))}" height="${f(h)}" fill="${c('far')}"/>`;x+=w}
+  const tot=32.6*u,side=(W-tot)/2;let x=side,i=0;const all=total(P.B.map(b=>total(b.fl))),slow=Math.min(1,100/all);
+  if(wide&&side>u*11){ /* beside the road: trees and a chai stall */
+    const tree=(a,s)=>`<rect x="${f(a-u*.1)}" y="${f(G-u*1.2*s)}" width="${f(u*.2)}" height="${f(u*1.2*s)}" fill="${c('ln')}"/><circle cx="${f(a)}" cy="${f(G-u*1.7*s)}" r="${f(u*.95*s)}" fill="${c('tr')}"/>`,s=x-u*7.2;
+    t+=tree(s-u*2.2,1.25)+tree(s+u*5.6,1)+tree(x+tot+u*4.2,1.15)+tree(x+tot+u*6.8,.9);
+    t+=`<g><rect x="${f(s)}" y="${f(G-u*1.15)}" width="${f(u*3.6)}" height="${f(u*1.15)}" rx="2" fill="${c('c')}"/><rect x="${f(s+u*.15)}" y="${f(G-u*2.5)}" width="${f(u*.14)}" height="${f(u*1.5)}" fill="${c('ln')}"/><rect x="${f(s+u*3.3)}" y="${f(G-u*2.5)}" width="${f(u*.14)}" height="${f(u*1.5)}" fill="${c('ln')}"/>${[0,1,2,3,4,5].map(q=>`<path d="M${f(s-u*.25+q*u*.683)} ${f(G-u*2.9)}h${f(u*.69)}v${f(u*.62)}a${f(u*.345)} ${f(u*.3)} 0 0 1 ${f(-u*.69)} 0z" fill="${q%2?c('l'):'var(--coral)'}"/>`).join('')}<path d="M${f(s+u*1.35)} ${f(G-u*1.15)}v${f(-u*.42)}h${f(u*.72)}v${f(u*.42)}zM${f(s+u*2.07)} ${f(G-u*1.42)}l${f(u*.34)} ${f(-u*.12)}" fill="${c('ln')}" stroke="${c('ln')}" stroke-width="${f(u*.1)}"/><g class="stm" fill="none" stroke="${c('ck')}" stroke-width="1.4" stroke-linecap="round" opacity=".7">${[0,1,2].map(q=>`<path d="M${f(s+u*(1.5+q*.2))} ${f(G-u*1.72)}q3 -3 0 -6"/>`).join('')}</g></g>`}
+  if(o.names&&side>u*3){ /* the traffic light: green when everything works, red when something is broken */
+    const s=x+tot+u*1.3;t+=`<g class="sig bl" data-b="sig" tabindex="0" role="button"><rect class="fr" x="${f(s-u*1.1)}" y="${f(G-u*5.9)}" width="${f(u*2.2)}" height="${f(u*5.9)}"/><path d="M${f(s)} ${f(G)}V${f(G-u*3)}" stroke="${c('ln')}" stroke-width="${f(u*.2)}"/><rect x="${f(s-u*.62)}" y="${f(G-u*5.4)}" width="${f(u*1.24)}" height="${f(u*2.5)}" rx="${f(u*.34)}" fill="${c('dk')}" stroke="${c('ln')}" stroke-width="1"/><circle class="glr" cx="${f(s)}" cy="${f(G-u*4.72)}" r="${f(u*.85)}"/><circle class="glg" cx="${f(s)}" cy="${f(G-u*3.58)}" r="${f(u*.85)}"/><circle class="sgr" cx="${f(s)}" cy="${f(G-u*4.72)}" r="${f(u*.4)}"/><circle class="sgg" cx="${f(s)}" cy="${f(G-u*3.58)}" r="${f(u*.4)}"/></g>`}
+  P.B.forEach((B,bi)=>{
+    const fl=B.fl,roof=B.roof,m=Math.max(...fl),bw=(m+.9)*u,bh=(fl.length+.5)*u,y0=G-bh,cx=x+bw/2,fill=c(B.col),ww=u*.56,wh=u*.6;let b='',wins='',k=0;
+    if(roof==='slant')b=`<path d="M${f(x)} ${f(G)}V${f(y0+u*1.25)}L${f(x+bw)} ${f(y0-u*.75)}V${f(G)}Z" fill="${fill}"/>`;
+    else if(roof==='umbrella')b=`<rect x="${f(x)}" y="${f(y0+u*1.1)}" width="${f(bw)}" height="${f(bh-u*1.1)}" fill="${fill}"/><path d="M${f(x-u*.35)} ${f(y0+u*1.2)}L${f(cx)} ${f(y0-u*.55)}L${f(x+bw+u*.35)} ${f(y0+u*1.2)}Z" fill="${c('ln')}"/>`;
+    else fl.forEach((q,r)=>{if(r&&q===fl[r-1])return;const w=(q+.9)*u,xx=roof==='plants'?x:cx-w/2;b+=`<rect x="${f(xx)}" y="${f(y0+r*u)}" width="${f(w)}" height="${f(bh-r*u)}" fill="${fill}"/>`});
+    if(roof==='clock'){const cy=y0-u*.95,a=(hr%12)/12*6.283,z=(n.getMinutes()/60)*6.283;b=`<rect x="${f(cx-u*1.15)}" y="${f(y0-u*1.9)}" width="${f(u*2.3)}" height="${f(u*2)}" fill="${fill}"/><path d="M${f(cx-u*1.4)} ${f(y0-u*1.85)}L${f(cx)} ${f(y0-u*2.85)}L${f(cx+u*1.4)} ${f(y0-u*1.85)}Z" fill="${c('ln')}"/>`+b+`<circle cx="${f(cx)}" cy="${f(cy)}" r="${f(u*.74)}" fill="${c('ck')}"/><path d="M${f(cx)} ${f(cy)}L${f(cx+Math.sin(a)*u*.36)} ${f(cy-Math.cos(a)*u*.36)}M${f(cx)} ${f(cy)}L${f(cx+Math.sin(z)*u*.55)} ${f(cy-Math.cos(z)*u*.55)}" stroke="${c('dk')}" stroke-width="${f(u*.13)}" stroke-linecap="round"/>`}
+    if(roof==='tank')b+=[.55,2.75].map(q=>`<path d="M${f(x+q*u+u*.25)} ${f(y0)}v${f(-u*.4)}M${f(x+q*u+u*1.05)} ${f(y0)}v${f(-u*.4)}" stroke="${c('ln')}" stroke-width="${f(u*.12)}"/><rect x="${f(x+q*u)}" y="${f(y0-u*1.45)}" width="${f(u*1.3)}" height="${f(u*1.05)}" rx="${f(u*.22)}" fill="${c('dk')}"/><rect x="${f(x+q*u+u*.4)}" y="${f(y0-u*1.65)}" width="${f(u*.5)}" height="${f(u*.24)}" rx="1" fill="${c('dk')}"/>`).join('');
+    if(roof==='plants')b+=[[.55,0,.42],[1.25,0,.55],[2.1,0,.4],[3.15,2,.36],[3.6,2,.28]].map(q=>`<circle cx="${f(x+q[0]*u)}" cy="${f(y0+q[1]*u-u*q[2]*.55)}" r="${f(u*q[2])}" fill="${c('tr')}"/>`).join('');
+    if(roof==='dish')b+=`<path d="M${f(cx+u*.9)} ${f(y0)}v${f(-u*.75)}" stroke="${c('ln')}" stroke-width="${f(u*.13)}"/><path d="M${f(cx+u*.2)} ${f(y0-u*1.35)}a${f(u*.75)} ${f(u*.75)} 0 0 0 ${f(u*1.05)} ${f(u*1.05)}z" fill="${c('ln')}"/><rect x="${f(x+u*.4)}" y="${f(y0-u*.45)}" width="${f(u*1)}" height="${f(u*.45)}" fill="${c('ln')}"/>`;
+    if(roof==='flag')b+=`<path d="M${f(cx)} ${f(y0)}v${f(-u*1.9)}" stroke="${c('ln')}" stroke-width="${f(u*.13)}" stroke-linecap="round"/><path d="M${f(cx)} ${f(y0-u*1.9)}l${f(u*1.25)} ${f(u*.38)}l${f(-u*1.25)} ${f(u*.4)}z" fill="${c('fl')}"/>`;
+    if(roof==='umbrella'){const y=y0-u*.9,r=u*1.5;b+=`<path d="M${f(cx)} ${f(y+u*.5)}v${f(-u*1.6)}" stroke="${c('ln')}" stroke-width="${f(u*.13)}"/><path d="M${f(cx-r)} ${f(y)}a${f(r)} ${f(r*.86)} 0 0 1 ${f(r*2)} 0q${f(-r/4)} ${f(-u*.35)} ${f(-r/2)} 0q${f(-r/4)} ${f(-u*.35)} ${f(-r/2)} 0q${f(-r/4)} ${f(-u*.35)} ${f(-r/2)} 0q${f(-r/4)} ${f(-u*.35)} ${f(-r/2)} 0z" fill="var(--coral)"/>`}
+    for(let r=fl.length-1;r>=0;r--)for(let q=0;q<fl[r];q++){const rw=(fl[r]+.9)*u,rx=roof==='slant'&&fl[r]===1?x+bw-u*1.45:roof==='plants'?x+u*.45:cx-rw/2+u*.45;wins+=`<rect class="w" data-w="${k++}" style="--i:${f((i+k)*slow)}" x="${f(rx+q*u+(u-ww)/2)}" y="${f(y0+r*u+u*.2+(roof==='umbrella'&&!r?u*.12:0))}" width="${f(ww)}" height="${f(wh)}" rx="${f(u*.07)}"/>`}
+    i+=k;const top=roof==='clock'?u*2.9:roof==='flag'?u*2:roof==='umbrella'?u*2.3:roof==='tank'?u*1.7:roof==='dish'?u*1.4:u*.8;
+    t+=`<g class="bl" data-b="${bi}"${o.names?' tabindex="0" role="button"':''}><rect class="fr" x="${f(x-u*.3)}" y="${f(y0-top-u*.15)}" width="${f(bw+u*.6)}" height="${f(bh+top+u*.15)}"/><g class="bd">${b}</g>${wins}</g>`;
+    if(foot)t+=`<text class="lb" data-t="${bi}" data-m="${Math.floor((bw+u*.62)/7.4)}" x="${f(cx)}" y="${f(H+18)}" text-anchor="middle"></text>`;
+    x+=bw+u*.72});
+  t+=`<rect x="0" y="${f(G)}" width="${f(W)}" height="${f(road)}" fill="${c('road')}"/><path d="M0 ${f(G+road*.56)}H${f(W)}" stroke="${c('ln')}" stroke-width="1.5" stroke-dasharray="${f(u*.9)} ${f(u*.9)}" opacity=".6"/>`;
+  const N=W<600?15:30;t+=lastN(N).map((d,q)=>{const lx=W/N*(q+.5),ly=H-u*1.35;return`<g data-d="${d}"><path d="M${f(lx)} ${f(H)}V${f(ly)}" stroke="${c('ln')}" stroke-width="1.4"/><circle class="hl" cx="${f(lx)}" cy="${f(ly)}" r="${f(u*.62)}"/><circle class="lm" cx="${f(lx)}" cy="${f(ly)}" r="${f(Math.max(2,u*.2))}"/></g>`}).join('');
+  return{H:H+foot,u,foot,t}}
+/* draws the city once for each size. After that only lights and names change. lit(building,window) gives '' or the kind of light */
+function drawTown(v,P,o,lit,lamp){
+  const W=v.clientWidth;if(!W)return false;const key=[W,today(),P.per,...P.B.map(b=>b.fl.length)].join('|');
+  if(v._k!==key){v._k=key;const c=townSVG(W,P,o);v.setAttribute('viewBox',`0 0 ${W} ${c.H}`);v.style.height=c.H+'px';v._foot=c.foot;draw(v,c.t);v.getBoundingClientRect();traffic(v,c.u)}
+  v.querySelectorAll('.bl').forEach(g=>{const b=+g.dataset.b;g.querySelectorAll('.w').forEach((x,i)=>{const l=lit(b,i),k=l?'w '+l:'w';if(x.getAttribute('class')!==k)x.setAttribute('class',k)})});
+  v.querySelectorAll('[data-t]').forEach(t=>{const g=P.B[t.dataset.t].g,n=g?' '+g.l.length.toLocaleString('en-IN'):'',m=t.dataset.m-n.length,q=g?g.s||g.n:'';t.textContent=q&&(q.length>m?q.slice(0,Math.max(2,m-1))+'…':q)+n});
+  v.querySelectorAll('[data-d]').forEach(g=>{const l=lamp(g.dataset.d);g.children[1].classList.toggle('on',l);g.children[2].classList.toggle('on',l)});return true}
+
+/* ---------- a river of money: where it comes from and where it goes ---------- */
+/* G: the parts, each with a name, a colour and its lines [name, percent]. Built like the river on the client site */
+function river(v,G,inc,head){
+  const W=v.clientWidth;if(!W)return;cancelAnimationFrame(v._p);G=G.map(g=>({...g,p:total(g.b.map(q=>q[1]))}));
+  const tot=total(G.map(g=>g.p)),all=Math.max(100,tot),L=G.flatMap(g=>g.b),sm=W<520,H=sm?Math.max(200,66+L.length*39):Math.max(190,60+L.length*36.5),nw=12,mp=sm?29:31,gg=sm?14:18,x1=sm?W*.27:W*.36,x2=W-(sm?118:W>900?226:182),T=x=>x.toFixed(1),cut=(s,m)=>esc(s.length>m?s.slice(0,m-1)+'…':s);
+  const gap=K=>G.slice(1).map((g,i)=>Math.max(gg,38-(G[i].p+g.p)*K/2)),fit=K=>{const h=L.map(q=>q[1]*K),c=[Math.max(h[0]/2,13)+4],e=h.length-1;for(let i=1;i<=e;i++)c.push(c[i-1]+Math.max(mp,(h[i-1]+h[i])/2+6));return{h,c,end:Math.max(c[e]+Math.max(h[e]/2,16)+2,all*K+total(gap(K))+8)}};
+  let a=.3,z=6;for(let i=0;i<24;i++){const m=(a+z)/2;fit(m).end<=H?a=m:z=m}const{h,c}=fit(a),gs=gap(a),off=Math.max(0,(H-c[c.length-1]-Math.max(h[h.length-1]/2,16)-2)/2),mid=(H-all*a)/2;
+  let yi=mid,yg=(H-all*a-total(gs))/2,k=0,o='',lab='';
+  const rib=(xa,ya,xb,yy,hh,cl)=>{const m=T((xa+xb)/2);return`<path d="M${T(xa)} ${T(ya)}C${m} ${T(ya)} ${m} ${T(yy)} ${T(xb)} ${T(yy)}V${T(yy+hh)}C${m} ${T(yy+hh)} ${m} ${T(ya+hh)} ${T(xa)} ${T(ya+hh)}Z" fill="${cl}" opacity=".36"/>`};
+  G.forEach((g,gi)=>{const gh=g.p*a;let yo=yg;o+=rib(nw,yi,x1,yg,gh,g.c)+`<rect x="${T(x1)}" y="${T(yg)}" width="${nw}" height="${T(Math.max(2,gh))}" rx="3" fill="${g.c}"/>`;
+    lab+=`<text data-x="${T(x1)}" x="${T(x1+nw+6)}" y="${T(yg+gh/2-1)}">${cut(g.n,sm?14:22)}</text><text data-x="${T(x1)}" class="s" x="${T(x1+nw+6)}" y="${T(yg+gh/2+15)}">${+g.p.toFixed(1)}%</text>`;
+    g.b.forEach(q=>{const y=c[k]+off,hh=h[k++];o+=rib(x1+nw,yo,x2,y-hh/2,hh,g.c)+`<rect x="${T(x2)}" y="${T(y-Math.max(2,hh)/2)}" width="${nw}" height="${T(Math.max(2,hh))}" rx="3" fill="${g.c}"/>`;yo+=hh;
+      lab+=`<text data-x="${T(x2)}" x="${T(x2+nw+6)}" y="${T(y-1)}" style="font-size:${sm?11:13}px">${cut(q[0],sm?15:W>900?30:24)}</text><text data-x="${T(x2)}" class="s" x="${T(x2+nw+6)}" y="${T(y+13)}" style="font-size:${sm?11:12}px">${inr(inc*q[1]/100)}</text>`});
+    yi+=gh;yg+=gh+(gs[gi]||0)});
+  const id='pc-'+(river.n=(river.n||0)+1);v.setAttribute('viewBox',`0 0 ${W} ${T(H)}`);v.style.height=T(H)+'px';
+  draw(v,`<clipPath id="${id}"><rect x="-2" y="-2" width="9999" height="9999"/></clipPath><g class="bed">${o}</g><g class="rv" clip-path="url(#${id})">${o}</g><rect x="0" y="${T(mid)}" width="${nw}" height="${T(all*a)}" rx="3" fill="var(--ink)"/>${lab}<text x="${nw+6}" y="${T(H/2-1)}">${cut(head,sm?12:22)}</text><text class="s" x="${nw+6}" y="${T(H/2+15)}">${inr(inc)}</text>`);
+  v.setAttribute('role','img');v.setAttribute('aria-label',`${head} ${inr(inc)}: `+G.map(g=>g.n+' '+g.b.map(q=>q[0]+' '+inr(inc*q[1]/100)).join(', ')).join('. '))}
+/* the money runs from left to right over a pale copy of the river */
+function pour(v,ms=1500){
+  const q=v.querySelector('clipPath rect'),W=v.clientWidth,L=[...v.querySelectorAll('[data-x]')];if(calm||document.hidden||!q||!W)return;const t0=performance.now(),ez=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+  (function st(n){if(!q.isConnected)return;const p=Math.min(1,Math.max(0,(n-t0)/ms)),x=W*1.12*ez(p);q.setAttribute('width',p<1?x.toFixed(1):'9999');L.forEach(t=>t.style.opacity=p<1?Math.max(0,Math.min(1,(x-t.dataset.x)/(W*.1))).toFixed(2):'');if(p<1)v._p=requestAnimationFrame(st)})(t0)}
+const seen=(e,cb)=>{const io=new IntersectionObserver(l=>{if(l.some(x=>x.isIntersecting)){io.disconnect();cb()}},{threshold:.3});io.observe(e)};
+
+/* ---------- goals as towers, the score as a half circle ---------- */
+function towers(box,gl){
+  const W=box.clientWidth;if(!W||!gl.length)return;const sw=Math.max(104,Math.min(190,W/gl.length)),T=Math.max(W,sw*gl.length),G=196,H=246,f=n=>n.toFixed(1),x0=(T-sw*gl.length)/2;let t=`<path d="M0 ${G+.5}H${T}" stroke="var(--edge)" stroke-width="1.5"/>`,dl=0;
+  gl.forEach((g,n)=>{
+    const p=g.target>0?Math.min(100,g.saved/g.target*100):0,done=g.target>0&&g.saved>=g.target,fl=done?20:Math.max(p>0?1:0,Math.floor(p/5)),cx=x0+sw*(n+.5),tw_=Math.min(66,sw*.5),fh=4.7+Math.max(0,Math.min(1,(Math.log10(g.target||1)-3.4)/2.6))*2.9,L=cx-tw_/2,top=G-fl*fh;let b='';
+    for(let i=0;i<fl;i++){const y=G-(i+1)*fh;b+=`<g class="dr" style="--d:${dl}"><rect class="fl${done?' d':''}" x="${f(L)}" y="${f(y)}" width="${f(tw_)}" height="${f(fh-1.1)}"/>${[.16,.4,.64].map(q=>`<rect class="wn" x="${f(L+tw_*q)}" y="${f(y+fh*.24)}" width="${f(tw_*.14)}" height="${f(fh*.36)}" opacity="${done||i<fl-1?.95:.35}"/>`).join('')}</g>`;dl+=26}
+    if(!done)b=`<rect class="bp" x="${f(L)}" y="${f(G-20*fh)}" width="${f(tw_)}" height="${f(20*fh)}"/>`+b+`<path class="cr" d="M${f(L+tw_+9)} ${G}V${f(top-34)}M${f(L+tw_+17)} ${f(top-26)}H${f(L+4)}M${f(L+tw_+9)} ${f(top-34)}L${f(L+12)} ${f(top-26)}M${f(L+tw_+9)} ${f(top-34)}L${f(L+tw_+17)} ${f(top-26)}M${f(cx-tw_*.1)} ${f(top-26)}V${f(top-15)}"/><rect x="${f(cx-tw_*.34)}" y="${f(top-15)}" width="${f(tw_*.48)}" height="${f(fh-1.1)}" fill="var(--c-fl)"/>`;
+    else b+=`<path d="M${f(cx)} ${f(top)}V${f(top-26)}" stroke="var(--soft)" stroke-width="2"/><path d="M${f(cx)} ${f(top-26)}l22 7l-22 7z" fill="var(--c-fl)"/>`;
+    const mx=Math.floor(sw/7.6);t+=`<g>${b}<text x="${f(cx)}" y="${G+22}" text-anchor="middle">${esc(g.name.length>mx?g.name.slice(0,mx-1)+'…':g.name)}</text><text class="s" x="${f(cx)}" y="${G+40}" text-anchor="middle">${done?'Finished':Math.floor(p)+'% saved'}</text></g>`});
+  const v=svgEl('svg',{width:f(T),height:H,viewBox:`0 0 ${f(T)} ${H}`,role:'img','aria-label':'Goals as towers. '+gl.map(g=>g.name+': '+(g.target>0?Math.floor(Math.min(100,g.saved/g.target*100)):0)+'% saved').join(', ')});draw(v,t);box.replaceChildren(v)}
+function gauge(v){
+  const pt=(r,x)=>{const a=Math.PI*(1-x/100);return[(120+r*Math.cos(a)).toFixed(1),(125-r*Math.sin(a)).toFixed(1)]},k=pt(90,v);let t='';
+  for(let i=0;i<=30;i++){const p=i/30*100,q=pt(106,p),z=pt(i%5?111:115,p);t+=`<line x1="${q[0]}" y1="${q[1]}" x2="${z[0]}" y2="${z[1]}" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity="${v>0&&p<=v?.9:.18}"/>`}
+  return t+'<path d="M30 125A90 90 0 0 1 210 125" fill="none" stroke="var(--line)" stroke-width="16" stroke-linecap="round"/>'+(v>0?`<path d="M30 125A90 90 0 0 1 ${k[0]} ${k[1]}" fill="none" stroke="${v>=60?'#16A085':v>=40?'#F4B544':'#E45B64'}" stroke-width="16" stroke-linecap="round"/>`:'')+`<circle cx="${k[0]}" cy="${k[1]}" r="11" fill="#fff" stroke="#101D32" stroke-width="3"/>`}
+/* the days and times when someone spends most, from the entries of the last weeks */
+const HP=['Morning','Afternoon','Evening','Night'],HD=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],HC=['var(--cell)','var(--h1)','var(--h2)','var(--h3)','var(--h4)'];
+function heat(l){
+  const g=HP.map(()=>Array(7).fill(0));for(const x of l){const q=parseInt(x.t,10);if(!x.t||isNaN(q))continue;g[q<12?0:q<17?1:q<21?2:3][(parseD(x.d).getDay()+6)%7]+=x.a}
+  const mx=Math.max(...g.flat());if(!(mx>0))return null;return h('div.heat',{role:'img','aria-label':'Spends by day and time'},h('span'),HD.map(d=>h('span.d',null,d)),g.map((r,i)=>[h('span',null,HP[i]),r.map((v,j)=>h('i',{title:HD[j]+' '+HP[i].toLowerCase()+': '+inr(v),css:{background:HC[v<=0?0:Math.max(1,Math.ceil(v/mx*4))]}}))]))}
+
+/* ---------- soft light behind the page ---------- */
+const BGA=$('bg-a'),BGD=$('bg-d'),LUZ=[[0,150,150,.30,.34,.16,1.1,.5],[46,211,168,.20,.24,.12,1.7,-.35],[40,120,190,.22,.46,.18,.8,.28]];let pmx=-999,pmy=-999,bgT=0,bgK='';
+function aurora(c,t){
+  const W=160,H=64,wd=Math.max(.36,Math.min(1,(c.clientWidth||innerWidth)/1000));if(c.width!==W){c.width=W;c.height=H}const g=c.getContext('2d'),m=g.createImageData(W,H),d=m.data;
+  for(let x=0;x<W;x++){const u=x/W*6.283*wd+(1-wd)*1.2,q=LUZ.map(l=>[l[4]+.11*Math.sin(u*l[6]+t*l[7])+.06*Math.sin(u*2.3*l[6]-t*l[7]*1.4),l[3]*(.62+.38*Math.sin(u*.9+t*l[7]*.8+l[6]*3))]);
+    for(let y=0;y<H;y++){let r=0,e=0,b=0,a=0;for(let i=0;i<3;i++){const z=(y/H-q[i][0])/LUZ[i][5],v=q[i][1]*Math.exp(-z*z);r+=LUZ[i][0]*v;e+=LUZ[i][1]*v;b+=LUZ[i][2]*v;a+=v}const s=1/(a||1);a*=Math.min(1,(1-y/H)*2.5);const p=(y*W+x)*4;d[p]=r*s;d[p+1]=e*s;d[p+2]=b*s;d[p+3]=Math.min(255,a*255)}}
+  g.putImageData(m,0,0)}
+function dots(c,t){
+  const r=Math.min(devicePixelRatio||1,1.5),w=c.clientWidth,H=c.clientHeight,A=Math.round(w*r),B=Math.round(H*r);if(c.width!==A||c.height!==B){c.width=A;c.height=B}const g=c.getContext('2d'),s=w<600?26:30;g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,H);
+  for(let y=s/2;y<H;y+=s)for(let x=s/2;x<w;x+=s){const n=Math.max(0,1-Math.hypot(x-pmx,y-pmy)/150),v=.5+.5*Math.sin(x*.008+y*.011-t*.7);g.globalAlpha=.22+.3*v+.45*n;g.fillStyle=n>.05?'#2ED3A8':'#4C8FA3';const z=2+1.5*n;g.fillRect(x-z/2,y-z/2,z,z)}g.globalAlpha=1}
+const soft=()=>!S||!S.open||/^#?(overview)?$/.test(location.hash);
+function paint(t){const a=soft();BGA.hidden=!a;BGD.hidden=a;if(a){if(scrollY<620)aurora(BGA,t)}else dots(BGD,t)}
+function backdrop(){ /* on phones the light is painted once for each size and then left alone, so it costs no battery */
+  if(!still)return;const k=soft()+'|'+innerWidth+'x'+(soft()?0:innerHeight);if(k===bgK)return;bgK=k;paint(8)}
+if(still){addEventListener('hashchange',()=>setTimeout(backdrop,30));addEventListener('resize',backdrop)}
+else{(function loop(n){requestAnimationFrame(loop);if(document.hidden||n-bgT<33)return;bgT=n;paint(n/1000)})(0);addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){pmx=e.clientX;pmy=e.clientY}},{passive:true})}
+/* day and night: the new colours spread out from the button */
+const VT=!!document.startViewTransition&&!!window.chrome&&!calm&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+function switchTheme(b){
+  const H=document.documentElement,go=()=>{const l=H.dataset.fnd==='light';if(l)delete H.dataset.fnd;else H.dataset.fnd='light';try{localStorage.setItem('fdadm:theme',l?'dark':'light')}catch(e){}};if(!VT||document.hidden)return go();
+  const q=b.getBoundingClientRect(),x=q.left+q.width/2,y=q.top+q.height/2,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));H.classList.add('wave');const v=document.startViewTransition(go);for(const p of[v.ready,v.finished,v.updateCallbackDone])p.catch(()=>{});
+  v.ready.then(()=>H.animate({clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},{duration:620,easing:'cubic-bezier(.4,0,.2,1)',pseudoElement:'::view-transition-new(root)'}),()=>{});const end=()=>H.classList.remove('wave');v.finished.then(end,end)}
+function confetti(){if(calm)return;$('conf')?.remove();const c=document.createElement('canvas');c.id='conf';c.width=innerWidth;c.height=innerHeight;document.body.append(c);const x=c.getContext('2d'),co=['#2ED3A8','#F4B544','#5DADE2','#FF7A83','#ffffff'],q=Array.from({length:110},(_,i)=>({x:innerWidth/2+(Math.random()-.5)*160,y:innerHeight*.45,vx:(Math.random()-.5)*15,vy:-6-Math.random()*11,a:Math.random()*6,c:co[i%5]})),t0=performance.now();
+  (function f(n){const t=n-t0;if(t>1900||!c.isConnected)return c.remove();x.clearRect(0,0,c.width,c.height);x.globalAlpha=Math.max(0,Math.min(1,(1900-t)/600));q.forEach(o=>{o.x+=o.vx;o.y+=o.vy;o.vy+=.42;o.vx*=.985;o.a+=.18;x.save();x.translate(o.x,o.y);x.rotate(o.a);x.fillStyle=o.c;x.fillRect(-5,-3,10,6);x.restore()});requestAnimationFrame(f)})(t0)}
+/* ---------- the two locks: first Google, then the admin password ---------- */
 const SS={get(){try{return jp(sessionStorage.getItem('fdadm:g'))}catch(e){return null}},set(v){try{v?sessionStorage.setItem('fdadm:g',JSON.stringify(v)):sessionStorage.removeItem('fdadm:g')}catch(e){}}};
 const HOME=location.origin+location.pathname.replace(/[^/]*$/,'')===FB.home?FB.home:'';
+let STEP='google',pwOn=false;
+/* the city beside the login: with every lock that opens, more lights go on */
+const LP=townPlan([]);let LIT=0;
+function lights(n){if(n!=null)LIT=n;const v=$('lcty');if($('login').hidden)return;
+  const s=STEP==='new'?pwInfo($('pw').value,S?S.em:'','').s:4;
+  drawTown(v,LP,{u:innerWidth<700?15:24,seed:5},(b,i)=>LIT>1||(LIT===1&&(b===2?i<25*s/4-(STEP==='new'?0:12):(b*7+i*13)%2===0))||(LIT<1&&(b*7+i*13)%17===0)?'on':'',d=>LIT>1||parseD(d).getDate()%(LIT?2:4)===0)}
+new ResizeObserver(()=>lights()).observe($('lcty'));
+/* shows one step of the login: google, busy, pass (type the password) or new (choose one) */
+function step(k,t){
+  const two=k==='pass'||k==='new',q3=k==='ask';STEP=k;$('app').hidden=true;$('login').hidden=false;$('lg1').hidden=two||q3;$('lg2').hidden=!two;$('lg3').hidden=!q3;$('go').disabled=k==='busy'||!HOME;$('go').textContent=k==='busy'?'One moment…':'Continue with Google';
+  $('lk1').classList.toggle('on',two);$('lk2').classList.remove('on');$('lx').textContent=t||(HOME?'':'Login works only at '+FB.home);document.title='Fundora admin';
+  if(two){$('l2t').textContent=k==='new'?'Google knows you, '+S.em+'. Now choose your own admin password. You need it for every login here.':'Google knows you, '+S.em+'. Now the second lock.';$('pwl').textContent=k==='new'?'Your new admin password':'Your admin password';$('pwr').hidden=k!=='new';$('pwb').textContent=k==='new'?'Save and open the portal':'Open the portal';$('pw').value=$('pw2').value='';$('pw').type=$('pw2').type='password';$('pws').setAttribute('aria-pressed','false');pwHint();if(!touch)$('pw').focus()}
+  lights(two?1:0);backdrop()}
+const door=(t,busy)=>step(busy?'busy':'google',t);
+/* how strong a new password is */
+const pwBad=w=>{const q=pwInfo(w,S?S.em:'','');return w.length<10?'Use at least 10 characters.':q.s<2?q.t:q.s<3?'Make it a little longer, or add a number.':''};
+function pwHint(){const w=$('pw').value;$('pwt').textContent=STEP!=='new'?'':!w?'10 characters or more. Three words and a number work well. Write it down and keep it safe.':pwBad(w)||pwInfo(w,S?S.em:'','').t}
+$('pw').addEventListener('input',()=>{$('lx').textContent='';pwHint();if(STEP==='new')lights()});
+$('pws').addEventListener('click',()=>{const on=$('pw').type==='password';$('pw').type=$('pw2').type=on?'text':'password';$('pws').setAttribute('aria-pressed',on);$('pws').setAttribute('aria-label',on?'Hide password':'Show password');$('pw').focus()});
+$('pwx').addEventListener('click',()=>{if(!pwOn)out(' ')});
+
 async function toGoogle(){
   const n=rnd(),s=rnd();SS.set({s,n,t:Date.now()});if(!SS.get())throw 0;
   location.assign('https://accounts.google.com/o/oauth2/v2/auth?'+new URLSearchParams({client_id:FB.client,redirect_uri:HOME,response_type:'id_token',scope:'openid email',state:s,nonce:await sha(n),prompt:'select_account'}))}
@@ -160,69 +443,259 @@ async function back(q){
     const ask=x=>idt('signInWithIdp',{postBody:'id_token='+encodeURIComponent(tk)+'&providerId=google.com'+x,requestUri:FB.home,returnIdpCredential:false,returnSecureToken:true});
     try{j=await ask('')}catch(e){if(e.code!=='MISSING_OR_INVALID_NONCE')throw e;j=await ask('&nonce='+g.n)}
     if(!j.idToken||!j.refreshToken)return door('This Google account is not on the Fundora team.');const k=claims(j.idToken);
-    S={em:k.email||'',uid:j.localId,it:j.idToken,rt:j.refreshToken,ex:Date.now()+(+j.expiresIn||3600)*1000,at:(+k.auth_time||Date.now()/1000)*1000};
-    let on=true;try{await fs('/team/'+encodeURIComponent(S.em.toLowerCase()))}catch(e){if(e.code!=='NOT_FOUND'&&e.code!=='PERMISSION_DENIED')throw e;on=false}
-    /* someone who is not on the team: an account that Google login has just made for them goes away again */
-    if(!on){const t=S.it;S=null;if(j.isNewUser)await idt('delete',{idToken:t}).catch(()=>{});return door('This Google account is not on the Fundora team.')}
-    await fs(':commit',{writes:[logLine('in','')]});used=Date.now();$('login').hidden=true;$('app').hidden=false;$('bye').title='Logged in as '+S.em;await loadAll();if(S)route()}
+    S={em:k.email||'',uid:j.localId,it:j.idToken,rt:j.refreshToken,ex:Date.now()+(+j.expiresIn||3600)*1000,a:+k.auth_time||0,at:(+k.auth_time||Date.now()/1000)*1000,p0:performance.now(),open:false,nm:'',look:null};
+    let on=true;try{const d=await fs('/team/'+mailP());S.nm=F_(d,'name');S.own=d.fields?.own?.booleanValue===true}catch(e){if(e.code!=='NOT_FOUND'&&e.code!=='PERMISSION_DENIED')throw e;on=false}
+    if(!on)return await stranger(!!j.isNewUser);
+    /* is there a password already? The lock answers only this one question */
+    let has=true;try{await fs('/key/'+mailP())}catch(e){if(e.code==='NOT_FOUND')has=false;else if(e.code!=='PERMISSION_DENIED')throw e}
+    used=Date.now();step(has?'pass':'new')}
   catch(e){S=null;door(say(e))}}
-function door(t,busy){$('app').hidden=true;$('login').hidden=false;$('go').disabled=!!busy||!HOME;$('go').textContent=busy?'One moment…':'Continue with Google';$('lx').textContent=t||(HOME?'':'Login works only at '+FB.home)}
-/* logging out takes everything off the page and out of the memory */
-function out(t){S=null;tkP=null;C.clear();LOG=[];TEAM=null;OPEN=null;lastU='';Q={t:'',f:'all',s:'seen',n:50};$('m').replaceChildren();history.replaceState(null,'',location.pathname);door(t||'You are logged out.')}
+const mailP=()=>encodeURIComponent(S.em.toLowerCase());
+/* someone who is not on the team: the try is written down. They can ask to be let in, then the owner gets an email and decides */
+async function stranger(nu){
+  S.nu=nu;await fs(':commit',{writes:[{update:{name:FN+'/knock/'+S.uid,fields:{w:S_(S.em)}},updateTransforms:[now_]}]}).catch(()=>{});
+  let a=null;try{const d=await fs('/ask/'+mailP());a={s:F_(d,'s'),t:T_(d)}}catch(e){if(e.code!=='NOT_FOUND'&&e.code!=='PERMISSION_DENIED')throw e}askUI(a)}
+function askUI(a){
+  const s=a?a.s:'',may=s!=='new'&&s!=='no';step('ask');$('l3f').hidden=$('l3b').hidden=!may;
+  $('l3t').replaceChildren(h('b',null,S.em),...(s==='new'?[' asked for access '+ago(a.t)+'. The owner of Fundora decides. You get an email as soon as you can log in.']:s==='no'?[' was not approved by the owner of Fundora.']:[' is not on the Fundora team. You can ask for access: the owner gets an email and decides.']));
+  if(!may)gone3();else if(!touch)$('l3n').focus()}
+/* the account that Google login has just made for a stranger goes away again */
+function gone3(){const me=S;if(!me||!me.nu)return;me.nu=false;idt('delete',{idToken:me.it}).catch(()=>{})}
+$('l3x').addEventListener('click',()=>{if(pwOn)return;gone3();S=null;door('')});
+$('lg3').addEventListener('submit',async e=>{
+  e.preventDefault();if(pwOn||!S)return;const n=$('l3n').value.replace(/[<>@/:\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g,' ').replace(/\s+/g,' ').trim().slice(0,40);
+  if(!n){$('lx').textContent='Write your name.';return $('l3n').focus()}
+  pwOn=true;$('l3b').disabled=true;$('l3b').textContent='One moment…';$('lx').textContent='';const me=S;let x='';
+  try{await fs(':commit',{writes:[{update:{name:FN+'/ask/'+S.em.toLowerCase(),fields:{w:S_(S.em),n:S_(n),s:S_('new'),m:I_(0)}},updateTransforms:[now_]}]})}catch(q){x=q.code==='PERMISSION_DENIED'?'You asked today already. Please try again tomorrow.':say(q)}
+  pwOn=false;$('l3b').disabled=false;$('l3b').textContent='Ask for access';if(S!==me)return;if(x)$('lx').textContent=x;else{askUI({s:'new',t:Date.now()});$('l3x').focus()}});
+/* the password never leaves this page. A long code is made from it, slowly on purpose, so that guessing takes ages */
+const codeOf=async w=>hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc('fundora-admin|'+S.em.toLowerCase()),iterations:600000},await crypto.subtle.importKey('raw',enc(w.normalize('NFKC')),'PBKDF2',false,['deriveBits']),256));
+async function setKey(k){const l=logLine('key');await fs(':commit',{writes:[l,{update:{name:FN+'/key/'+S.em.toLowerCase(),fields:{h:S_(await sha(k)),l:S_(idOf(l.update))}},updateTransforms:[now_]}]})}
+/* one try. The database counts them: 5, then a break of 15 minutes. Right or wrong it does not say, so we ask for something that only an open door gives */
+async function openDoor(k){
+  const go_=first=>{const l=logLine('try'),f={a:I_(S.a),k:S_(k),l:S_(idOf(l.update))};return fs(':commit',{writes:[l,{update:{name:FN+'/door/'+S.em.toLowerCase(),fields:first?{...f,n:I_(1)}:f},...(first?{}:{updateMask:{fieldPaths:['a','k','l']}}),updateTransforms:[now_,...(first?[]:[{fieldPath:'n',increment:I_(1)}])]}]})};
+  const no=e=>e.code==='PERMISSION_DENIED';let r;try{r=await go_(true)}catch(e){if(!no(e))throw e;try{r=await go_(false)}catch(x){throw no(x)?fail('WAIT'):x}}
+  const n=+(r.writeResults?.[1]?.transformResults?.[1]?.integerValue||1);
+  try{const d=await fs('/look/'+mailP());S.look={d:+d.fields?.d?.integerValue||0,c:+d.fields?.c?.integerValue||0}}catch(e){if(no(e))throw Object.assign(fail('WRONG'),{left:5-n});if(e.code!=='NOT_FOUND')throw e;S.look={d:0,c:0}}}
+const PWX=e=>e.code==='WAIT'?'Too many wrong tries. Wait 15 minutes, then try again.':e.code==='WRONG'?e.left>0?`Wrong password. ${e.left===1?'1 more try':e.left+' more tries'}.`:'Wrong password. That was the last try. Wait 15 minutes, then try again.':say(e);
+$('lg2').addEventListener('submit',async e=>{
+  e.preventDefault();if(pwOn||!S)return;const w=$('pw').value,nu=STEP==='new',no=(t,i='pw')=>{$('lx').textContent=t;$(i).focus()};
+  if(!w)return no('Write your admin password.');if(nu){const b=pwBad(w);if(b)return no(b);if(w!==$('pw2').value)return no('The two passwords are not the same.','pw2')}
+  pwOn=true;$('pwb').disabled=true;$('pwb').textContent='One moment…';$('lx').textContent='';const me=S;
+  try{const k=await codeOf(w);if(nu)await setKey(k);await openDoor(k);if(S!==me)return;$('pw').value=$('pw2').value='';await enter()}
+  catch(x){if(S===me){if(nu&&x.code==='PERMISSION_DENIED')step('pass','There is already a password for this email. Type that one.');else{$('pwb').textContent=nu?'Save and open the portal':'Open the portal';$('pw').select();$('lx').textContent=PWX(x)}}}
+  finally{pwOn=false;$('pwb').disabled=false}});
+/* both locks are open */
+async function enter(){
+  S.open=true;used=Date.now();$('lk2').classList.add('on');lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk()]);const me=S,w=calm?0:900-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
+  if(S!==me)return;$('login').hidden=true;$('app').hidden=false;$('bye').title='Logged in as '+S.em;sawLast();route();setTimeout(checks,800)}
+/* logging out shuts the door in the database too, takes everything off the page and out of the memory */
+function out(t){
+  const me=S;S=null;tkP=null;if(me&&me.open)net(FS+':commit',{writes:[{update:{name:FN+'/door/'+me.em.toLowerCase(),fields:{a:I_(0),k:S_(''),n:I_(0)}},updateMask:{fieldPaths:['a','k','n']}}]},{tok:me.it,keep:true}).catch(()=>{});
+  wipe();$('m').replaceChildren();$('tip').hidden=true;history.replaceState(null,'',location.pathname);door(t||'You are logged out.')}
 $('bye').addEventListener('click',()=>out());
 for(const k of['pointerdown','keydown','wheel','touchmove'])addEventListener(k,()=>{if(S&&Date.now()-used>QUIET)out('You were logged out after 15 quiet minutes.');else used=Date.now()},{passive:true,capture:true});
 function watch(){if(!S)return;if(Date.now()-used>QUIET)out('You were logged out after 15 quiet minutes.');else if(Date.now()-S.at>LONG)out('4 hours are over. Please log in again.')}
-setInterval(watch,10000);document.addEventListener('visibilitychange',watch);
-let toT;function toast(t){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toT);toT=setTimeout(()=>e.hidden=true,4000)}
+setInterval(watch,10000);
+/* when this page is not in front, for example in the list of open apps on a phone, it is covered */
+document.addEventListener('visibilitychange',()=>{document.documentElement.classList.toggle('cov',document.hidden&&!!S);watch()});
+/* the lock refused something that should work: somebody logged in somewhere else, or the time is over */
+async function refused(e){if(!S||!S.open||e.code!=='PERMISSION_DENIED')return false;try{await fs('/look/'+mailP())}catch(x){if(x.code==='PERMISSION_DENIED'){out(SAY.SHUT);return true}}return false}
+/* ---------- problems: what broke on the website, told by the browsers of the people who were there. No names, no amounts ---------- */
+let BN=[],DN=new Map(),bugT='',CK=null,ckOn=false,SRC=null;
+const PG={home:'Home',track:'Daily tracker',salary:'Income',budget:'Budget plan',health:'Health score',sheet:'Balance sheet',goals:'Goals',news:'News',welcome:'the welcome page',login:'the login page',overview:'Overview',clients:'Clients',problems:'Problems',log:'Log',team:'Team',c:'a client\'s page'};
+const COPY='Press "Copy for Claude" and paste it to Claude. It says exactly where to look.',LIMIT='The free plan has a limit for each day. It starts again at about 1 in the afternoon. If you see this often, it is time for the paid plan.';
+/* what happened in plain words, what to do, and how bad it is: 3 needs repair, 2 keep an eye on it, 1 nothing to do */
+const KN={
+  'login|QUOTA_EXCEEDED':['Google sends no more emails today','The free plan has a limit for emails. It works again tomorrow. People with Gmail can still log in with one press.',2],
+  'login|OPERATION_NOT_ALLOWED':['One way to log in is switched off','Open Firebase, then Authentication, then Sign-in method. Google and Email must both be on.',3],
+  'login|RESOURCE_EXHAUSTED':['The free limit of the day is used up',LIMIT,3],'save|RESOURCE_EXHAUSTED':['The free limit of the day is used up',LIMIT,3],
+  'login|NOSTORE':['A browser blocked the Google login','Nothing to repair. That browser is set very strict. The person can log in with email instead.',1],
+  'save|STORAGE_FULL':['A phone or computer is full','Nothing to repair. That browser had no space left to save the last change.',1],
+  'save|REFUSED':['The database refused to save an entry',COPY+' The entry is still on that person\'s device.',3],
+  'save|PERMISSION_DENIED':['The database refused to save something',COPY,3],'save|INVALID_ARGUMENT':['The database did not understand an entry',COPY,3],
+  'code|BLANK':['The website opened without showing a page',COPY,3],'block|CONNECT_BLOCKED':['The website tried to reach an address that is not allowed',COPY,3],
+  'slow|SLOW_9':['The website opened slowly','It took more than 9 seconds. If it is only a few people, it is usually their internet.',1],'slow|SLOW_15':['The website opened very slowly','It took more than 15 seconds. If it is only a few people, it is usually their internet.',1],'slow|SLOW_25':['The website opened very slowly','It took more than 25 seconds. If it is only a few people, it is usually their internet.',1],
+  'test|TEST':['This is only a test','It works: a problem on the website shows up here just like this. You can mark it as solved.',1]};
+const SHORT_=/^(UNAVAILABLE|INTERNAL|DEADLINE_EXCEEDED|ABORTED|CANCELLED|UNKNOWN|HTTP_5\d\d)$/;
+function about(k,m,p){
+  const q=KN[k+'|'+m];if(q)return q;if((k==='save'||k==='login')&&SHORT_.test(m))return['Google did not answer for a moment','Usually nothing to do. The website tries again by itself.',1];
+  if(k==='login')return['A login did not work',COPY,3];if(k==='save')return['Something could not be saved online',COPY,3];if(k==='admin')return['Something in this admin portal broke',COPY,3];if(k==='block')return KN['block|CONNECT_BLOCKED'];if(k==='slow')return KN['slow|SLOW_9'];if(k==='test')return KN['test|TEST'];
+  return['Something broke'+(PG[p]?' on '+(/^(the|a) /.test(PG[p])?PG[p]:'the page '+PG[p]):' on the website'),COPY,3]}
+/* a short number for a problem, so that "solved" can be remembered */
+function numOf(t){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(16).padStart(14,'0')}
+const KD=['code','login','save','slow','block','admin','test'];
+function bugOf(d){const k=F_(d,'k');return{id:idOf(d),k:KD.includes(k)?k:'code',m:F_(d,'m').slice(0,200),w:F_(d,'w').slice(0,200),p:F_(d,'p').slice(0,20),b:F_(d,'b').slice(0,60),v:F_(d,'v').slice(0,30),t:T_(d),ut:d.fields?.t?.timestampValue||''}}
+/* anyone on the internet could write such a note. So only words that stand in our own code or in the usual messages of browsers are shown */
+const inCode=w=>(!!SRC&&SRC.has(w))||SELF().has(w),okTxt=t=>/^[A-Z][A-Z0-9_]{1,60}$/.test(t)?t:plainWords(t,inCode),okWhere=t=>t.split(' < ').map(x=>{const m=/^([\w$. ]{0,40}):(\d{1,7}):(\d{1,7})$/.exec(x);return m?(m[1]&&(m[1]==='start'||m[1].split('.').every(inCode))?m[1]:'…')+':'+m[2]+':'+m[3]:/^[a-z ]{1,20}$/.test(x)?x:'…'}).join(' < '),okBr=t=>/^(Chrome|Safari|Firefox|Edge|Opera|Samsung Internet|Instagram|Facebook|Snapchat|LinkedIn|A browser inside an app|Another browser)( \d{1,4})? on (Android|iPhone|iPad|Windows|Mac|Linux|Chromebook|an unknown system)$/.test(t)?t:'Another browser';
+async function loadBugs(){
+  const from=new Date(Date.now()-30*864e5).toISOString(),q=(op,v,dir,limit)=>({from:[{collectionId:'bugs'}],where:{fieldFilter:{field:{fieldPath:'t'},op,value:{timestampValue:v}}},orderBy:[{field:{fieldPath:'t'},direction:dir}],limit});
+  const[b,d]=await Promise.all([run('',q('GREATER_THAN',from,'DESCENDING',400)),run('',{from:[{collectionId:'done'}],limit:300})]);BN=b.map(bugOf);bugT=BN.length?BN[0].ut:from;DN=new Map(d.map(x=>[idOf(x),T_(x)]));
+  /* notes older than 60 days go away by themselves */
+  run('',q('LESS_THAN',new Date(Date.now()-60*864e5).toISOString(),'ASCENDING',50)).then(o=>o.length&&fs(':commit',{writes:o.map(x=>({delete:x.name}))})).catch(()=>{})}
+async function newBugs(){
+  if(!bugT)return 0;const r=await run('',{from:[{collectionId:'bugs'}],where:{fieldFilter:{field:{fieldPath:'t'},op:'GREATER_THAN',value:{timestampValue:bugT}}},orderBy:[{field:{fieldPath:'t'},direction:'ASCENDING'}],limit:200});
+  for(const d of r){const b=bugOf(d);if(!BN.some(x=>x.id===b.id))BN.unshift(b);if(b.ut>bugT)bugT=b.ut}return r.length}
+/* the same problem from many people is one line */
+function problems(){
+  const M=new Map();
+  for(const b of BN){const id=numOf([b.k,b.m,/^(code|admin|block)$/.test(b.k)?b.w.split(':')[0]:''].join('|')),g=M.get(id)||{id,k:b.k,m:b.m,n:0,last:0,first:1/0,p:new Map(),b:new Map(),v:new Map(),w:b.w};g.n++;if(b.t>g.last)g.last=b.t;if(b.t<g.first)g.first=b.t;for(const[x,y]of[['p',b.p],['b',okBr(b.b)],['v',/^20\d\d-\d\d-\d\d\.\d{4}$/.test(b.v)?b.v:'unknown']])g[x].set(y,(g[x].get(y)||0)+1);M.set(id,g)}
+  return[...M.values()].map(g=>{const d=DN.get(g.id)||0,top=[...g.p].sort((a,b)=>b[1]-a[1])[0][0],[t,todo,sev]=about(g.k,g.m,top);return{...g,t,todo,sev,st:!d?'open':g.last>d?'back':'done'}}).sort((a,b)=>b.sev-a.sev||b.last-a.last)}
+const openNow=()=>problems().filter(p=>p.st!=='done'),bad=()=>(CK||[]).filter(c=>c.ok===false);
+/* the state of everything in one word: ok, look (small things) or bad */
+const state=()=>bad().length||openNow().some(p=>p.sev>2)?'bad':openNow().length?'look':'ok';
+function badge(){const n=openNow().length+bad().length,e=$('pcn');e.hidden=!n;e.textContent=n>99?'99+':n;e.dataset.s=state();e.setAttribute('aria-label',many(n,'open problem'))}
 
+/* ---------- checks that run by themselves: does everything answer, and is the lock still shut for strangers? ---------- */
+const sec=ms=>ms<950?'less than a second':(ms/1000).toFixed(1)+' seconds';
+const CHECK=[
+  ['Client website',async()=>{const t=performance.now(),r=await fetch(FB.site,{credentials:'omit',cache:'no-store',redirect:'error'}).catch(()=>{throw fail('NET')});if(!r.ok)return[false,'It does not open (error '+r.status+'). If you changed something on GitHub, wait 10 minutes. Then tell Claude.'];const x=await r.text(),v=(/<meta name="fundora-version" content="(20\d\d-\d\d-\d\d)\.(\d\d)(\d\d)">/.exec(x)||[]);SRC=new Set(x.replace(/<style>[\s\S]*?<\/style>/g,'').match(/[A-Za-z_$][\w$]*/g)||[]);if(!/<title>Fundora/.test(x))return[false,'A page opens, but it is not Fundora. Tell Claude.'];return[true,'It opened in '+sec(performance.now()-t)+'.'+(v[1]?' Version of '+day(parseD(v[1]),true)+', '+v[2]+':'+v[3]+'.':'')]}],
+  ['Login service',async()=>{const t=performance.now(),j=await net('https://identitytoolkit.googleapis.com/v1/projects?key='+FB.key);const d=(j&&j.authorizedDomains)||[];return d.length&&!d.includes(new URL(FB.site).hostname)?[false,'Google does not know our website any more. Tell Claude.']:[true,'Google answered in '+sec(performance.now()-t)+'.']}],
+  ['Email sender',async()=>{let d=null;try{d=await fs('/live/mail')}catch(e){if(e.code!=='NOT_FOUND')throw e}const t=d?T_(d):0,n=+d?.fields?.n?.integerValue||0,m=Math.round((S.at+performance.now()-S.p0-t)/6e4);
+    if(!t)return[false,'It is not switched on yet, so Google\'s own service sends the emails. They land in spam more often.'];if(m>6)return[false,'It has not worked since '+ago(t)+'. Until then Google\'s own service sends the emails, and they land in spam more often. Tell Claude.'];return[true,'It works. '+(n?many(n,'email')+' left for today.':'All emails for today are used up. Until tomorrow Google\'s own service sends them.')]}],
+  ['Database',async()=>{const t=performance.now();await fs('/team/'+mailP());return[true,'It answered in '+sec(performance.now()-t)+'.']}],
+  /* asks for data like a stranger, without any login. The right answer is a refusal, each time */
+  ['The lock',async()=>{const L=['clients','users','log','team','door','key','look','ask','post','bugs'],r=await Promise.all(L.map(c=>net(FS+':runQuery',{structuredQuery:{from:[{collectionId:c}],limit:1}}).then(()=>c,e=>e.code==='PERMISSION_DENIED'?'':e.code==='NET'?'NET':'?'))),o=r.filter(x=>x&&x!=='NET'&&x!=='?');if(o.length)return[false,'Strangers can read '+o.join(', ')+'! Tell Claude at once.'];if(r.some(x=>x))throw fail('NET');return[true,'We tried it like a stranger, '+L.length+' times. It stayed shut each time.']}]];
+async function checks(show){
+  if(!S||!S.open||ckOn)return;ckOn=true;const me=S,was=state();if(show===true){CK=null;pbDraw()}
+  const r=await Promise.all(CHECK.map(async([n,f])=>{try{const[ok,t]=await f();return{n,ok,t}}catch(e){return e.code==='NET'?{n,ok:null,t:'No answer. Is your internet on?'}:{n,ok:false,t:e.code==='RESOURCE_EXHAUSTED'?LIMIT:'It answered with an error ('+st(e.code||e.name)+'). Tell Claude.'}}}));
+  ckOn=false;if(S!==me)return;CK=r;CK.at=Date.now();badge();pbDraw();if(state()!==was||show!==true)ovState()}
+setInterval(()=>{if(S&&S.open&&!document.hidden)checks()},3e5);
+
+/* ---------- the page ---------- */
+const ICO={ok:'M5 12.500l4.500 4.500L19 7.500',no:'M12 6.500v7M12 17.300v.200',q:'M9 9.200a3 3 0 1 1 4.300 2.700c-.900.450-1.300 1-1.300 2M12 17.300v.200',door:'M7.500 11V8a4.500 4.500 0 0 1 9 0v3M5 11h14v9.500H5z',eye:'M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12zM12 9.200a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600z',out:'M6 6l12 12M18 6L6 18',key:'M4 15.500a4 4 0 1 0 8 0 4 4 0 1 0-8 0M10.900 12.600L19.500 4M15.500 8l3 3'};
+const ico=(k,c='')=>{const v=svgEl('svg',{viewBox:'0 0 24 24','aria-hidden':'true',class:'ic '+c});v.append(svgEl('path',{d:ICO[k]}));return v};
+const list=m=>[...m].filter(x=>x[0]).sort((a,b)=>b[1]-a[1]).map(([n,c])=>n+(c>1?' ('+c+')':'')).join(', ')||'–';
+const forClaude=p=>['Fundora problem, please repair:','What: '+p.k+' | '+okTxt(p.m),'Where: '+okWhere(p.w),'Page: '+(list(p.p)),'Version: '+list(p.v),'Browser: '+list(p.b),`Seen ${p.n} times, first ${new Date(p.first).toLocaleString('en-IN')}, last ${new Date(p.last).toLocaleString('en-IN')}`].join('\n');
+async function copyIt(t,b){
+  let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){const a=h('textarea',{class:'offs','aria-hidden':'true'},t);document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(x){}a.remove();b.focus()}
+  toast(ok?'Copied. Now paste it to Claude.':'Your browser does not let us copy. Open the details and copy them by hand.')}
+async function solve(p,b,undo){
+  b.disabled=true;try{await fs(':commit',{writes:[undo?{delete:FN+'/done/'+p.id}:{update:{name:FN+'/done/'+p.id,fields:{w:S_(S.em)}},updateTransforms:[now_]}]});if(undo)DN.delete(p.id);else DN.set(p.id,Math.max(Date.now(),p.last));badge();pbDraw();toast(undo?'It is open again.':'Marked as solved. If it happens again, it comes back here.')}catch(e){if(await refused(e))return;b.disabled=false;toast(say(e))}}
+async function testBug(b){
+  b.disabled=true;try{const d=Math.floor((S.at+performance.now()-S.p0)/864e5);DN.delete(numOf('test|TEST|'));
+    for(let i=0;;i++)try{await net(FS+':commit',{writes:[{update:{name:FN+'/bugs/'+d+'_'+String(Math.floor(Math.random()*200)).padStart(3,'0'),fields:{k:S_('test'),m:S_('TEST'),w:S_('start:1:1'),p:S_('home'),b:S_(myBrowser()),v:S_(VER),d:I_(d)}},updateTransforms:[now_],currentDocument:{exists:false}}]});break}catch(e){if(i>4||e.code==='NET')throw e}
+    await fs(':commit',{writes:[{delete:FN+'/done/'+numOf('test|TEST|')}]}).catch(()=>{});await newBugs();badge();pbDraw();toast('The test problem has arrived.')}catch(e){if(await refused(e))return;toast(say(e))}b.disabled=false}
+function myBrowser(){
+  const u=navigator.userAgent,os=/iPhone|iPod/.test(u)?'iPhone':/iPad/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'iPad':/Android/.test(u)?'Android':/Windows/.test(u)?'Windows':/CrOS/.test(u)?'Chromebook':/Mac OS X/.test(u)?'Mac':/Linux/.test(u)?'Linux':'an unknown system';
+  for(const x of[[/Instagram/,'Instagram'],[/FBAN|FBAV/,'Facebook'],[/Snapchat/,'Snapchat'],[/LinkedInApp/,'LinkedIn'],[/SamsungBrowser\/(\d+)/,'Samsung Internet'],[/OPR\/(\d+)/,'Opera'],[/Edg(?:A|iOS)?\/(\d+)/,'Edge'],[/F(?:irefox|xiOS)\/(\d+)/,'Firefox'],[/; wv\)/,'A browser inside an app'],[/(?:Chrome|CriOS)\/(\d+)/,'Chrome'],[/Version\/(\d+)[\d.]*.* Safari/,'Safari']]){const m=x[0].exec(u);if(m)return(x[1]+(m[1]?' '+m[1]:'')+' on '+os).slice(0,60)}
+  return('Another browser on '+os).slice(0,60)}
+function bugCard(p){
+  const s=p.st==='done'?0:p.sev,d=h('details',null,h('summary',null,'Details'),h('dl.mini',null,[['What',okTxt(p.m)||'–'],['Where',okWhere(p.w)||'–'],['Page',list(new Map([...p.p].map(([k,n])=>[PG[k]||'',n])))],['Browser',list(p.b)],['Version',list(p.v)],['First seen',ago(p.first)]].map(([a,b])=>[h('dt',null,a),h('dd',null,b)])),s<3?h('p.more',null,h('button.btn',{type:'button',on:{click:e=>copyIt(forClaude(p),e.currentTarget)}},'Copy for Claude')):null);
+  return h('article.bug',{'data-s':s},h('div.bh',null,ico(s===3?'no':s?'q':'ok','s'+s),h('div',null,h('h3',null,p.t),h('p.soft',null,(p.n===1?'Seen once, ':'Seen '+p.n.toLocaleString('en-IN')+' times, last ')+ago(p.last)+(p.st==='back'?'. It came back after it was solved.':'.')))),
+    p.st==='done'?null:h('p',null,p.todo),d,h('div.act',null,p.st==='done'?h('button.btn',{type:'button',on:{click:e=>solve(p,e.currentTarget,1)}},'Open it again'):[s===3?h('button.btn.go',{type:'button',on:{click:e=>copyIt(forClaude(p),e.currentTarget)}},'Copy for Claude'):null,h('button.btn',{type:'button',on:{click:e=>solve(p,e.currentTarget)}},'Mark as solved')]))}
+let pbAll=false;
+function pbPage(){put(h('div',{id:'pb'}));pbDraw()}
+function pbDraw(){
+  const box=$('pb');if(!box||!S)return;const P=problems(),O=P.filter(p=>p.st!=='done'),D=P.filter(p=>p.st==='done'),s=state(),open=[...box.querySelectorAll('.bug details')].filter(x=>x.open).map(x=>x.closest('.bug').querySelector('h3').textContent);
+  box.replaceChildren(...[h('div.hero',{'data-s':CK?s:''},h('div.sgn',{'aria-hidden':'true'},h('i.r'),h('i.y'),h('i.g')),h('div',null,h('h1',null,!CK?'Checking everything…':s==='ok'?'Everything works':bad().length?'Something does not answer':s==='bad'?O.filter(p=>p.sev>2).length===1?'One problem needs repair':O.filter(p=>p.sev>2).length+' problems need repair':'Everything works, with small things to know'),h('p.soft',null,CK?'Checked '+ago(CK.at)+'. This page checks again every 5 minutes.':'This takes a few seconds.')),
+      h('div.act',null,h('button.btn',{type:'button',disabled:!CK,on:{click:()=>checks(true)}},'Check now'),h('button.btn',{type:'button',on:{click:e=>testBug(e.currentTarget)}},'Make a test problem'))),
+    h('div.chk',null,(CK||CHECK.map(c=>({n:c[0],ok:undefined,t:'One moment…'}))).map(c=>h('div',{'data-s':c.ok===true?'ok':c.ok===false?'bad':'q'},c.ok===undefined?h('div.spin.sm'):ico(c.ok===true?'ok':c.ok===false?'no':'q'),h('div',null,h('b',null,c.n),h('p',null,c.t))))),
+    h('section',null,h('div.head',null,h('h2',null,'What broke for clients'),h('p.soft',null,'The last 30 days. We never see who it was.')),O.length?h('div.bugs',null,O.map(bugCard)):h('p.none.box',null,'Nothing is broken. When something breaks for a client, it shows up here within a minute.')),
+    BN.length?h('section',null,h('h2',null,'Problems, day by day'),dayBars(14)):null,
+    D.length?h('section',null,h('h2',null,'Solved'),h('div.bugs',null,(pbAll?D:D.slice(0,4)).map(bugCard)),D.length>4&&!pbAll?h('p.more',null,h('button.btn',{type:'button',on:{click:()=>{pbAll=true;pbDraw()}}},'Show all '+D.length)):null):null].filter(Boolean));
+  box.querySelectorAll('.bug').forEach(b=>{if(open.includes(b.querySelector('h3').textContent))b.querySelector('details').open=true})}
+function dayBars(n){const L=lastN(n),N=L.map(d=>BN.filter(b=>{const x=new Date(b.t);return x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate())===d}).length),mx=Math.max(1,...N);return h('div.wk.dd',null,L.map((d,i)=>h('div',null,h('b',null,N[i]||''),h('i',{css:{'--h':(N[i]/mx*90).toFixed(0)},'aria-hidden':'true'}),h('span',null,day(parseD(d),false)))))}
+/* a problem in this portal itself lands in the same list */
+let ownN=0;
+function ownBug(e,w){
+  try{if(!S||!S.open||ownN>2||!(e instanceof Error)||typeof e.code==='string')return;ownN++;const d=Math.floor((S.at+performance.now()-S.p0)/864e5),fn=(/at (?:async )?([\w$.]+) \(/.exec(e.stack||'')||/^([\w$.]+)@/m.exec(e.stack||'')||['','start'])[1],pos=/:(\d+):(\d+)/.exec(e.stack||'')||['',0,0],own=x=>SELF().has(x);
+    net(FS+':commit',{writes:[{update:{name:FN+'/bugs/'+d+'_'+String(Math.floor(Math.random()*200)).padStart(3,'0'),fields:{k:S_('admin'),m:S_(e.name+': '+plainWords(e.message,own)),w:S_(fn.slice(0,40)+':'+pos[1]+':'+pos[2]),p:S_((/^#([a-z]{1,12})/.exec(location.hash)||['','overview'])[1]),b:S_(myBrowser()),v:S_(VER),d:I_(d)}},updateTransforms:[now_],currentDocument:{exists:false}}]}).catch(()=>{})}catch(x){}}
+let selfW=null;const SELF=()=>selfW=selfW||new Set([].concat(...[...document.scripts].map(s=>s.textContent.match(/[A-Za-z_$][\w$]*/g)||[])));
+addEventListener('error',e=>ownBug(e.error));addEventListener('unhandledrejection',e=>ownBug(e.reason));
 /* ---------- the clients ---------- */
-let C=new Map(),lastU='',LOG=[],TEAM=null,OPEN=null,Q={t:'',f:'all',s:'seen',n:50},full=true,readAt=0;
-const idOf=d=>d.name.slice(d.name.lastIndexOf('/')+1),UID=/^[A-Za-z0-9_-]{1,128}$/;
+let C=new Map(),lastU='',LOG=[],KNOCK=[],TEAM=null,ASKS=[],OPEN=null,Q={t:'',f:'all',s:'seen',n:50},full=true,readAt=0,PICK=null,LASTIN=null;
+const UID=/^[A-Za-z0-9_-]{1,128}$/;
+/* everything that came from the database goes out of the memory */
+function wipe(){C.clear();LOG=[];KNOCK=[];TEAM=null;ASKS=[];OPEN=null;lastU='';Q={t:'',f:'all',s:'seen',n:50};PICK=null;LASTIN=null;BN=[];DN=new Map();bugT='';CK=null;ckOn=false;for(const k in TW)delete TW[k]}
 function client(d){
   const f=d.fields||{},x=jp(f.s?.stringValue||''),s=isO(x)?x:null;
   return{id:idOf(d),name:st(f.name?.stringValue)||'No name',email:st(f.email?.stringValue,160),age:Math.round(+f.age?.integerValue||0),at:Date.parse(f.at?.timestampValue)||0,u:Date.parse(f.u?.timestampValue)||0,ut:f.u?.timestampValue||'',
     s:s&&{m:st(s.m,7),k:s.k==='s'||s.k==='p'?s.k:'',i:nn(s.i),ct:st(s.ct,30),cr:[1,2,3].includes(s.cr)?s.cr:0,lm:nn(s.lm),sm:nn(s.sm),sl:nn(s.sl),gn:nn(s.gn),gs:nn(s.gs),gt:nn(s.gt),ow:nn(s.ow),oe:nn(s.oe),hs:typeof s.hs==='number'?Math.round(nn(s.hs,100)):null}}}
-const DESC=[{field:{fieldPath:'u'},direction:'DESCENDING'},{field:{fieldPath:'__name__'},direction:'DESCENDING'}];
+const DESC=[{field:{fieldPath:'u'},direction:'DESCENDING'},{field:{fieldPath:'__name__'},direction:'DESCENDING'}],BYT=[{field:{fieldPath:'t'},direction:'DESCENDING'}];
 async function loadAll(){
   const n=new Map();let cur=null;full=false;
   for(let i=0;i<10&&!full;i++){const r=await run('',{from:[{collectionId:'clients'}],orderBy:DESC,limit:300,...(cur?{startAt:{values:cur,before:false}}:{})});for(const d of r)if(UID.test(idOf(d)))n.set(idOf(d),client(d));if(r.length<300)full=true;else{const l=r[r.length-1];cur=[{timestampValue:l.fields.u.timestampValue},{referenceValue:l.name}]}}
   C=n;lastU=[...C.values()].reduce((a,c)=>c.ut>a?c.ut:a,'');readAt=Date.now()}
 /* what clients saved since the last look. Once a minute this asks for the changes only */
 async function loadNew(){
-  if(!S)return 0;if(!lastU){await loadAll();return C.size}
-  const r=await run('',{from:[{collectionId:'clients'}],where:{fieldFilter:{field:{fieldPath:'u'},op:'GREATER_THAN',value:{timestampValue:lastU}}},orderBy:[{field:{fieldPath:'u'},direction:'ASCENDING'}],limit:300});for(const d of r){const c=client(d);if(UID.test(c.id)){C.set(c.id,c);if(c.ut>lastU)lastU=c.ut}}readAt=Date.now();return r.length}
-setInterval(()=>{if(S&&!document.hidden)loadNew().then(n=>{if(n&&S)redraw()}).catch(()=>{})},60000);
-$('fresh').addEventListener('click',async()=>{if(!S)return;$('fresh').disabled=true;try{await loadAll();LOG=[];TEAM=null;OPEN=null;if(S){await route();toast('Up to date.')}}catch(e){if(S)toast(say(e))}$('fresh').disabled=false});
-const young=c=>c.age<18,inc=c=>c.s&&c.s.i>0?c.s.i:0,spent=c=>c.s&&c.s.m===ymNow()?c.s.sm:0,net_=c=>c.s?c.s.ow-c.s.oe:0;
+  if(!S)return 0;if(!lastU){const had=C.size;await loadAll();if(!had&&C.size)hail([...C.values()]);return C.size}
+  const r=await run('',{from:[{collectionId:'clients'}],where:{fieldFilter:{field:{fieldPath:'u'},op:'GREATER_THAN',value:{timestampValue:lastU}}},orderBy:[{field:{fieldPath:'u'},direction:'ASCENDING'}],limit:300}),nu=[];for(const d of r){const c=client(d);if(UID.test(c.id)){if(!C.has(c.id))nu.push(c);C.set(c.id,c);if(c.ut>lastU)lastU=c.ut}}readAt=Date.now();if(nu.length)hail(nu);return r.length}
+/* someone new: a window lights up */
+function hail(l){if(!S||document.hidden)return;confetti();toast(l.length===1?'New client: '+l[0].name:l.length+' new clients')}
+const poll=()=>Promise.all([loadNew(),newBugs(),S.own?newAsk():0]).then(([n,b])=>{if(!S)return;if(n)redraw();if(b){badge();pbDraw();if(!n)ovState()}});
+setInterval(()=>{if(S&&S.open&&!document.hidden)poll().catch(refused)},60000);
+$('fresh').addEventListener('click',async()=>{if(!S)return;const b=$('fresh');b.disabled=true;b.classList.add('go');try{await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk()]);TEAM=null;OPEN=null;if(S){badge();await route();checks(true);toast('Up to date.')}}catch(e){if(S&&!await refused(e))toast(say(e))}b.disabled=false;b.classList.remove('go')});
+const young=c=>c.age<18,inc=c=>c.s&&c.s.i>0?c.s.i:0,spent=c=>c.s&&c.s.m===ymNow()?c.s.sm:0,net_=c=>c.s?c.s.ow-c.s.oe:0,place=c=>c.s&&c.s.ct||'';
 
 /* ---------- pages ---------- */
-const PAGES={overview:'Overview',clients:'Clients',log:'Log',team:'Team'},M=$('m');
-const put=(...k)=>M.replaceChildren(...k.flat().filter(Boolean)),wait=()=>put(h('div.spin',{'aria-label':'Loading'}));
+const PAGES={overview:'Overview',clients:'Clients',problems:'Problems',log:'Log',team:'Team'},M=$('m');
+const put=(...k)=>{M.replaceChildren(...k.flat().filter(Boolean));$('tip').hidden=true},wait=()=>put(h('div.spin',{'aria-label':'Loading'}));
 let turn=0;
 async function route(){
-  if(!S)return;const[p,id]=location.hash.slice(1).split('/'),me=++turn,v=p==='c'&&UID.test(id||'')?'c':PAGES[p]?p:'overview';
-  document.querySelectorAll('.tabs a').forEach(a=>{const on=a.hash==='#'+(v==='c'?'clients':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});document.title=(v==='c'?'Client':PAGES[v])+' · Fundora admin';scrollTo(0,0);
-  try{if(v==='overview')overview();else if(v==='clients')clients();else{wait();if(v==='log')await logPage(me);else if(v==='team')await teamPage(me);else await clientPage(id,me)}}
-  catch(e){if(S&&me===turn)put(h('div.none',null,h('p',null,say(e)),h('p.more',null,h('button.btn',{type:'button',on:{click:route}},'Try again'))))}}
+  if(!S||!S.open)return;const[p,id]=location.hash.slice(1).split('/'),me=++turn,v=p==='c'&&UID.test(id||'')?'c':PAGES[p]?p:'overview';
+  document.querySelectorAll('.tabs a').forEach(a=>{const on=a.hash==='#'+(v==='c'?'clients':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});document.title=(v==='c'?'Client':PAGES[v])+' | Fundora admin';scrollTo(0,0);backdrop();if(!calm){M.classList.remove('in');M.offsetWidth;M.classList.add('in')}
+  try{if(v==='overview')overview();else if(v==='clients')clients();else if(v==='problems')pbPage();else{wait();if(v==='log')await logPage(me);else if(v==='team')await teamPage(me);else await clientPage(id,me)}}
+  catch(e){ownBug(e);if(S&&me===turn&&!await refused(e)&&S&&me===turn)put(h('div.none',null,h('p',null,say(e)),h('p.more',null,h('button.btn',{type:'button',on:{click:route}},'Try again'))))}}
 addEventListener('hashchange',()=>{route();M.focus({preventScroll:true})});
 /* after new figures came in: the page is drawn again, but nobody loses what they are typing */
-function redraw(){const p=location.hash.slice(1);if(p==='clients')rows();else if(p===''||p==='overview')overview()}
-const nums=(...l)=>h('div.nums',null,l.map(([a,b])=>h('div',null,h('span',null,a),h('b',null,b))));
+function redraw(){const p=location.hash.slice(1);if(p==='clients')rows();else if(p===''||p==='overview')ovFill()}
+const nums=(...l)=>h('div.nums',null,l.map(([a,b,c])=>h('div',null,h('span',null,a),h('b',null,b),c?h('span.sub',null,c):null)));
+/* a figure that counts up to its value */
+const up=(k,v,f)=>{const e=h('em');tw(k,v,x=>e.textContent=f(x),900);return e},cnt=x=>Math.round(x).toLocaleString('en-IN');
 const bars=(l,f=String)=>{const mx=Math.max(1,...l.map(x=>x[1]));return h('div',null,l.map(([n,v])=>h('div.br',null,h('span',null,n),h('i',{css:{'--w':(v/mx*100).toFixed(1)+'%'},'aria-hidden':'true'}),h('b',null,f(v)))))};
-const go=c=>h('a',{href:'#c/'+c.id},c.name);
+const go=c=>h('a',{href:'#c/'+c.id},c.name),week=t=>t>Date.now()-7*864e5,isToday=t=>days0(new Date(t))<=0,HUE=['#16A085','#2E86C1','#B7791F','#C2505A','#6F74C9','#2F855A'],av=(c,cl='')=>h('span.av'+cl,{'aria-hidden':'true',css:{background:HUE[parseInt(numOf(c.id).slice(-4),16)%HUE.length]}},([...c.name.trim()][0]||'?').toUpperCase());
 
+/* where the clients live: up to six places, and everyone else together */
+function placesOf(){
+  const M=new Map();for(const c of C.values()){const k=c.s?.ct||'';(M.get(k)||M.set(k,[]).get(k)).push(c)}const no=M.get('')||[];M.delete('');
+  const L=[...M].map(([n,l])=>({n,l,f:n})).sort((a,b)=>b.l.length-a.l.length||a.n.localeCompare(b.n)),G=L.slice(0,6),more=L.slice(6).flatMap(g=>g.l);if(more.length||no.length)G.push({n:more.length?'Other places':'No city yet',s:more.length?'Others':'No city',l:[...more,...no],f:more.length?null:''});
+  G.forEach(g=>g.l.sort((a,b)=>b.u-a.u));return G.sort((a,b)=>b.l.length-a.l.length)}
+const inTown=(P,b,i)=>P.B[b].g?P.B[b].g.l.slice(i*P.per,(i+1)*P.per):[],glow=l=>l.length?l.some(c=>week(c.u))?'on':l.some(c=>c.u>Date.now()-30*864e5)?'on m':'on o':'';
+let TP=null;
+function drawCity(){
+  const v=$('ov-c');if(!v)return;TP=townPlan(placesOf());const joined=new Set([...C.values()].map(c=>{const d=new Date(c.at);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}));if(!drawTown(v,TP,{u:20,seed:7,names:true},(b,i)=>glow(inTown(TP,b,i)),d=>joined.has(d)))return;
+  v.setAttribute('aria-label',`A city with ${many(C.size,'client')}. `+TP.B.filter(b=>b.g).map(b=>b.g.n+': '+b.g.l.length).join(', '));
+  v.querySelectorAll('.bl').forEach(g=>{if(g.dataset.b==='sig')return;const B=TP.B[g.dataset.b];g.setAttribute('aria-label',B.g?B.g.n+': '+many(B.g.l.length,'client'):'An empty building');g.setAttribute('aria-pressed',PICK===+g.dataset.b)});v.classList.toggle('pk',PICK!=null);ovState();cityCap()}
+function cityCap(){
+  const e=$('ov-t');if(!e)return;const B=PICK==null?null:TP.B[PICK],per=TP.per>1?`Each lit window stands for ${TP.per} clients.`:'Each lit window is one client.';
+  if(!B)return e.replaceChildren(h('span',null,C.size?[h('b',null,many(C.size,'client')+'. '),per+' Bright: here in the last 7 days. ',touch?'Tap':'Pick',' a building to see who lives there.']:'The first client switches on the first light.'),h('span',null,'Street lamps: days on which someone joined'));
+  if(!B.g)return e.replaceChildren(h('span',null,'Nobody lives here yet. This building waits for a new city.'));
+  const l=B.g.l,n=l.filter(c=>week(c.u)).length,sh=l.slice(0,5);e.replaceChildren(h('span',null,h('b',null,B.g.n+': '+many(l.length,'client')+'. '),n===l.length?(n===1?'Here':'All here')+' in the last 7 days. ':n?n+' here in the last 7 days. ':'Nobody was here in the last 7 days. ',sh.map((c,i)=>[i?', ':'',go(c)]),l.length>5?' and '+(l.length-5)+' more.':'.'),h('a',{href:'#clients',on:{click:()=>{Q={t:B.g.f||'',f:B.g.f===''?'nocity':'all',s:'seen',n:50}}}},'Show them'))}
+/* the traffic light in the city and the line under the greeting */
+function ovState(){
+  const f=$('ov-f'),e=$('ov-s');if(!f)return;const s=state(),n=openNow().length,b=bad();f.dataset.s=CK?s:'';const g=f.querySelector('.sig');if(g)g.setAttribute('aria-label',s==='bad'?'Red light: something needs repair':'Green light: everything works');
+  e.dataset.s=CK?s:'';e.replaceChildren(...(!CK?['Checking whether everything works…']:s==='ok'?[ico('ok'),'Everything works. No open problems.']:[ico(s==='bad'?'no':'q'),h('a',{href:'#problems'},b.length?b.map(x=>x.n).join(' and ')+(b.length===1?' does':' do')+' not answer as they should':many(n,'problem')+(s==='bad'?' to look at':', nothing urgent'))]))}
+const tip=$('tip');
 function overview(){
-  const L=[...C.values()],n=new Date(),wk=t=>t>Date.now()-7*864e5,I=L.map(inc).filter(Boolean),of=f=>L.filter(f).length,T=t=>of(c=>c.s&&c.s.cr===t);
-  if(!L.length)return put(h('div.head',null,h('h1',null,'Overview')),h('p.none',null,'No clients yet. A client shows up here after their next visit to Fundora, once they have seen the new privacy note.'));
-  const W=Array.from({length:12},(_,i)=>{const a=new Date(n.getFullYear(),n.getMonth(),n.getDate()-((n.getDay()+6)%7)-7*(11-i)),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+7);return[day(a,false),of(c=>c.at>=a&&c.at<b)]}),mx=Math.max(1,...W.map(x=>x[1]));
-  put(h('div.head',null,h('h1',null,'Overview'),h('p.soft',null,'Updated '+ago(readAt)+(full?'':'. Only the 3,000 clients who were here last'))),
-    nums(['Clients',L.length.toLocaleString('en-IN')],['Joined in the last 7 days',of(c=>wk(c.at)).toLocaleString('en-IN')],['Used Fundora in the last 7 days',of(c=>wk(c.u)).toLocaleString('en-IN')],['Average money in, a month',I.length?inr(I.reduce((a,b)=>a+b,0)/I.length):'–']),
+  const n=new Date(),hr=n.getHours(),nm=S.nm||'';
+  put(h('div.hi',null,h('h1',null,(nm?nm+', ':'')+(nm?hr<12?'good morning':hr<17?'good afternoon':'good evening':hr<12?'Good morning':hr<17?'Good afternoon':'Good evening')+'.'),h('p.stt',{id:'ov-s'})),h('div',{id:'ov-a'}),h('div',{id:'ov-w'}),h('figure.cty',{id:'ov-f'},svgEl('svg',{id:'ov-c',role:'group'}),h('figcaption',{id:'ov-t'})),h('div',{id:'ov'}));
+  const v=$('ov-c'),hit=(e,key)=>{const g=e.target.closest?.('.bl');if(!g)return;if(g.dataset.b==='sig')return void(location.hash='#problems');const b=+g.dataset.b,w=e.target.closest('.w');if(w&&!key&&!touch){const l=inTown(TP,b,+w.dataset.w);if(l.length===1)return void(location.hash='#c/'+l[0].id)}PICK=PICK===b?null:b;drawCity()};
+  v.addEventListener('click',e=>hit(e));v.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hit(e,1)}});
+  if(!touch){v.addEventListener('pointermove',e=>{const w=e.target.closest?.('.w'),g=w&&w.closest('.bl'),l=g?inTown(TP,+g.dataset.b,+w.dataset.w):[];if(!l.length){tip.hidden=true;return}tip.replaceChildren(h('b',null,l.length===1?l[0].name:many(l.length,'client')),h('span',null,l.length===1?(l[0].s?.ct?l[0].s.ct+', ':'')+'last here '+ago(l[0].u):l.slice(0,3).map(c=>c.name).join(', ')+(l.length>3?' and more':'')));tip.hidden=false;const q=tip.getBoundingClientRect();tip.style.left=Math.min(innerWidth-q.width-8,Math.max(8,e.clientX+14))+'px';tip.style.top=Math.max(8,e.clientY-q.height-12)+'px'});v.addEventListener('pointerleave',()=>tip.hidden=true)}
+  new ResizeObserver(()=>{if(v.isConnected)drawCity()}).observe(v);warn();askHint();ovFill();ovState()}
+/* the last login, and wrong passwords since then: so that nobody can come in without being noticed */
+function warn(){
+  const e=$('ov-w');if(!e||!LASTIN)return;const l=LASTIN,hide=()=>{LASTIN=null;e.replaceChildren()};
+  if(l.wrong)e.replaceChildren(h('div.al',{role:'alert'},ico('no'),h('p',null,h('b',null,l.wrong===1?'A wrong admin password was typed':'A wrong admin password was typed '+l.wrong+' times'),l.t?' since your last login ('+ago(l.t)+').':'.',' If that was not you, choose a new password now.'),h('div.act',null,h('a.btn',{href:'#team'},'New password'),h('button.btn',{type:'button',on:{click:hide}},'That was me'))));
+  else if(l.t)e.replaceChildren(h('p.small',null,'Your last login was '+ago(l.t)+'.'))}
+let rvK='';
+function ovFill(){
+  const box=$('ov');if(!box)return;const L=[...C.values()],n=new Date(),I=L.map(inc).filter(Boolean),of=f=>L.filter(f).length,towns=()=>{const G=placesOf().filter(g=>g.f),o=L.filter(c=>c.s).length-total(G.slice(0,4).map(g=>g.l.length));return[...G.slice(0,4).map(g=>[g.n,g.l.length]),['Other or not set',o]]};drawCity();
+  if(!L.length)return box.replaceChildren(h('p.none.box',null,'No clients yet. A client shows up here after their next visit to Fundora, once they have seen the new privacy note.'));
+  const W=Array.from({length:12},(_,i)=>{const a=new Date(n.getFullYear(),n.getMonth(),n.getDate()-((n.getDay()+6)%7)-7*(11-i)),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+7);return[day(a,false),of(c=>c.at>=a&&c.at<b)]}),mx=Math.max(1,...W.map(x=>x[1])),sumI=total(I),avg=I.length?sumI/I.length:0;
+  /* the money of all clients together: from salary or pocket money to the places where they live */
+  const grp=(k,n,c)=>{const l=L.filter(x=>x.s&&x.s.k===k&&inc(x)),m=new Map();for(const x of l){const p=x.s.ct||'No city yet';m.set(p,(m.get(p)||0)+inc(x))}const no=m.get('No city yet')||0;m.delete('No city yet');const a=[...m].sort((x,y)=>y[1]-x[1]),o=total(a.slice(4).map(x=>x[1]));return{n,c,b:[...a.slice(0,4),...(o?[['Other places',o]]:[]),...(no?[['No city yet',no]]:[])].map(([q,v])=>[q,v/sumI*100])}},G=I.length>1?[grp('s','Salary','#2E86C1'),grp('p','Pocket money','#F4B544')].filter(g=>g.b.length):[],rv=G.length?svgEl('svg',{class:'river'}):null;
+  box.replaceChildren(nums(['Clients',up('ov1',L.length,cnt)],['Joined in the last 7 days',up('ov2',of(c=>week(c.at)),cnt)],['Used Fundora in the last 7 days',up('ov3',of(c=>week(c.u)),cnt)],['Average money in, a month',I.length?up('ov4',avg,inr):'–']),
     h('section',null,h('h2',null,'Joined, week by week'),h('div.wk',null,W.map(([d,v])=>h('div',null,h('b',null,v||''),h('i',{css:{'--h':(v/mx*120).toFixed(0)},'aria-hidden':'true'}),h('span',null,d))))),
-    h('section.cols',null,h('div',null,h('h3',null,'Money comes from'),bars([['Salary',of(c=>c.s&&c.s.k==='s')],['Pocket money',of(c=>c.s&&c.s.k==='p')],['Not set yet',of(c=>c.s&&!c.s.k)]])),h('div',null,h('h3',null,'They live in'),bars([['T1 city',T(1)],['T2 city',T(2)],['T3 town',T(3)],['Not set yet',T(0)]])),h('div',null,h('h3',null,'Age'),bars([['13 to 17',of(c=>c.age<18)],['18 to 21',of(c=>c.age>17&&c.age<22)],['22 to 25',of(c=>c.age>21&&c.age<26)],['26 and older',of(c=>c.age>25)]]))),
-    of(young)?h('p.small.more',null,`Money and city leave out ${many(of(young),'client')} under 18: their amounts are not shown here.`):null,
-    h('section',null,h('h2',null,'Newest clients'),h('div.tw',null,h('table',null,h('tbody',null,L.sort((a,b)=>b.at-a.at).slice(0,5).map(c=>h('tr',null,h('td',null,go(c),h('span.small',null,c.email)),h('td.r',null,ago(c.at)))))))))}
+    rv?h('section',null,h('div.head',null,h('h2',null,'Money of all clients in a month'),h('p.soft',null,'From where it comes to where they live')),rv):null,
+    h('section.cols',null,h('div',null,h('h3',null,'Money comes from'),bars([['Salary',of(c=>c.s&&c.s.k==='s')],['Pocket money',of(c=>c.s&&c.s.k==='p')],['Not set yet',of(c=>c.s&&!c.s.k)]])),h('div',null,h('h3',null,'They live in'),bars(towns())),h('div',null,h('h3',null,'Age'),bars([['13 to 17',of(c=>c.age<18)],['18 to 21',of(c=>c.age>17&&c.age<22)],['22 to 25',of(c=>c.age>21&&c.age<26)],['26 and older',of(c=>c.age>25)]]))),
+    of(young)?h('p.small.more',null,`Money and city leave out ${many(of(young),'client')} under 18: their amounts are not shown here.`):'',
+    h('section',null,h('h2',null,'Newest clients'),h('div.new',null,L.sort((a,b)=>b.at-a.at).slice(0,6).map(c=>h('a',{href:'#c/'+c.id},av(c),h('span',null,h('b',null,c.name),h('span.small',null,'Joined '+ago(c.at))))))),
+    h('p.small.more',null,'Updated '+ago(readAt)+(full?'.':'. Only the 3,000 clients who were here last.')));
+  if(rv){const dr=()=>river(rv,G,sumI,'All clients'),k=[HIDE,...G.map(g=>g.n+g.b.join())].join('|');dr();if(rvK!==k){rvK=k;seen(rv,()=>pour(rv))}let w=rv.clientWidth;new ResizeObserver(()=>{if(rv.isConnected&&rv.clientWidth!==w){w=rv.clientWidth;dr()}}).observe(rv)}}
 
-const FIL={all:['All clients',()=>true],s:['Salary',c=>c.s?.k==='s'],p:['Pocket money',c=>c.s?.k==='p'],no:['No income set yet',c=>c.s&&!c.s.k],over:['Spent more than they get this month',c=>inc(c)>0&&spent(c)>inc(c)],away:['Not here for 30 days',c=>c.u<Date.now()-30*864e5],young:['Under 18',young]};
+const FIL={all:['All clients',()=>true],s:['Salary',c=>c.s?.k==='s'],p:['Pocket money',c=>c.s?.k==='p'],no:['No income set yet',c=>c.s&&!c.s.k],nocity:['No city set yet',c=>!c.s?.ct],over:['Spent more than they get this month',c=>inc(c)>0&&spent(c)>inc(c)],week:['Here in the last 7 days',c=>week(c.u)],away:['Not here for 30 days',c=>c.u<Date.now()-30*864e5],young:['Under 18',young]};
 const SRT={seen:['Last here',(a,b)=>b.u-a.u],new:['Newest first',(a,b)=>b.at-a.at],name:['Name',(a,b)=>a.name.localeCompare(b.name,'en-IN')],inc:['Most money in',(a,b)=>inc(b)-inc(a)],sp:['Most spent this month',(a,b)=>spent(b)-spent(a)],net:['Highest net worth',(a,b)=>net_(b)-net_(a)]};
 function clients(){
   const sel=(l,k,v)=>h('select',{'aria-label':l,on:{change:e=>{Q[v]=e.target.value;Q.n=50;rows()}}},Object.entries(k).map(([i,x])=>h('option',{value:i,selected:Q[v]===i},(v==='s'?'Sort: ':'')+x[0])));
@@ -231,13 +704,15 @@ function rows(){
   const b=$('cl');if(!b)return;const t=Q.t.trim().toLowerCase(),L=[...C.values()].filter(FIL[Q.f][1]).filter(c=>!t||(c.name+' '+c.email+' '+(c.s?.ct||'')).toLowerCase().includes(t)).sort(SRT[Q.s][1]),am=(c,v,l)=>h('td.r',{'data-l':l},c.s?v:'–');
   $('cnt').textContent=many(L.length,'client')+(L.length!==C.size?' of '+C.size.toLocaleString('en-IN'):'');
   if(!L.length)return b.replaceChildren(h('p.none',null,C.size?'Nobody fits this search.':'No clients yet.'));
-  b.replaceChildren(h('div.tw',null,h('table.big',null,h('thead',null,h('tr',null,['Client','Age','City','Money in','Spent this month','In goals','Net worth','Score','Last here'].map((x,i)=>h('th'+(i>2&&i<8?'.r':''),{scope:'col'},x)))),h('tbody',null,L.slice(0,Q.n).map(c=>h('tr',null,h('td',null,go(c),h('span.small',null,c.email)),h('td',{'data-l':'Age'},c.age,young(c)?h('span.tag',null,' under 18'):''),h('td',{'data-l':'City'},c.s?.ct?c.s.ct+' · T'+c.s.cr:'–'),
+  b.replaceChildren(h('div.tw',null,h('table.big',null,h('thead',null,h('tr',null,['Client','Age','City','Money in','Spent this month','In goals','Net worth','Score','Last here'].map((x,i)=>h('th'+(i>2&&i<8?'.r':''),{scope:'col'},x)))),h('tbody',null,L.slice(0,Q.n).map(c=>h('tr',null,h('td',null,h('div.who',null,av(c),h('div',null,go(c),h('span.small',null,c.email)))),h('td',{'data-l':'Age'},c.age,young(c)?h('span.tag',null,' under 18'):''),h('td',{'data-l':'City'},place(c)||'–'),
     h('td.r',{'data-l':'Money in'},c.s?c.s.k?[inr(c.s.i),h('span.small',null,c.s.k==='s'?'Salary':'Pocket money')]:'Not set':'–'),am(c,inr(spent(c)),'Spent this month'),am(c,c.s?inr(c.s.gs):'','In goals'),am(c,c.s?inr(net_(c)):'','Net worth'),am(c,c.s&&c.s.hs!=null?c.s.hs+' / 100':'–','Score'),h('td',{'data-l':'Last here'},ago(c.u))))))),
     L.length>Q.n?h('p.more',null,h('button.btn',{type:'button',on:{click:()=>{Q.n+=100;rows()}}},'Show more')):'')}
 
 /* ---------- one client ---------- */
-/* first the log gets its line, together with the note which client this admin has open. Only then does the lock open the records, for 15 minutes */
-async function look(id){const l=logLine('open',id);await fs(':commit',{writes:[l,{update:{name:FN+'/look/'+S.uid,fields:{i:{stringValue:id},l:{stringValue:idOf(l.update)}}},updateTransforms:[now_]}]});LOG=[]}
+/* first the log gets its line, together with the note which client this admin has open, and the count for today. Only then does the lock open the records, for 15 minutes */
+async function look(id){
+  const l=logLine('open',id),d=Math.floor((S.at+performance.now()-S.p0)/864e5),n=S.look&&S.look.d===d?S.look.c+1:1;if(n>60)throw fail('DAYFULL');
+  await fs(':commit',{writes:[l,{update:{name:FN+'/look/'+S.em.toLowerCase(),fields:{i:S_(id),l:S_(idOf(l.update)),d:I_(d),c:I_(n)}},updateTransforms:[now_]}]});S.look={d,c:n};LOG=[]}
 const DRE=/^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
 function monthDoc(d){const v=jp(d.fields?.j?.stringValue||''),l=[];if(isO(v))for(const k of Object.keys(v).sort().reverse())if(DRE.test(k)&&Array.isArray(v[k]))for(const x of v[k].slice().reverse())if(isO(x))l.push({d:k,t:st(x.t,5),a:nn(x.amt),c:st(x.cat,20),n:st(x.note)});return{ym:idOf(d),l}}
 async function clientPage(id,me){
@@ -252,40 +727,103 @@ async function clientPage(id,me){
 async function older(b){
   const o=OPEN;b.disabled=true;try{const r=await run('/users/'+o.id,{from:[{collectionId:'m'}],orderBy:[{field:{fieldPath:'__name__'},direction:'ASCENDING'}],limit:120});if(OPEN!==o||!S)return;o.M=r.map(monthDoc).reverse();o.all=true;showClient()}catch(e){b.disabled=false;if(e.code==='PERMISSION_DENIED'){OPEN=null;return route()}toast(say(e))}}
 /* a part that can not be read does not take the others with it */
-const part=(t,f)=>{let b;try{b=f()}catch(e){b=h('p.soft',null,'This part could not be read.')}return b?h('section',null,h('h2',null,t),b):null};
+const part=(t,f)=>{let b;try{b=f()}catch(e){ownBug(e);b=h('p.soft',null,'This part could not be read.')}return b?h('section',null,h('h2',null,t),b):null};
 const table=(head,rows,cls='')=>h('div.tw',null,h('table'+cls,null,head?h('thead',null,h('tr',null,head.map(x=>h('th'+(x[1]?'.r':''),{scope:'col'},x[0])))):null,h('tbody',null,rows)));
 /* a very long word may break, an ordinary one stays whole */
 const cell=t=>/\S{16}/.test(t)?'td.w':'td',catN=k=>(CATS.find(c=>c[0]===k)||['','Other'])[1];
 function showClient(){
-  const o=OPEN,c=o.c,s=c.s,p=o.p||{},pok=p.stage==='student',has=!!(isO(p.did)&&p.did.inc),I=has?nn(p.income):0,cur=o.M.find(m=>m.ym===ymNow()),sum=l=>l.reduce((a,x)=>a+x.a,0);
-  const top=[h('p',null,h('a',{href:'#clients'},'Back to all clients')),h('div.head',{css:{'margin-top':'14px'}},h('div',null,h('h1',null,c.name),h('p.soft',null,c.email)),h('p',null,h('a',{href:'mailto:'+encodeURIComponent(c.email)},'Write an email')))];
-  const who=h('section',null,h('h2',null,'About'),h('dl',null,[['Email',c.email],['Age',c.age+(young(c)?', a parent or guardian agreed':'')],...(young(c)?[]:[['City',s?.ct?s.ct+' (T'+s.cr+')':'Not set'],['Living',isO(p.city)&&Object.hasOwn(CTW,p.city.w)?CTW[p.city.w]:'Not set']]),['Joined',c.at?day(new Date(c.at),true):'Not known'],['Last here',ago(c.u)],['Password','Not stored. Nobody can see it.']].map(([a,b])=>[h('dt',null,a),h('dd',null,b)])));
-  if(young(c))return put(top,who,h('p.note',{css:{'margin-top':'26px'}},'This client is under 18, so amounts and entries stay closed. India\'s data law does not allow tracking children.'));
-  const plan=()=>{if(!has)return h('p.soft',null,'No income set yet.');const v=pok?isO(p.pok)?p.pok:POK0:isO(p.sal)?p.sal:SPC[Object.hasOwn(SPC,p.salPre)?p.salPre:'std'],G=pok?POK.map(([g,l])=>[g,l.map(x=>[x[1],nn(v[x[0]])])]):SLN.map(([g,k])=>[g,k.filter(x=>Object.hasOwn(v,x)).map(x=>[x==='rent'&&p.salPre==='home'?'Contribution at home':SNM[x],nn(v[x])])]);
-    return table([['For'],['Share',1],['Amount',1]],G.map(([g,l])=>[h('tr.grp',null,h('td',{colspan:3},g)),l.map(([n,x])=>h('tr',null,h('td',null,n),h('td.r',null,x+'%'),h('td.r',null,inr(I*x/100))))]))};
+  const o=OPEN,c=o.c,s=c.s,p=o.p||{},pok=p.stage==='student',has=!!(isO(p.did)&&p.did.inc),I=has?nn(p.income):0,cur=o.M.find(m=>m.ym===ymNow()),sum=l=>l.reduce((a,x)=>a+x.a,0),later=[];
+  const top=[h('p',null,h('a',{href:'#clients'},'Back to all clients')),h('div.head.me',null,h('div.who.b',null,av(c,'.b'),h('div',null,h('h1',null,c.name),h('p.soft',null,c.email))),h('p',null,h('a',{href:'mailto:'+encodeURIComponent(c.email)},'Write an email')))];
+  const who=h('section',null,h('h2',null,'About'),h('dl',null,[['Email',c.email],['Age',c.age+(young(c)?', a parent or guardian agreed':'')],...(young(c)?[]:[['City',place(c)||'Not set'],['Living',isO(p.city)&&Object.hasOwn(CTW,p.city.w)?CTW[p.city.w]:'Not set']]),['Joined',c.at?day(new Date(c.at),true):'Not known'],['Last here',ago(c.u)],['Password','Not stored. Nobody can see it.']].map(([a,b])=>[h('dt',null,a),h('dd',null,b)])));
+  if(young(c))return put(top,who,h('p.note.more',null,'This client is under 18, so amounts and entries stay closed. India\'s data law does not allow tracking children.'));
+  /* the plan as groups of [name, percent] */
+  const planG=()=>{const v=pok?isO(p.pok)?p.pok:POK0:isO(p.sal)?p.sal:SPC[Object.hasOwn(SPC,p.salPre)?p.salPre:'std'];return pok?POK.map(([g,l])=>[g,l.map(x=>[x[1],nn(v[x[0]])])]):SLN.map(([g,k])=>[g,k.filter(x=>Object.hasOwn(v,x)).map(x=>[x==='rent'&&p.salPre==='home'?'Contribution at home':SNM[x],nn(v[x])])])};
+  const plan=()=>{if(!has)return h('p.soft',null,'No income set yet.');
+    return table([['For'],['Share',1],['Amount',1]],planG().map(([g,l])=>[h('tr.grp',null,h('td',{colspan:3},g)),l.map(([n,x])=>h('tr',null,h('td',null,n),h('td.r',null,x+'%'),h('td.r',null,inr(I*x/100))))]))};
+  const flow=()=>{if(!has||!(I>0))return null;const G=planG().map(([n,b],i)=>({n:String(n),c:['#2E86C1','#F4B544','#16A085'][i]||'#8FA3B8',b:b.filter(q=>q[1]>0)})).filter(g=>g.b.length),left=100-total(G.flatMap(g=>g.b.map(q=>q[1])));if(!G.length)return null;if(left>.05)G.push({n:'Not planned',c:'#8FA3B8',b:[['Left over',left]]});const v=svgEl('svg',{class:'river'});later.push(()=>{const dr=()=>river(v,G,I,pok?'Pocket money':'Salary');dr();seen(v,()=>pour(v));let w=v.clientWidth;new ResizeObserver(()=>{if(v.isConnected&&v.clientWidth!==w){w=v.clientWidth;dr()}}).observe(v)});return v};
   const lim=()=>{if(!has&&!isO(p.budget))return h('p.soft',null,'No limits yet.');const r=pok?BUDS:BUDR,B=isO(p.budget)?p.budget:Object.fromEntries(Object.keys(r).map(k=>[k,Math.round(I*r[k]/100)*100])),by=k=>sum((cur?.l||[]).filter(x=>(CATS.some(q=>q[0]===x.c)?x.c:'other')===k));return table([['Category'],['Limit',1],['Spent this month',1]],[...CATS.map(k=>h('tr',null,h('td',null,k[1]),h('td.r',null,inr(nn(B[k[0]]))),h('td.r',null,inr(by(k[0]))))),h('tr.sum',null,h('td',null,'Together'),h('td.r',null,inr(CATS.reduce((a,k)=>a+nn(B[k[0]]),0))),h('td.r',null,inr(sum(cur?.l||[]))))])};
-  const goals=()=>{const l=Object.values(o.g).filter(g=>isO(g)&&g.name).sort((a,b)=>nn(a.pr,9)-nn(b.pr,9));return l.length?table([['Goal'],['Saved',1],['Target',1],['By']],l.map(g=>h('tr',null,h(cell(st(g.name)),null,st(g.name)),h('td.r',null,inr(nn(g.saved))),h('td.r',null,inr(nn(g.target))),h('td',null,DRE.test(g.date)?day(parseD(g.date),true):'–')))):h('p.soft',null,'No goals yet.')};
+  const GL=Object.values(o.g).filter(g=>isO(g)&&g.name).sort((a,b)=>nn(a.pr,9)-nn(b.pr,9));
+  const goals=()=>GL.length?table([['Goal'],['Saved',1],['Target',1],['By']],GL.map(g=>h('tr',null,h(cell(st(g.name)),null,st(g.name)),h('td.r',null,inr(nn(g.saved))),h('td.r',null,inr(nn(g.target))),h('td',null,DRE.test(g.date)?day(parseD(g.date),true):'–')))):h('p.soft',null,'No goals yet.');
+  const tow=()=>{const l=GL.map(g=>({name:st(g.name),saved:nn(g.saved),target:nn(g.target)})).filter(g=>g.name&&g.target>0).slice(0,12);if(!l.length)return null;const b=h('div.tow');later.push(()=>towers(b,l));return b};
   const sheet=()=>{const B=okBs(p.bs),m=ymNow(),side=k=>Object.values(B?.i||{}).filter(i=>BK[i.k][1]===k),row=i=>h('tr',null,h(cell(i.n),null,i.n,i.n!==BK[i.k][0]?h('span.small',null,BK[i.k][0]):''),h('td.r',null,i.m?inr(i.m)+' a month':''),h('td.r',null,inr(bsVal(i,m)))),A=side('a'),L=side('l'),F=Object.values(B?.f||{}),gs=B?.x?0:Object.values(o.g).reduce((a,g)=>a+(isO(g)?nn(g.saved):0),0),tot=l=>l.reduce((a,i)=>a+bsVal(i,m),0);
     if(!A.length&&!L.length&&!F.length&&!gs)return h('p.soft',null,'Nothing on the balance sheet yet.');
     return table([['Item'],['Each month',1],['Today',1]],[h('tr.grp',null,h('td',{colspan:3},'What they own')),A.map(row),gs?h('tr',null,h('td',null,'Money in goals'),h('td'),h('td.r',null,inr(gs))):null,h('tr.sum',null,h('td',null,'Together'),h('td'),h('td.r',null,inr(tot(A)+gs))),h('tr.grp',null,h('td',{colspan:3},'What they owe')),L.map(row),h('tr.sum',null,h('td',null,'Together'),h('td'),h('td.r',null,inr(tot(L)))),
       F.length?[h('tr.grp',null,h('td',{colspan:3},'Other money in and out')),F.map(f=>h('tr',null,h(cell(f.n),null,f.n),h('td.r',null,BEV[f.e]),h('td.r',null,(f.o?'−':'+')+inr(f.v))))]:null])};
-  const spends=()=>{const l=o.M.filter(m=>m.l.length);return h('div',null,l.length?l.map(m=>h('div',{css:{'margin-bottom':'24px'}},h('div.head',{css:{'margin-bottom':'10px'}},h('h3',null,mon(m.ym)),h('p.soft',null,many(m.l.length,'spend')+', '+inr(sum(m.l)))),table([['Day'],['What'],['Amount',1]],m.l.map(x=>h('tr',null,h('td.n',null,day(parseD(x.d),false),x.t?h('span.small',null,x.t):''),h(cell(x.n),null,x.n||catN(x.c),x.n?h('span.small',null,catN(x.c)):''),h('td.r',null,inr(x.a))))))):h('p.soft',null,o.all?'No spends logged.':'No spends logged in the last three months.'),o.all?null:h('p.more',null,h('button.btn',{type:'button',on:{click:e=>older(e.currentTarget)}},'Load older months')))};
-  put(top,nums(['Money in, a month',has?inr(I):'Not set'],['Spent this month',inr(sum(cur?.l||[]))],['Saved in goals',inr(s?.gs||0)],['Net worth',inr(net_(c))],['Health score',s&&s.hs!=null?s.hs+' / 100':'–']),
-    h('div.two',{css:{'margin-top':'34px'}},h('div',null,who,part('Goals',goals),part('Expense limits',lim)),h('div',null,part(has?pok?'Pocket money plan':'Salary plan':'Income plan',plan))),part('Balance sheet',sheet),part('Daily spends',spends))}
+  const spends=()=>{const l=o.M.filter(m=>m.l.length);return h('div',null,l.length?l.map(m=>h('div.mo',null,h('div.head',null,h('h3',null,mon(m.ym)),h('p.soft',null,many(m.l.length,'spend')+', '+inr(sum(m.l)))),table([['Day'],['What'],['Amount',1]],m.l.map(x=>h('tr',null,h('td.n',null,day(parseD(x.d),false),x.t?h('span.small',null,x.t):''),h(cell(x.n),null,x.n||catN(x.c),x.n?h('span.small',null,catN(x.c)):''),h('td.r',null,inr(x.a))))))):h('p.soft',null,o.all?'No spends logged.':'No spends logged in the last three months.'),o.all?null:h('p.more',null,h('button.btn',{type:'button',on:{click:e=>older(e.currentTarget)}},'Load older months')))};
+  const when=()=>heat(o.M.flatMap(m=>m.l));
+  const score=()=>{if(!s||s.hs==null)return null;const v=svgEl('svg',{viewBox:'0 4 240 134',role:'img','aria-label':'Health score '+s.hs+' of 100'}),b=h('b');later.push(()=>{delete TW['g'+c.id];tw('g'+c.id,s.hs,x=>{draw(v,gauge(x));b.textContent=Math.round(x)},1300)});return h('div.gau',null,v,h('p',null,b,' of 100. ',s.hs>=80?'Strong':s.hs>=60?'Good':s.hs>=40?'Getting there':'Needs care'))};
+  const art=[part('How the money flows',flow),h('div.cols.art',null,part('Health score',score),part('When they spend most',when),part('Goals going up',tow))];
+  put(top,nums(['Money in, a month',has?inr(I):'Not set'],['Spent this month',inr(sum(cur?.l||[]))],['Saved in goals',inr(s?.gs||0)],['Net worth',inr(net_(c))],['Health score',s&&s.hs!=null?s.hs+' / 100':'–']),art,
+    h('div.two',null,h('div',null,who,part('Goals',goals),part('Expense limits',lim)),h('div',null,part(has?pok?'Pocket money plan':'Salary plan':'Income plan',plan))),part('Balance sheet',sheet),part('Daily spends',spends));later.forEach(f=>f())}
 
 /* ---------- the log and the team ---------- */
+const DID={add:['ok','Gave access to '],del:['out','Removed the access of '],rst:['key','Deleted the admin password of '],no:['no','Refused the request of ']};
+async function loadLog(){
+  const[l,k]=await Promise.all([run('',{from:[{collectionId:'log'}],orderBy:BYT,limit:100}),run('',{from:[{collectionId:'knock'}],orderBy:BYT,limit:50})]);LOG=l;KNOCK=k}
+/* the last try with the password before a login was the right one, and so are the ones just before and after a new password. All others were wrong */
+function wrongs(L){
+  const X=L.map(d=>({n:d.name,w:F_(d,'w').toLowerCase(),x:F_(d,'x'),t:T_(d)})),R=new Set(),near=(y,s)=>{const c=X.filter(t=>t.x==='try'&&t.w===y.w&&(t.t-y.t)*s>=0&&(t.t-y.t)*s<12e4).sort((a,b)=>(a.t-b.t)*s)[0];if(c)R.add(c.n)};
+  for(const y of X){if(y.x==='in'||y.x==='key')near(y,-1);if(y.x==='key')near(y,1)}return new Set(X.filter(t=>t.x==='try'&&!R.has(t.n)).map(t=>t.n))}
+function sawLast(){
+  const me=S.em.toLowerCase(),mine=LOG.filter(d=>F_(d,'w').toLowerCase()===me),ins=mine.filter(d=>F_(d,'x')==='in'),bad_=wrongs(LOG),last=ins[1]?T_(ins[1]):0,now=ins[0]?T_(ins[0]):Date.now();
+  /* wrong tries in the last three minutes before this login were most likely the admin's own */
+  LASTIN={t:last,wrong:mine.filter(d=>bad_.has(d.name)&&T_(d)>last&&T_(d)<now-18e4).length};badge()}
 async function logPage(me){
-  if(!LOG.length)LOG=await run('',{from:[{collectionId:'log'}],orderBy:[{field:{fieldPath:'t'},direction:'DESCENDING'}],limit:100});if(!S||me!==turn)return;
-  const F=(d,k)=>st(d.fields?.[k]?.stringValue,160),what=d=>{if(F(d,'x')==='in')return 'Logged in';const c=C.get(F(d,'i'));return c?['Opened ',h('a',{href:'#c/'+c.id},c.name),h('span.small',null,' '+c.email)]:'Opened a client whose account is closed'};
-  put(h('div.head',null,h('h1',null,'Log'),h('p.soft',null,'Who logged in and who opened which client. Nobody can change or delete these lines here.')),table([['When'],['Who'],['What']],LOG.map(d=>{const t=new Date(d.fields?.t?.timestampValue);return h('tr',null,h('td',null,day(t),h('span.small',null,' '+clock(t))),h('td',null,F(d,'w')),h('td',null,what(d)))}),'.big.log'),
-    LOG.length%100===0&&LOG.length?h('p.more',null,h('button.btn',{type:'button',on:{click:async e=>{e.currentTarget.disabled=true;const l=LOG[LOG.length-1];try{LOG=LOG.concat(await run('',{from:[{collectionId:'log'}],orderBy:[{field:{fieldPath:'t'},direction:'DESCENDING'}],startAt:{values:[{timestampValue:l.fields.t.timestampValue}],before:false},limit:100}));if(S)logPage(turn)}catch(x){if(S)toast(say(x))}}}},'Show older')):null)}
+  if(!LOG.length)await loadLog();if(!S||me!==turn)return;const W=wrongs(LOG),old=LOG.length?T_(LOG[LOG.length-1]):0;
+  const what=d=>{const x=F_(d,'x');if(x==='in')return['door','Logged in'];if(x==='key')return['key','Chose a new admin password'];if(DID[x])return[DID[x][0],DID[x][1]+F_(d,'i')];if(x==='try')return W.has(d.name)?['no','Typed a wrong admin password',1]:null;const c=C.get(F_(d,'i'));return['eye',c?['Opened ',h('a',{href:'#c/'+c.id},c.name),h('span.small',null,' '+c.email)]:'Opened a client whose account is closed']};
+  const L=[...LOG.map(d=>[T_(d),F_(d,'w'),what(d)]),...KNOCK.filter(d=>LOG.length%100||T_(d)>old).map(d=>[T_(d),F_(d,'w'),['out','Tried to log in, but is not on the team',1]])].filter(x=>x[2]).sort((a,b)=>b[0]-a[0]);
+  put(h('div.head',null,h('h1',null,'Log'),h('p.soft',null,'Who logged in, who opened which client, who got access, and every wrong try. Nobody can change or delete these lines here.')),table([['When'],['Who'],['What']],L.map(([t,w,[i,x,b]])=>h('tr'+(b?'.wr':''),null,h('td',null,day(new Date(t)),h('span.small',null,' '+clock(new Date(t)))),h('td',null,w),h('td',null,h('span.lw',null,ico(i),h('span',null,x))))),'.big.log'),
+    LOG.length%100===0&&LOG.length?h('p.more',null,h('button.btn',{type:'button',on:{click:async e=>{e.currentTarget.disabled=true;const l=LOG[LOG.length-1];try{LOG=LOG.concat(await run('',{from:[{collectionId:'log'}],orderBy:BYT,startAt:{values:[{timestampValue:l.fields.t.timestampValue}],before:false},limit:100}));if(S)logPage(turn)}catch(x){if(S&&!await refused(x))toast(say(x))}}}},'Show older')):null)}
+/* people who ask to be let in */
+async function loadAsk(){ASKS=(await run('',{from:[{collectionId:'ask'}],where:{fieldFilter:{field:{fieldPath:'s'},op:'EQUAL',value:S_('new')}},limit:50})).map(d=>({id:idOf(d),n:F_(d,'n').slice(0,40),t:T_(d)})).sort((a,b)=>a.t-b.t);if(S)askBadge()}
+async function newAsk(){const was=ASKS.map(a=>a.id).join();await loadAsk();if(S&&ASKS.map(a=>a.id).join()!==was){askHint();if(location.hash==='#team'&&!M.contains(document.activeElement))route()}}
+function askBadge(){const e=$('tcn'),n=S.own?ASKS.length:0;e.hidden=!n;e.textContent=n;e.dataset.s='bad';e.setAttribute('aria-label',many(n,'person wants','people want')+' to get in')}
+function askHint(){
+  const e=$('ov-a');if(!e)return;if(!S||!S.own||!ASKS.length)return e.replaceChildren();const a=ASKS[0],n=ASKS.length;
+  e.replaceChildren(h('div.al.ask',{role:'status'},ico('q'),h('p',null,h('b',null,n===1?a.n+' asks for access to this portal.':n+' people ask for access to this portal.'),n===1?' '+a.id:''),h('div.act',null,h('a.btn',{href:'#team'},'Approve or refuse'))))}
+/* only the owner can do these. The database checks it too */
+const who_=(c,id)=>FN+'/'+c+'/'+id,MAILOK=/^[a-z0-9._%+-]{1,64}@[a-z0-9.-]{3,100}$/;
+const letIn=(id,n,asked)=>fs(':commit',{writes:[logLine('add',id),{update:{name:who_('team',id),fields:{name:S_(n),by:S_(S.em.toLowerCase())}},updateTransforms:[now_],currentDocument:{exists:false}},
+  asked?{update:{name:who_('ask',id),fields:{s:S_('ok'),m:I_(0)}},updateMask:{fieldPaths:['s','m']},currentDocument:{exists:true}}:{update:{name:who_('ask',id),fields:{w:S_(id),n:S_(n),s:S_('ok'),m:I_(0)}},updateTransforms:[now_]}]});
+const refuse=id=>fs(':commit',{writes:[logLine('no',id),{update:{name:who_('ask',id),fields:{s:S_('no'),m:I_(0)}},updateMask:{fieldPaths:['s','m']},currentDocument:{exists:true}}]});
+const takeOut=id=>fs(':commit',{writes:[logLine('del',id),...['team','key','door','look','ask'].map(c=>({delete:who_(c,id)}))]});
+const newKey=id=>fs(':commit',{writes:[logLine('rst',id),...['key','door'].map(c=>({delete:who_(c,id)}))]});
+/* presses a button, does the work, and draws the page again */
+async function act(b,f,t){
+  const box=b.closest('.act')||b.closest('form'),me=S;box.querySelectorAll('button').forEach(x=>x.disabled=true);b.textContent='One moment…';let x='';
+  try{await f()}catch(e){if(S!==me)return;x=e.code==='ALREADY_EXISTS'?'This person already has access.':e.code==='NOT_FOUND'||e.code==='FAILED_PRECONDITION'?'Somebody has answered this request already.':await refused(e)?'':say(e)}
+  if(S!==me||!S)return;TEAM=null;LOG=[];await Promise.all([loadLog(),loadAsk()]).catch(()=>{});if(S===me){askHint();await route();toast(x||t)}}
+/* "Remove access" asks once more before it does it */
+function sure(b,q,yes,f,t){
+  const a=b.closest('.act'),old=[...a.childNodes],no=h('button.btn',{type:'button',on:{click:()=>{a.replaceChildren(...old);b.focus()}}},'No'),y=h('button.btn.no',{type:'button',on:{click:e=>act(e.currentTarget,f,t)}},yes);a.replaceChildren(h('p.small',null,q),y,no);no.focus()}
 async function teamPage(me){
-  TEAM=TEAM||await run('',{from:[{collectionId:'team'}],limit:100});if(!S||me!==turn)return;const con='https://console.firebase.google.com/project/'+FB.project+'/firestore';
-  put(h('div.head',null,h('h1',null,'Team')),h('p.soft',null,'These people can log in here.'),h('section',{css:{'margin-top':'14px'}},table([['Email'],['Name']],TEAM.map(d=>h('tr',null,h('td',null,idOf(d),idOf(d)===S.em.toLowerCase()?h('span.tag',null,' you'):''),h('td',null,st(d.fields?.name?.stringValue)||'–'))))),
-    h('section',null,h('h2',null,'Add or remove someone'),h('p.soft',{css:{'margin-bottom':'12px'}},'For safety this works only in your Firebase console, never from a website.'),h('ol',null,h('li',null,'Open the ',h('a',{href:con,target:'_blank',rel:'noopener noreferrer'},'database in Firebase'),' and press ',h('code',null,'team'),'.'),h('li',null,'To add: press ',h('code',null,'Add document'),'. As Document ID write the Gmail address in small letters. Add a field ',h('code',null,'name'),' with the person\'s name. Save.'),h('li',null,'To remove: open the line with the address and press ',h('code',null,'Delete document'),'. The person is out at once.'))))}
+  const[tm]=await Promise.all([TEAM||run('',{from:[{collectionId:'team'}],limit:100}),LOG.length?0:loadLog(),loadAsk()]);if(!S||me!==turn)return;TEAM=tm;const mine=S.em.toLowerCase(),con='https://console.firebase.google.com/project/'+FB.project+'/firestore';
+  const fld=(i,l,o)=>h('div',null,h('label',{for:i},l),h('input',{id:i,type:'password',autocomplete:'one-time-code',autocapitalize:'none',autocorrect:'off',spellcheck:'false',maxlength:128,...o}));
+  const er=h('p.err',{role:'alert'}),hint=h('p.small',{'aria-live':'polite'},'10 characters or more. Three words and a number work well.'),btn=h('button.btn.go',{type:'submit'},'Save the new password');
+  const form=h('form.npw',{novalidate:true,on:{submit:async e=>{
+    e.preventDefault();if(btn.disabled||!S)return;const[a,b,c]=['np0','np1','np2'].map(i=>$(i).value),no=(t,i)=>{er.textContent=t;$(i).focus()};er.textContent='';if(!a)return no('Type your old password first.','np0');const q=pwBad(b);if(q)return no(q,'np1');if(b!==c)return no('The two new passwords are not the same.','np2');if(a===b)return no('That is the old one. Choose another.','np1');
+    btn.disabled=true;btn.textContent='One moment…';const who=S;try{await openDoor(await codeOf(a));const k=await codeOf(b);await setKey(k);await openDoor(k);LOG=[];if(S===who){form.reset();hint.textContent='';toast('Your new admin password is saved.')}}
+    catch(x){if(S===who){if(x.code==='WRONG'||x.code==='WAIT')out(x.code==='WAIT'?PWX(x):'That was not your old password, so we logged you out.');else er.textContent=say(x)}}btn.disabled=false;btn.textContent='Save the new password'},input:e=>{er.textContent='';if(e.target.id==='np1')hint.textContent=pwBad(e.target.value)||pwInfo(e.target.value,S.em,'').t}}},fld('np0','Your old password'),h('div',null,fld('np1','New password'),hint),fld('np2','New password once more'),er,btn);
+  const bt=(t,f,c='')=>h('button.btn'+c,{type:'button',on:{click:e=>f(e.currentTarget)}},t),lastIn=id=>{const d=LOG.find(d=>F_(d,'x')==='in'&&F_(d,'w').toLowerCase()===id);return d?T_(d):0};
+  const asks=ASKS.map(a=>h('li.tm',null,av({id:a.id,name:a.n}),h('div',null,h('b',null,a.n),h('span.em',null,a.id),h('span.small',null,'Asked '+ago(a.t))),S.own?h('div.act',null,bt('Approve',b=>act(b,()=>letIn(a.id,a.n,true),a.n+' can log in now and gets an email.'),'.go'),bt('Refuse',b=>act(b,()=>refuse(a.id),'Refused. '+a.n+' can not log in.'))):null));
+  const row=d=>{const id=idOf(d),own=d.fields?.own?.booleanValue===true,n=F_(d,'name').slice(0,60)||id,t=lastIn(id);
+    return h('li.tm',null,av({id,name:n}),h('div',null,h('b',null,n,own||id===mine?h('span.tag',null,' '+[own?'owner':'',id===mine?'you':''].filter(Boolean).join(', ')):''),h('span.em',null,id),h('span.small',null,t?'Last login: '+ago(t):'No login lately')),
+      S.own&&!own&&id!==mine?h('div.act',null,bt('Reset password',b=>sure(b,'At the next login '+n+' chooses a new admin password.','Yes, reset it',()=>newKey(id),n+' can now choose a new admin password.')),bt('Remove access',b=>sure(b,n+' is logged out at once and can not come in again.','Yes, remove',()=>takeOut(id),n+' has no access any more.'),'.no')):null)};
+  const ae=h('p.err',{role:'alert'}),add=h('form.npw',{novalidate:true,on:{input:()=>ae.textContent='',submit:e=>{e.preventDefault();const m=$('ad-m').value.trim().toLowerCase(),n=$('ad-n').value.replace(/[<>]/g,'').replace(/\s+/g,' ').trim(),no=(t,i)=>{ae.textContent=t;$(i).focus()};if(!MAILOK.test(m))return no('Write the full Google email, like name@gmail.com.','ad-m');if(!n)return no('Write the name.','ad-n');if(TEAM.some(d=>idOf(d)===m))return no('This person already has access.','ad-m');act(e.submitter||add.querySelector('button'),()=>letIn(m,n,false),n+' can log in now and gets an email.')}}},
+    fld('ad-m','Google email',{type:'email',inputmode:'email',autocomplete:'off',maxlength:120}),fld('ad-n','Name',{type:'text',autocomplete:'off',autocapitalize:'words',maxlength:40}),ae,h('button.btn.go',{type:'submit'},'Give access'));
+  put(h('div.head',null,h('h1',null,'Team')),h('p.soft',null,S.own?'These people can log in here. Everyone else has to ask, and you decide.':'These people can log in here. Only the owner can let people in or take their access away.'),
+    ASKS.length?h('section.t1',null,h('h2',null,S.own?'Waiting for your answer':'Waiting for the owner'),h('ul.tms',null,asks)):null,h('section.t1',null,h('h2',null,'Who has access'),h('ul.tms',null,[...TEAM].sort((a,b)=>(b.fields?.own?1:0)-(a.fields?.own?1:0)).map(row))),
+    h('div.two',null,h('section',null,h('h2',null,'Change your admin password'),h('p.soft.gapb',null,'We do not save it, only a fingerprint of it. So nobody can look it up, not even us.'),form),
+    h('div',null,S.own?h('section',null,h('h2',null,'Give someone access'),h('p.soft.gapb',null,'They can also ask by themselves: they open this portal, press Continue with Google and then Ask for access. You get an email.'),add):null,
+      S.own?h('section',null,h('h2',null,'You forgot your own password?'),h('p.soft',null,'Nobody can reset the password of the owner from a website. Open the ',h('a',{href:con,target:'_blank',rel:'noopener noreferrer'},'database in Firebase'),', press ',h('code',null,'key'),', open the line with your email and press ',h('code',null,'Delete document'),'. At the next login you choose a new one.')):null)))}
 
 /* ---------- start ---------- */
-$('thm').addEventListener('click',()=>{const l=document.documentElement.dataset.fnd==='light';if(l)delete document.documentElement.dataset.fnd;else document.documentElement.dataset.fnd='light';try{localStorage.setItem('fdadm:theme',l?'dark':'light')}catch(e){}});
-if(window.top===window.self){const k=location.hash.slice(1);if(/(^|&)state=/.test(k)&&/(^|&)(id_token|error)=/.test(k)){history.replaceState(null,'',location.pathname);back(new URLSearchParams(k)).catch(()=>door('That login did not finish. Please try again.'))}else door('')}</script>
+$('thm').addEventListener('click',e=>switchTheme(e.currentTarget));
+function eyeUI(){$('eye').setAttribute('aria-pressed',HIDE);const t=HIDE?'Show amounts':'Hide amounts';$('eye').setAttribute('aria-label',t);$('eye').title=t}
+$('eye').addEventListener('click',()=>{HIDE=!HIDE;try{localStorage.setItem('fdadm:hide',HIDE?'1':'')}catch(e){}eyeUI();if(!S||!S.open)return;const p=location.hash.slice(1);if(p.startsWith('c/')){if(OPEN)showClient()}else redraw()});eyeUI();
+{const i=$('intro'),k=location.hash.slice(1),came=/(^|&)state=/.test(k)&&/(^|&)(id_token|error)=/.test(k),bye=()=>i.remove();
+  if(window.top!==window.self)bye();
+  else{if(came||calm)bye();else{try{if(sessionStorage.getItem('fdadm:intro'))i.classList.add('fast');sessionStorage.setItem('fdadm:intro','1')}catch(e){}i.addEventListener('click',bye);addEventListener('keydown',bye,{once:true});i.addEventListener('animationend',e=>{if(e.target===i)bye()});setTimeout(bye,6000)}
+    if(came){history.replaceState(null,'',location.pathname);back(new URLSearchParams(k)).catch(()=>door('That login did not finish. Please try again.'))}else door('')}}</script>
 </body>
 </html>
