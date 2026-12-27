@@ -5,6 +5,7 @@ The page for the Fundora team. Clients use a different page: https://hellofundor
 There is no password and no secret key in these files. Who may open what is decided by the rules inside the database:
 
 - Two locks: a Google account whose email stands in the table `team`, and that person's own admin password. The database keeps only a fingerprint of the password.
-- Someone new has to ask for access. Only the owner can approve or remove people. The owner is marked by hand in the Firebase console, never from a website.
-- Every login, every wrong password, every client that someone opens and every change of the team is written in the table `log`. The portal can not change or delete those lines.
-- Clients under 18 show only their name, email and age.
+- Someone new has to ask for access. The owner approves and removes people, and so do the people the owner has chosen with the switch on the Team page. Nobody can remove the owner, and only the owner can choose people. The owner is marked by hand in the Firebase console, never from a website.
+- Only the owner can delete a client's data. The portal asks three times, and the last answer has to be typed.
+- Every login, every wrong password, every client that someone opens or deletes and every change of the team is written in the table `log`. The portal can not change or delete those lines.
+- Clients under 18 show only their name, email and age. Their time on the website is not counted.
