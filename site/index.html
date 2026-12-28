@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-QVyu0qUzyJ/xwTijt8odsz5RJcpaLGTOtDCU8aR45Ak='; style-src 'sha256-v4Lhpii6vnJsmPtfHIIQm5UlX/xT1yKcp8WTX5aGLs4='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://my.fundora-app.workers.dev/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-HCJm1J4xQshEoHh7dB0nNeo++wKS2jjtLJu5a85z7/o='; style-src 'sha256-i2H84Nxn9IzDGmdmMYsCSExI/HyD+z+HeixYOwvPLdk='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://my.fundora-app.workers.dev/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="color-scheme" content="dark light">
-<meta name="fundora-admin-version" content="2026-12-28.1132">
+<meta name="fundora-admin-version" content="2026-12-28.1202">
 <title>Fundora admin</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI3MiAyNDQgNzMyIDczMiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48c3R5bGU+QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspeyNhe3N0b3AtY29sb3I6IzFjYzRiNH0jYntzdG9wLWNvbG9yOiMxNWFkOWZ9I2N7c3RvcC1jb2xvcjojMGY5NThhfX08L3N0eWxlPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMjg4IiB4Mj0iMCIgeTI9IjkzMCI+PHN0b3AgaWQ9ImEiIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzEyYTk5ZiIvPjxzdG9wIGlkPSJiIiBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzBkOTc4ZiIvPjxzdG9wIGlkPSJjIiBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwOTgxNzkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2cpIiBkPSJNMjg0IDcwNyAzOTYgNjA3VjkzMEgyODRaIE00MzggNTYyIDU1MCA0NjFWOTMwSDQzOFogTTU5MiAzOTAgNjk0IDI4OEg5OTFMOTIxIDQwMUg3MDRWNTIySDg4NEw4MTYgNjM0SDcwNFY5MzBINTkyWiIvPjwvc3ZnPg==">
 <script>if(window.top!==window.self)document.documentElement.style.display='none';try{if(localStorage.getItem('fdadm:theme')==='light')document.documentElement.dataset.fnd='light'}catch(e){}</script>
@@ -41,6 +41,7 @@ a{color:var(--mint);text-underline-offset:3px}button,input,select{font:inherit;c
 .lgc>svg{width:58px;height:auto}.lgc h1{font-size:28px}.lgc>p{max-width:38ch;text-wrap:balance}.lgs{display:grid;gap:14px;width:100%;justify-items:center}form.lgs{text-align:left;justify-items:stretch}form.lgs .tx{justify-self:center}
 .gbt{min-height:50px;width:100%;padding:0 24px;border-radius:999px;border:1px solid #747775;background:#fff;color:#1f1f1f;font-size:17px;font-weight:600}.gbt:disabled{opacity:.6;cursor:default}
 .lks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.lks li{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:12px;padding:9px 6px;font-size:14px;font-weight:500;color:var(--soft);transition:color .3s,border-color .3s,background .3s}
+.lks:has(#lk3:not([hidden])){grid-template-columns:1fr 1fr 1fr}.lks:has(#lk3:not([hidden])) li{flex-direction:column;gap:3px;font-size:13px}
 .lks svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.lks .sh{transition:transform .35s cubic-bezier(.3,1.5,.5,1);transform-origin:16.500px 11px}.lks .tk{opacity:0}.lks .on{color:var(--ok);border-color:var(--ok);background:var(--note)}.lks .on .sh{transform:rotate(32deg)}.lks .on .tk{opacity:1}
 .pw{position:relative}.lgs input,.npw input{width:100%;min-height:48px;padding:8px 14px;border:1.5px solid var(--edge);border-radius:12px;background:var(--field)}.pw input{padding-right:52px}.pw button{position:absolute;right:3px;top:3px;width:44px;height:42px;border:0;background:none;display:grid;place-items:center;border-radius:10px;color:var(--soft)}
 .pw svg,.icb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.sl{opacity:0}[aria-pressed=true]>svg .sl{opacity:1}#pwt{margin-top:6px}#pwt:empty{display:none}
@@ -130,7 +131,16 @@ html.wave::view-transition-old(root),html.wave::view-transition-new(root){animat
 @media(max-width:760px){main{padding-top:20px}.big thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.big tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:14px 16px;border-top:1px solid var(--line)}.big tbody tr:first-child{border-top:0}.big td{padding:0;border:0;text-align:left;white-space:normal}.big td:first-child{grid-column:1/-1}.big td[data-l]::before{content:attr(data-l);display:block;color:var(--soft);font-size:13px}.wk div:nth-last-child(n+7){display:none}.wk.dd div:nth-last-child(n+8){display:none}.bar select{flex:1 1 140px;min-width:0}.log tr{grid-template-columns:minmax(0,1fr)}.log td:nth-child(3){order:-1;font-size:16px}.log td .small{display:inline}.nums{grid-template-columns:1fr 1fr}td,th{padding-inline:10px}#ov-f{margin:6px 0 22px}}
 @media(max-width:520px){#bye{width:40px;min-height:40px;padding:0;border-color:var(--line)}#bye span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#bye svg{display:block}.tabs a{padding-inline:2px;font-size:13.500px}.tabs a>b{margin-left:3px;min-width:18px;height:18px;padding:0 4px}.top{gap:8px 6px}.icb{width:38px;height:38px}.lgc{padding:20px 18px;gap:14px}.lgc>svg{width:50px}.lgc h1{font-size:25px}}
 @media(max-width:400px){.lks li{font-size:13px}}
-@media(max-width:345px){.icb,#bye{width:34px;height:34px;min-height:34px}.top{padding-inline:12px}}</style>
+@media(max-width:345px){.icb,#bye{width:34px;height:34px;min-height:34px}.top{padding-inline:12px}}
+/* the code by email */
+.cdx{display:grid;gap:14px;width:100%;text-align:left}.cdx .tx{justify-self:center}.lgs .cdi,.cdi{width:100%;min-height:58px;padding:6px 14px;border:1.5px solid var(--edge);border-radius:14px;background:var(--field);font-size:28px;font-weight:700;letter-spacing:.14em;text-align:center}.cdi::placeholder{color:var(--soft);opacity:.45}
+.cdb{display:none;height:6px;border-radius:6px;background:var(--cell);overflow:hidden}.cdb.on{display:block}.cdb.on::before{content:"";display:block;height:100%;border-radius:6px;background:var(--coral);transform-origin:left;animation:cdr var(--s,65s) linear both}@keyframes cdr{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.cdb.on::before{animation-timing-function:steps(6)}}
+/* the page Security: three locks in a row */
+.lcks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.lck{display:grid;grid-template-rows:auto 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 22px 24px;box-shadow:inset 0 1px 0 var(--hi),var(--sh)}.lck>div{display:grid;gap:9px;align-content:start}.lck h2{font-size:20px}.lck .act{margin-top:6px}.lck .act p.small{flex-basis:100%}
+.pdl{width:112px;height:auto;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.pdl .shk{stroke:var(--edge);stroke-width:11;transform-origin:78px 56px;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}.pdl .bod{fill:var(--edge);transition:fill .4s}.pdl .sgn_{stroke:var(--card);stroke-width:5}.lck[data-on="1"] .pdl .shk{stroke:var(--mint)}.lck[data-on="1"] .pdl .bod{fill:var(--coral)}.lck[data-on="1"] .pdl .sgn_{stroke:#fff}.lck[data-on="0"] .pdl .shk{transform:rotate(24deg) translateY(-7px)}
+.lst{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--ok)}.lck[data-on="0"] .lst{color:var(--amb)}
+.cda{background:var(--card);border:1px solid var(--mint);border-radius:20px;padding:20px 22px;margin-top:14px;max-width:520px;display:grid;gap:12px}
+@media(max-width:860px){.lcks{grid-template-columns:minmax(0,1fr)}.lck{grid-template-rows:none;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}.pdl{width:76px}}</style>
 </head>
 <body>
 <div id="intro" aria-hidden="true"><svg viewBox="284 288 2726 642"><defs><linearGradient id="flgi" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><g fill="url(#flgi)"><g transform="translate(905 0)"><path class="l l1" fill-rule="evenodd" d="M0 522H100V830H230V522H330V930H70L0 860Z"/></g><g transform="translate(1277 0)"><path class="l l2" fill-rule="evenodd" d="M0 930V522H260L330 592V930H230V622H100V930Z"/></g><g transform="translate(1649 0)"><path class="l l3" fill-rule="evenodd" d="M330 288V930H70L0 860V592L70 522H230V378ZM100 622V830H230V622Z"/></g><g transform="translate(2021 0)"><path class="l l4" fill-rule="evenodd" d="M70 522H330V860L260 930H0V592ZM100 622V830H230V622Z"/></g><g transform="translate(2393 0)"><path class="l l5" fill-rule="evenodd" d="M0 930V592L70 522H290L227 622H100V930Z"/></g><g transform="translate(2680 0)"><path class="l l6" fill-rule="evenodd" d="M56 522H260L330 592V930H70L0 860V750L64 686H230V608H0ZM100 766V846H230V766Z"/></g><g class="mk"><path class="i" d="M284 707 396 607V930H284Z"/><path class="i i2" d="M438 562 550 461V930H438Z"/><path class="i i3" d="M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></g></g></svg></div>
@@ -139,7 +149,7 @@ html.wave::view-transition-old(root),html.wave::view-transition-new(root){animat
   <div class="lg"><div class="lgc">
     <svg viewBox="284 288 708 642" aria-hidden="true"><defs><linearGradient id="l1" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><path fill="url(#l1)" d="M284 707 396 607V930H284Z M438 562 550 461V930H438Z M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></svg>
     <h1>Fundora admin</h1>
-    <ol class="lks" aria-label="Two locks"><li id="lk1"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Google account</li><li id="lk2"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Admin password</li></ol>
+    <ol class="lks" aria-label="The locks"><li id="lk1"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Google account</li><li id="lk2"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Admin password</li><li id="lk3" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sh" d="M7.500 11V8a4.500 4.500 0 0 1 9 0v3"/><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path class="tk" d="M9 15.800l2.200 2.200 4-4.400"/></svg>Code by email</li></ol>
     <div id="lg1" class="lgs"><p class="soft">Only people on the Fundora team can log in here.</p><button type="button" class="gbt" id="go">Continue with Google</button></div>
     <form id="lg2" class="lgs" novalidate hidden>
       <p class="soft" id="l2t"></p>
@@ -154,15 +164,16 @@ html.wave::view-transition-old(root),html.wave::view-transition-new(root){animat
       <button type="submit" class="btn go" id="l3b">Ask for access</button>
       <button type="button" class="tx" id="l3x">Use another Google account</button>
     </form>
+    <div id="lg4" class="lgs" hidden></div>
     <p class="err" id="lx" role="alert"></p>
     <p class="small">Every login and every refused try is written in the log.</p>
   </div>
-  <div class="lgv"><h2>Your clients, behind two locks.</h2><figure class="cty" aria-hidden="true"><svg id="lcty"></svg></figure></div></div>
+  <div class="lgv"><h2 id="lgh">Your clients, behind two locks.</h2><figure class="cty" aria-hidden="true"><svg id="lcty"></svg></figure></div></div>
 </div>
 <div id="app" hidden>
 <header><div class="top">
   <a class="logo" href="#overview" aria-label="Fundora admin, overview"><svg viewBox="284 288 708 642" aria-hidden="true"><defs><linearGradient id="l2" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="930"><stop offset="0" stop-color="#00868c"/><stop offset=".55" stop-color="#00757a"/><stop offset="1" stop-color="#005557"/></linearGradient></defs><path fill="url(#l2)" d="M284 707 396 607V930H284Z M438 562 550 461V930H438Z M592 390 694 288H991L921 401H704V522H884L816 634H704V930H592Z"/></svg><span class="badge">Admin</span></a>
-  <nav class="tabs" aria-label="Sections"><a href="#overview">Overview</a><a href="#clients">Clients</a><a href="#problems">Problems<b id="pcn" hidden></b></a><a href="#log">Log</a><a href="#team">Team<b id="tcn" hidden></b></a></nav>
+  <nav class="tabs" aria-label="Sections"><a href="#overview">Overview</a><a href="#clients">Clients</a><a href="#problems">Problems<b id="pcn" hidden></b></a><a href="#log">Log</a><a href="#team">Team<b id="tcn" hidden></b></a><a href="#security" id="sect" hidden>Security</a></nav>
   <button type="button" class="icb" id="fresh" aria-label="Refresh" title="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.300 6.200M20 5v6h-6"/></svg></button>
   <button type="button" class="icb" id="eye" aria-pressed="false" aria-label="Hide amounts" title="Hide amounts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="sl" d="M4 4l16 16"/></svg></button>
   <button type="button" class="icb" id="thm" aria-label="Switch between day and night colours" title="Day or night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8 8 0 0 1 9.500 4 8 8 0 1 0 20 14.500z"/></svg></button>
@@ -174,7 +185,7 @@ html.wave::view-transition-old(root),html.wave::view-transition-new(root){animat
 <div id="toast" role="status" hidden></div>
 <script>'use strict';
 /* the project's public names. They open nothing by themselves: the lock inside the database decides who may read what */
-const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://admin.fundora-app.workers.dev/',site:'https://my.fundora-app.workers.dev/'},VER='2026-12-28.1132';
+const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://admin.fundora-app.workers.dev/',site:'https://my.fundora-app.workers.dev/'},VER='2026-12-28.1202';
 const $=i=>document.getElementById(i);
 /* every piece of this page is made of elements and plain text, so nothing that a client typed can ever run as code */
 function h(tag,o,...kids){
@@ -420,7 +431,7 @@ function switchTheme(b){
   v.ready.then(()=>H.animate({clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},{duration:620,easing:'cubic-bezier(.4,0,.2,1)',pseudoElement:'::view-transition-new(root)'}),()=>{});const end=()=>H.classList.remove('wave');v.finished.then(end,end)}
 function confetti(){if(calm)return;$('conf')?.remove();const c=document.createElement('canvas');c.id='conf';c.width=innerWidth;c.height=innerHeight;document.body.append(c);const x=c.getContext('2d'),co=['#2ED3A8','#F4B544','#5DADE2','#FF7A83','#ffffff'],q=Array.from({length:110},(_,i)=>({x:innerWidth/2+(Math.random()-.5)*160,y:innerHeight*.45,vx:(Math.random()-.5)*15,vy:-6-Math.random()*11,a:Math.random()*6,c:co[i%5]})),t0=performance.now();
   (function f(n){const t=n-t0;if(t>1900||!c.isConnected)return c.remove();x.clearRect(0,0,c.width,c.height);x.globalAlpha=Math.max(0,Math.min(1,(1900-t)/600));q.forEach(o=>{o.x+=o.vx;o.y+=o.vy;o.vy+=.42;o.vx*=.985;o.a+=.18;x.save();x.translate(o.x,o.y);x.rotate(o.a);x.fillStyle=o.c;x.fillRect(-5,-3,10,6);x.restore()});requestAnimationFrame(f)})(t0)}
-/* ---------- the two locks: first Google, then the admin password ---------- */
+/* ---------- the locks: first Google, then the admin password, and then a code by email if the owner has switched that on ---------- */
 const SS={get(){try{return jp(sessionStorage.getItem('fdadm:g'))}catch(e){return null}},set(v){try{v?sessionStorage.setItem('fdadm:g',JSON.stringify(v)):sessionStorage.removeItem('fdadm:g')}catch(e){}}};
 const HOME=location.origin+location.pathname.replace(/[^/]*$/,'')===FB.home?FB.home:'';
 let STEP='google',pwOn=false;
@@ -428,14 +439,15 @@ let STEP='google',pwOn=false;
 const LP=townPlan([]);let LIT=0;
 function lights(n){if(n!=null)LIT=n;const v=$('lcty');if($('login').hidden)return;
   const s=STEP==='new'?pwInfo($('pw').value,S?S.em:'','').s:4;
-  drawTown(v,LP,{u:innerWidth<700?15:24,seed:5},(b,i)=>LIT>1||(LIT===1&&(b===2?i<25*s/4-(STEP==='new'?0:12):(b*7+i*13)%2===0))||(LIT<1&&(b*7+i*13)%17===0)?'on':'',d=>LIT>1||parseD(d).getDate()%(LIT?2:4)===0)}
+  drawTown(v,LP,{u:innerWidth<700?15:24,seed:5},(b,i)=>LIT>1||(LIT===1&&(STEP==='code'?(b*7+i*13)%5>0:b===2?i<25*s/4-(STEP==='new'?0:12):(b*7+i*13)%2===0))||(LIT<1&&(b*7+i*13)%17===0)?'on':'',d=>LIT>1||parseD(d).getDate()%(LIT?2:4)===0)}
 new ResizeObserver(()=>lights()).observe($('lcty'));
 /* shows one step of the login: google, busy, pass (type the password) or new (choose one) */
 function step(k,t){
-  const two=k==='pass'||k==='new',q3=k==='ask';STEP=k;$('app').hidden=true;$('login').hidden=false;$('lg1').hidden=two||q3;$('lg2').hidden=!two;$('lg3').hidden=!q3;$('go').disabled=k==='busy'||!HOME;$('go').textContent=k==='busy'?'One moment…':'Continue with Google';
-  $('lk1').classList.toggle('on',two);$('lk2').classList.remove('on');$('lx').textContent=t||(HOME?'':'Login works only at '+FB.home);document.title='Fundora admin';
+  const two=k==='pass'||k==='new',q3=k==='ask',q4=k==='code';STEP=k;$('app').hidden=true;$('login').hidden=false;$('lg1').hidden=two||q3||q4;$('lg2').hidden=!two;$('lg3').hidden=!q3;$('lg4').hidden=!q4;if(!q4)$('lg4').replaceChildren();$('lk3').hidden=!(S&&S.mc);$('lgh').textContent='Your clients, behind '+(S&&S.mc?'three':'two')+' locks.';$('go').disabled=k==='busy'||!HOME;$('go').textContent=k==='busy'?'One moment…':'Continue with Google';
+  $('lk1').classList.toggle('on',two||q4);$('lk2').classList.toggle('on',q4);$('lk3').classList.remove('on');$('lx').textContent=t||(HOME?'':'Login works only at '+FB.home);document.title='Fundora admin';
   if(two){$('l2t').textContent=k==='new'?'Google knows you, '+S.em+'. Now choose your own admin password. You need it for every login here.':'Google knows you, '+S.em+'. Now the second lock.';$('pwl').textContent=k==='new'?'Your new admin password':'Your admin password';$('pwr').hidden=k!=='new';$('pwb').textContent=k==='new'?'Save and open the portal':'Open the portal';$('pw').value=$('pw2').value='';$('pw').type=$('pw2').type='password';$('pws').setAttribute('aria-pressed','false');pwHint();if(!touch)$('pw').focus()}
-  lights(two?1:0);backdrop()}
+  if(q4)$('lg4').replaceChildren(codeBox(enter,'Open the portal'),h('button.tx',{type:'button',on:{click:()=>out(' ')}},'Use another Google account'));
+  lights(two||q4?1:0);backdrop()}
 const door=(t,busy)=>step(busy?'busy':'google',t);
 /* how strong a new password is */
 const pwBad=w=>{const q=pwInfo(w,S?S.em:'','');return w.length<10?'Use at least 10 characters.':q.s<2?q.t:q.s<3?'Make it a little longer, or add a number.':''};
@@ -461,7 +473,7 @@ async function back(q){
     try{j=await ask('')}catch(e){if(e.code!=='MISSING_OR_INVALID_NONCE')throw e;j=await ask('&nonce='+g.n)}
     if(!j.idToken||!j.refreshToken)return door('This Google account is not on the Fundora team.');const k=claims(j.idToken);
     S={em:k.email||'',uid:j.localId,it:j.idToken,rt:j.refreshToken,ex:Date.now()+(+j.expiresIn||3600)*1000,a:+k.auth_time||0,at:(+k.auth_time||Date.now()/1000)*1000,p0:performance.now(),open:false,nm:'',look:null};
-    let on=true;try{const d=await fs('/team/'+mailP());S.nm=F_(d,'name');S.own=d.fields?.own?.booleanValue===true;S.may=S.own||d.fields?.can?.booleanValue===true}catch(e){if(e.code!=='NOT_FOUND'&&e.code!=='PERMISSION_DENIED')throw e;on=false}
+    let on=true;try{const d=await fs('/team/'+mailP());S.nm=F_(d,'name');S.own=d.fields?.own?.booleanValue===true;S.may=S.own||d.fields?.can?.booleanValue===true;S.mc=d.fields?.mc?.booleanValue===true}catch(e){if(e.code!=='NOT_FOUND'&&e.code!=='PERMISSION_DENIED')throw e;on=false}
     if(!on)return await stranger(!!j.isNewUser);
     /* is there a password already? The lock answers only this one question */
     let has=true;try{await fs('/key/'+mailP())}catch(e){if(e.code==='NOT_FOUND')has=false;else if(e.code!=='PERMISSION_DENIED')throw e}
@@ -487,19 +499,22 @@ $('lg3').addEventListener('submit',async e=>{
   pwOn=false;$('l3b').disabled=false;$('l3b').textContent='Ask for access';if(S!==me)return;if(x)$('lx').textContent=x;else{askUI({s:'new',t:Date.now()});$('l3x').focus()}});
 /* the password never leaves this page. A long code is made from it, slowly on purpose, so that guessing takes ages */
 const codeOf=async w=>hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc('fundora-admin|'+S.em.toLowerCase()),iterations:600000},await crypto.subtle.importKey('raw',enc(w.normalize('NFKC')),'PBKDF2',false,['deriveBits']),256));
-async function setKey(k){const l=logLine('key');await fs(':commit',{writes:[l,{update:{name:FN+'/key/'+S.em.toLowerCase(),fields:{h:S_(await sha(k)),l:S_(idOf(l.update))}},updateTransforms:[now_]}]})}
+async function setKey(k){const l=logLine('key');await fs(':commit',{writes:[l,{update:{name:FN+'/key/'+S.em.toLowerCase(),fields:{h:S_(await sha(k)),l:S_(idOf(l.update))}},updateMask:{fieldPaths:['h','l']},updateTransforms:[now_]}]})}
 /* one try. The database counts them: 5, then a break of 15 minutes. Right or wrong it does not say, so we ask for something that only an open door gives */
 async function openDoor(k){
-  const go_=first=>{const l=logLine('try'),f={a:I_(S.a),k:S_(k),l:S_(idOf(l.update))};return fs(':commit',{writes:[l,{update:{name:FN+'/door/'+S.em.toLowerCase(),fields:first?{...f,n:I_(1)}:f},...(first?{}:{updateMask:{fieldPaths:['a','k','l']}}),updateTransforms:[now_,...(first?[]:[{fieldPath:'n',increment:I_(1)}])]}]})};
+  /* a new login takes the old code off. Inside, when the password is changed, the code stays */
+  const go_=first=>{const l=logLine('try'),f={a:I_(S.a),k:S_(k),l:S_(idOf(l.update)),...(first?{n:I_(1)}:{})};return fs(':commit',{writes:[l,{update:{name:FN+'/door/'+S.em.toLowerCase(),fields:f},updateMask:{fieldPaths:[...Object.keys(f),...(S.open?[]:['c'])]},updateTransforms:[now_,...(first?[]:[{fieldPath:'n',increment:I_(1)}])]}]})};
   const no=e=>e.code==='PERMISSION_DENIED';let r;try{r=await go_(true)}catch(e){if(!no(e))throw e;try{r=await go_(false)}catch(x){throw no(x)?fail('WAIT'):x}}
   const n=+(r.writeResults?.[1]?.transformResults?.[1]?.integerValue||1);
+  /* with the third lock the portal is still shut now. Whether the password was right, the own wish for a code tells */
+  if(S.mc&&!S.open){try{await readWant()}catch(e){throw no(e)?Object.assign(fail('WRONG'),{left:5-n}):e}S.half=true;return}
   try{const d=await fs('/look/'+mailP());S.look={d:+d.fields?.d?.integerValue||0,c:+d.fields?.c?.integerValue||0}}catch(e){if(no(e))throw Object.assign(fail('WRONG'),{left:5-n});if(e.code!=='NOT_FOUND')throw e;S.look={d:0,c:0}}}
 const PWX=e=>e.code==='WAIT'?'Too many wrong tries. Wait 15 minutes, then try again.':e.code==='WRONG'?e.left>0?`Wrong password. ${e.left===1?'1 more try':e.left+' more tries'}.`:'Wrong password. That was the last try. Wait 15 minutes, then try again.':say(e);
 $('lg2').addEventListener('submit',async e=>{
   e.preventDefault();if(pwOn||!S)return;const w=$('pw').value,nu=STEP==='new',no=(t,i='pw')=>{$('lx').textContent=t;$(i).focus()};
   if(!w)return no('Write your admin password.');if(nu){const b=pwBad(w);if(b)return no(b);if(w!==$('pw2').value)return no('The two passwords are not the same.','pw2')}
   pwOn=true;$('pwb').disabled=true;$('pwb').textContent='One moment…';$('lx').textContent='';const me=S;
-  try{const k=await codeOf(w);if(nu)await setKey(k);await openDoor(k);if(S!==me)return;$('pw').value=$('pw2').value='';await enter()}
+  try{const k=await codeOf(w);if(nu)await setKey(k);await openDoor(k);if(S!==me)return;$('pw').value=$('pw2').value='';if(S.mc)step('code');else await enter()}
   catch(x){if(S===me){if(nu&&x.code==='PERMISSION_DENIED')step('pass','There is already a password for this email. Type that one.');else{$('pwb').textContent=nu?'Save and open the portal':'Open the portal';$('pw').select();$('lx').textContent=PWX(x)}}}
   finally{pwOn=false;$('pwb').disabled=false}});
 /* the own line in the table of logins: when it began, and every two minutes a sign of life */
@@ -507,11 +522,12 @@ const seenW=(o,first)=>({update:{name:FN+'/seen/'+S.em.toLowerCase(),fields:{o:B
 setInterval(()=>{if(S&&S.open&&S.sn)fs(':commit',{writes:[seenW(true)]}).catch(()=>{})},12e4);
 /* both locks are open */
 async function enter(){
-  S.open=true;used=Date.now();$('lk2').classList.add('on');lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});const you=S;await fs(':commit',{writes:[seenW(true,true)]}).then(()=>{you.sn=true},()=>{});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk(),loadTeam()]);const me=S,w=calm?0:900-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
+  if(S.mc){S.cok=true;$('lk3').classList.add('on');if(!S.look)try{const d=await fs('/look/'+mailP());S.look={d:intF(d,'d'),c:intF(d,'c')}}catch(e){if(e.code!=='NOT_FOUND')throw e;S.look={d:0,c:0}}}
+  S.open=true;used=Date.now();$('lk2').classList.add('on');$('sect').hidden=!S.own;lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});const you=S;await fs(':commit',{writes:[seenW(true,true)]}).then(()=>{you.sn=true},()=>{});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk(),loadTeam()]);const me=S,w=calm?0:900-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
   if(S!==me)return;$('login').hidden=true;$('app').hidden=false;$('bye').title='Logged in as '+S.em;sawLast();route();setTimeout(checks,800)}
 /* logging out shuts the door in the database too, takes everything off the page and out of the memory */
 function out(t){
-  const me=S,bye=me&&me.open?[...(me.sn?[seenW(false)]:[]),{update:{name:FN+'/door/'+me.em.toLowerCase(),fields:{a:I_(0),k:S_(''),n:I_(0)}},updateMask:{fieldPaths:['a','k','n']}}]:[],go_=w=>net(FS+':commit',{writes:w},{tok:me.it,keep:true});S=null;tkP=null;
+  const me=S,bye=me&&(me.open||me.half)?[...(me.sn?[seenW(false)]:[]),{update:{name:FN+'/door/'+me.em.toLowerCase(),fields:{a:I_(0),k:S_(''),n:I_(0)}},updateMask:{fieldPaths:['a','k','n','c']}}]:[],go_=w=>net(FS+':commit',{writes:w},{tok:me.it,keep:true});S=null;tkP=null;
   if(bye.length)go_(bye).catch(()=>bye.length>1?go_(bye.slice(1)):0).catch(()=>{});
   wipe();$('m').replaceChildren();$('tip').hidden=true;history.replaceState(null,'',location.pathname);door(t||'You are logged out.')}
 $('bye').addEventListener('click',()=>out());
@@ -522,6 +538,47 @@ setInterval(watch,10000);
 document.addEventListener('visibilitychange',()=>{document.documentElement.classList.toggle('cov',document.hidden&&!!S);watch()});
 /* the lock refused something that should work: somebody logged in somewhere else, or the time is over */
 async function refused(e){if(!S||!S.open||e.code!=='PERMISSION_DENIED')return false;try{await fs('/look/'+mailP())}catch(x){if(x.code==='PERMISSION_DENIED'){out(SAY.SHUT);return true}}return false}
+/* ---------- the third lock: a code by email. It goes to the owner of Fundora only, whoever it is that logs in ---------- */
+const dbNow=()=>S.at+performance.now()-S.p0,shutE=e=>e.code==='PERMISSION_DENIED',nap=ms=>new Promise(r=>setTimeout(r,ms));
+const intF=(d,k)=>+d.fields?.[k]?.integerValue||0,wantOf=d=>({t:T_(d),d:intF(d,'d'),n:intF(d,'n'),m:intF(d,'m'),a:intF(d,'a'),i:F_(d,'i'),to:F_(d,'to')});
+/* the own wish for a code. Reading it answers one question more: the lock allows it only after the right password */
+async function readWant(){try{S.want=wantOf(await fs('/want/'+mailP()))}catch(e){if(e.code!=='NOT_FOUND')throw e;S.want=null}}
+async function sendWant(){
+  const day_=Math.floor(dbNow()/864e5),n=S.want&&S.want.d===day_?S.want.n+1:1,l=logLine('snd');if(n>30)throw fail('CODES');
+  await fs(':commit',{writes:[l,{update:{name:FN+'/want/'+S.em.toLowerCase(),fields:{a:I_(S.a),m:I_(0),d:I_(day_),n:I_(n),l:S_(idOf(l.update))}},updateTransforms:[now_]}]});S.want={t:dbNow(),d:day_,n,m:0,a:S.a,i:'',to:''}}
+/* one try with the code. The database counts them: five for one code */
+async function typeCode(c){
+  if(!S.want||!S.want.i)await readWant();if(!S.want||!S.want.i||S.want.a!==S.a)throw fail('EARLY');
+  const l=logLine('code'),same=S.ci===S.want.i,f={c:S_(c),i:S_(S.want.i),l:S_(idOf(l.update)),...(same?{}:{f:I_(1)})};
+  try{await fs(':commit',{writes:[l,{update:{name:FN+'/door/'+S.em.toLowerCase(),fields:f},updateMask:{fieldPaths:Object.keys(f)},...(same?{updateTransforms:[{fieldPath:'f',increment:I_(1)}]}:{}),currentDocument:{exists:true}}]})}catch(e){throw shutE(e)?fail('DEAD'):e}
+  S.cf=same?S.cf+1:1;S.ci=S.want.i;
+  if(S.mc)try{await fs('/look/'+mailP())}catch(e){if(shutE(e))throw badCode();if(e.code!=='NOT_FOUND')throw e}}
+const badCode=()=>Object.assign(fail('CODE'),{left:5-S.cf});
+const CDX=e=>e.code==='CODE'?e.left>0?`Wrong code. ${e.left===1?'1 more try':e.left+' more tries'}.`:'Wrong code. That was the last try. Ask for a new code.':e.code==='DEAD'?'This code does not work any more. Ask for a new one.':e.code==='EARLY'?'The code is still on its way. One moment.':e.code==='CODES'?'That was the 30th code today. It starts again at 5:30 in the morning.':say(e);
+/* the box that asks for a code, waits for the email and takes the code. go: what happens after the right one */
+function codeBox(go,word){
+  const me=S,t=h('p.soft',{'aria-live':'polite'}),bar=h('i.cdb',{'aria-hidden':'true'}),er=h('p.err',{role:'alert'}),ok=h('button.btn.go',{type:'submit'},word),ag=h('button.tx',{type:'button',hidden:true,on:{click:()=>ask()}},'Send a new code'),
+    inp=h('input.cdi',{id:'cd',type:'text',inputmode:'numeric',autocomplete:'one-time-code',autocapitalize:'none',autocorrect:'off',spellcheck:'false',maxlength:9,enterkeyhint:'go',placeholder:'000 000'});
+  const on=()=>S===me&&box.isConnected,run=s=>{bar.classList.remove('on');if(!s)return;bar.style.setProperty('--s',s+'s');bar.offsetWidth;bar.classList.add('on')};let busy=false,q=0;
+  async function ask(){
+    const k=++q,mine=()=>on()&&k===q;er.textContent='';ag.hidden=true;inp.value='';const left=S.want?54-(dbNow()-S.want.t)/1000:0;
+    if(left>1){t.replaceChildren('The last code is less than a minute old. A new one goes out in '+Math.ceil(left)+' seconds.');run(left);await nap(left*1000);if(!mine())return}
+    t.replaceChildren('A code is on its way to the owner of Fundora, by email. It takes up to a minute.');run(65);
+    try{await sendWant()}catch(e){if(mine()){run(0);t.replaceChildren('The code could not be sent.');er.textContent=shutE(e)?'Please wait a minute and try again.':CDX(e);ag.hidden=e.code==='CODES'}return}
+    const t0=performance.now();let slow=false;
+    for(;;){
+      await nap(document.hidden?6000:3000);if(!mine())return;try{await readWant()}catch(e){if(mine()&&shutE(e))return out(SAY.SHUT);continue}if(!mine())return;const w=S.want;
+      if(w&&w.m===1){run(0);t.replaceChildren('The code is in the inbox of ',h('b',null,w.to||'the owner'),' now. It works for 10 minutes. Not there? Look in the spam folder too.');await nap(Math.max(0,54e3-(dbNow()-w.t)));if(mine())ag.hidden=false;return}
+      if(w&&w.m>1){run(0);t.replaceChildren(w.m===2?'All emails for today are used up. It starts again at midnight.':'That took too long. Ask for a new code.');ag.hidden=w.m===2;return}
+      if(!slow&&performance.now()-t0>1e5){slow=true;run(0);ag.hidden=false;t.replaceChildren('It takes longer than usual. Maybe our email sender is not running. Then the owner can switch this lock off in the ',h('a',{href:'https://console.firebase.google.com/project/'+FB.project+'/firestore',target:'_blank',rel:'noopener noreferrer'},'database in Firebase'),': table ',h('code',null,'team'),', the line with your email, change ',h('code',null,'mc'),' to ',h('code',null,'false'),'.')}}}
+  const box=h('form.cdx',{novalidate:true,on:{submit:async e=>{
+    e.preventDefault();if(busy||!on())return;const c=inp.value.replace(/\D/g,'');er.textContent='';if(c.length!==6){er.textContent='The code has 6 figures.';return inp.focus()}
+    busy=true;ok.disabled=true;ok.textContent='One moment…';
+    try{await typeCode(c);if(on())await go()}catch(x){if(on()){er.textContent=CDX(x);if(x.code==='DEAD'||x.left===0)ag.hidden=false;inp.select()}}
+    busy=false;ok.disabled=false;ok.textContent=word}}},t,bar,h('div',null,h('label',{for:'cd'},'The code from the email'),inp),er,ok,ag);
+  /* 6 figures, shown as 3 and 3. With the last one it goes off by itself */
+  inp.addEventListener('input',()=>{er.textContent='';const c=inp.value.replace(/\D/g,'').slice(0,6),v=c.length>3?c.slice(0,3)+' '+c.slice(3):c;if(inp.value!==v)inp.value=v;if(c.length===6)box.requestSubmit()});
+  setTimeout(()=>{if(!on())return;ask();if(!touch)inp.focus()});return box}
 /* ---------- problems: what broke on the website, told by the browsers of the people who were there. No names, no amounts ---------- */
 let BN=[],DN=new Map(),bugT='',CK=null,ckOn=false,SRC=null;
 const PG={home:'Home',track:'Daily tracker',salary:'Income',budget:'Budget plan',health:'Health score',sheet:'Balance sheet',goals:'Goals',news:'News',welcome:'the welcome page',login:'the login page',overview:'Overview',clients:'Clients',problems:'Problems',log:'Log',team:'Team',c:'a client\'s page'};
@@ -576,7 +633,7 @@ const CHECK=[
     if(!t)return[false,'It is not switched on yet, so Google\'s own service sends the emails. They land in spam more often.'];if(m>6)return[false,'It has not worked since '+ago(t)+'. Until then Google\'s own service sends the emails, and they land in spam more often. Tell Claude.'];return[true,'It works. '+(n?many(n,'email')+' left for today.':'All emails for today are used up. Until tomorrow Google\'s own service sends them.')]}],
   ['Database',async()=>{const t=performance.now();await fs('/team/'+mailP());return[true,'It answered in '+sec(performance.now()-t)+'.']}],
   /* asks for data like a stranger, without any login. The right answer is a refusal, each time */
-  ['The lock',async()=>{const L=['clients','users','log','team','door','key','look','ask','post','bugs'],r=await Promise.all(L.map(c=>net(FS+':runQuery',{structuredQuery:{from:[{collectionId:c}],limit:1}}).then(()=>c,e=>e.code==='PERMISSION_DENIED'?'':e.code==='NET'?'NET':'?'))),o=r.filter(x=>x&&x!=='NET'&&x!=='?');if(o.length)return[false,'Strangers can read '+o.join(', ')+'! Tell Claude at once.'];if(r.some(x=>x))throw fail('NET');return[true,'We tried it like a stranger, '+L.length+' times. It stayed shut each time.']}]];
+  ['The lock',async()=>{const L=['clients','users','log','team','door','key','look','want','seen','ask','post','bugs'],r=await Promise.all(L.map(c=>net(FS+':runQuery',{structuredQuery:{from:[{collectionId:c}],limit:1}}).then(()=>c,e=>e.code==='PERMISSION_DENIED'?'':e.code==='NET'?'NET':'?'))),o=r.filter(x=>x&&x!=='NET'&&x!=='?');if(o.length)return[false,'Strangers can read '+o.join(', ')+'! Tell Claude at once.'];if(r.some(x=>x))throw fail('NET');return[true,'We tried it like a stranger, '+L.length+' times. It stayed shut each time.']}]];
 async function checks(show){
   if(!S||!S.open||ckOn)return;ckOn=true;const me=S,was=state();if(show===true){CK=null;pbDraw()}
   const r=await Promise.all(CHECK.map(async([n,f])=>{try{const[ok,t]=await f();return{n,ok,t}}catch(e){return e.code==='NET'?{n,ok:null,t:'No answer. Is your internet on?'}:{n,ok:false,t:e.code==='RESOURCE_EXHAUSTED'?LIMIT:'It answered with an error ('+st(e.code||e.name)+'). Tell Claude.'}}}));
@@ -624,6 +681,37 @@ function ownBug(e,w){
     net(FS+':commit',{writes:[{update:{name:FN+'/bugs/'+d+'_'+String(Math.floor(Math.random()*200)).padStart(3,'0'),fields:{k:S_('admin'),m:S_(e.name+': '+plainWords(e.message,own)),w:S_(fn.slice(0,40)+':'+pos[1]+':'+pos[2]),p:S_((/^#([a-z]{1,12})/.exec(location.hash)||['','overview'])[1]),b:S_(myBrowser()),v:S_(VER),d:I_(d)}},updateTransforms:[now_],currentDocument:{exists:false}}]}).catch(()=>{})}catch(x){}}
 let selfW=null;const SELF=()=>selfW=selfW||new Set([].concat(...[...document.scripts].map(s=>s.textContent.match(/[A-Za-z_$][\w$]*/g)||[])));
 addEventListener('error',e=>ownBug(e.error));addEventListener('unhandledrejection',e=>ownBug(e.reason));
+/* ---------- the page Security: only for the owner ---------- */
+const yesF=(d,k)=>d?.fields?.[k]?.booleanValue===true;
+/* who needs a code by email. The database lets the owner switch it on only after a right code in this very login, so nobody locks themselves out */
+const setCode=(id,on,[l,i]=lineOf(on?'con':'cof',id))=>fs(':commit',{writes:[l,{update:{name:who_('team',id),fields:{mc:B_(on),l:i}},updateMask:{fieldPaths:['mc','l']},currentDocument:{exists:true}}]});
+const PADL={google:'<circle cx="56" cy="74" r="9"/><path d="M40 98q2-14 16-14t16 14"/>',pass:'<path d="M40 82h.010M56 82h.010M72 82h.010" stroke-width="9"/>',mail:'<rect x="37" y="68" width="38" height="28" rx="4"/><path d="M38 71l18 14 18-14"/>'};
+function lockCard(k,n,t,on,lines,act){
+  const v=svgEl('svg',{viewBox:'0 0 112 124','aria-hidden':'true',class:'pdl'});draw(v,'<path class="shk" d="M34 56V38a22 22 0 0 1 44 0v18"/><rect class="bod" x="16" y="52" width="80" height="62" rx="15"/><g class="sgn_">'+PADL[k]+'</g>');
+  return h('div.lck',{'data-on':on?'1':'0'},v,h('div',null,h('h2',null,n+'. '+t),h('p.lst',null,ico(on?'ok':'q'),on===true?'On':on||'Off'),lines.map(x=>h('p.soft',null,x)),act?h('div.act',null,act):null))}
+async function secPage(me){
+  const live=fs('/live/mail').then(d=>T_(d),e=>{if(e.code!=='NOT_FOUND')throw e;return 0});await Promise.all([loadTeam(),LOG.length?0:loadLog()]);const beat=await live;if(!S||me!==turn)return;
+  const mine=S.em.toLowerCase(),L=TEAM.map(d=>({id:idOf(d),n:F_(d,'name').slice(0,60)||idOf(d),own:yesF(d,'own'),mc:yesF(d,'mc')})).sort((a,b)=>(b.id===mine)-(a.id===mine)||b.own-a.own||a.n.localeCompare(b.n)),on=L.filter(p=>p.mc),awake=dbNow()-beat<36e4,own=L.find(p=>p.id===mine);S.mc=!!own&&own.mc;
+  const again_=async t=>{TEAM=null;LOG=[];if(S){await route();if(t)toast(t)}};
+  /* asks for a test code first, unless a right one was typed in this login already */
+  const box=h('div.cdw',{id:'sec-b'}),turnOn=async(who,b)=>{
+    const work=async()=>{const S0=S;for(const p of who)try{await setCode(p.id,true)}catch(e){if(p===who[0]&&shutE(e)&&!S0.cok)throw badCode();throw e}if(S===S0){S.cok=true;if(who.some(p=>p.id===mine))S.mc=true}},done=()=>{confetti();return again_(who.length>1||L.length===1?'The third lock is on. Every login needs a code from now on.':who[0].n+' needs a code from now on.')};
+    if(S.cok)return act(b,work,who.length>1?'The third lock is on for everyone.':who[0].n+' needs a code from now on.');
+    b.disabled=true;await readWant().catch(()=>{});if(!S||me!==turn)return;box.replaceChildren(h('div.cda',null,h('h3',null,'First a test, so that nobody gets locked out'),codeBox(async()=>{await work();await done()},'Switch it on')));box.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+  const bt=(t,f,c='')=>h('button.btn'+c,{type:'button',on:{click:e=>f(e.currentTarget)}},t);
+  const third=lockCard('mail','3','Code by email',on.length===L.length?true:on.length?'On for '+on.length+' of '+L.length:false,['After the right password a code goes to the owner\'s Fundora email, and to nobody else. When somebody on the team logs in, you get the code and decide if you pass it on.'],
+    on.length===L.length?bt('Switch it off',b=>sure(b,'Then the Google login and the password are enough again.','Yes, switch it off',async()=>{for(const p of on.filter(p=>p.id!==mine).concat(on.filter(p=>p.id===mine)))await setCode(p.id,false);if(S)S.mc=false},'The third lock is off.')):awake?bt(on.length?'Switch it on for everyone':'Switch it on',b=>turnOn([...L.filter(p=>!p.mc&&p.id===mine),...L.filter(p=>!p.mc&&p.id!==mine)],b),'.go'):h('p.small',null,beat?'Our email sender has not worked since '+ago(beat)+'. It has to run first.':'Our email sender is not switched on yet. It has to run first.'));
+  const row=p=>h('li.tm',null,av({id:p.id,name:p.n}),h('div',null,h('b',null,p.n,p.own||p.id===mine?h('span.tag',null,' '+[p.own?'owner':'',p.id===mine?'you':''].filter(Boolean).join(', ')):''),h('span.em',null,p.id)),
+    h('div.act',null,h('button.swt',{type:'button',role:'switch','aria-checked':String(p.mc),disabled:!p.mc&&!awake,on:{click:e=>{const b=e.currentTarget;p.mc?act(b,async()=>{await setCode(p.id,false);if(S&&p.id===mine)S.mc=false},p.n+' needs no code any more.'):turnOn([p],b)}}},h('i',{'aria-hidden':'true'}),'Needs a code')));
+  const W=wrongs(LOG),bad_=[...LOG.filter(d=>W.has(d.name)).map(d=>[T_(d),F_(d,'w'),F_(d,'x')==='code'?'Typed a wrong code':'Typed a wrong admin password']),...KNOCK.map(d=>[T_(d),F_(d,'w'),'Tried to log in, but is not on the team'])].sort((a,b)=>b[0]-a[0]).slice(0,6),others=L.filter(p=>p.id!==mine);
+  const fact=(a,b)=>h('div',{'data-s':'ok'},ico('ok'),h('div',null,h('b',null,a),h('p',null,b)));
+  put(h('div.head',null,h('h1',null,'Security'),h('p.stt',{'data-s':on.length===L.length?'ok':'look'},ico(on.length===L.length?'ok':'q'),on.length===L.length?'All three locks are on.':on.length?'The third lock is not on for everyone.':'Two of three locks are on.')),
+    h('div.lcks',null,lockCard('google','1','Google account',true,['Only people on the Team page get past this one. A login lasts 4 hours at most.']),lockCard('pass','2','Admin password',true,['Everybody has their own. After 5 wrong tries the door stays shut for 15 minutes.'],h('a.btn',{href:'#team'},'Change my password')),third),box,
+    on.length||L.length>1?h('section',null,h('h2',null,'Who needs a code'),h('ul.tms',null,L.map(row))):null,
+    h('section',null,h('h2',null,'What was refused lately'),bad_.length?table([['When'],['Who'],['What']],bad_.map(([t,w,x])=>h('tr.wr',null,h('td',null,day(new Date(t)),h('span.small',null,' '+clock(new Date(t)))),h('td',null,w),h('td',null,h('span.lw',null,ico('no'),h('span',null,x))))),'.big.log'):h('p.soft',null,'Nothing. Nobody typed a wrong password or a wrong code, and no stranger knocked.'),h('p.more',null,h('a',{href:'#log'},'See the whole log'))),
+    h('section',null,h('h2',null,'Something looks wrong?'),h('p.soft.gapb',null,others.length?'Log everybody else out at once. They can log in again only with all their locks.':'Only you are in here now. When others have access, you can log all of them out here at once.'),others.length?h('div.act',null,bt('Log everybody else out',b=>sure(b,'All others are logged out in this moment.','Yes, log them out',async()=>{for(let i=0;i<others.length;i+=5)await fs(':commit',{writes:others.slice(i,i+5).map(p=>({delete:who_('door',p.id)}))})},'Everybody else is logged out.'),'.no')):null),
+    h('section',null,h('h2',null,'What protects the portal all the time'),h('div.chk',null,fact('Shuts by itself','After 15 quiet minutes, when the page is closed, and after 4 hours at the latest.'),fact('One login at a time','A new login shuts the old one.'),fact('60 clients a day','More than that nobody can open. So nobody can copy everything.'),fact('A log that nobody can change','Every login, every wrong try and every opened client stands in it.'),fact('No password is stored','Only a fingerprint of it. Nobody can read it, not even us.'),
+      h('div',{'data-s':'q'},ico('q'),h('div',null,h('b',null,'Your Google account'),h('p',null,'The code goes to your Gmail. So keep that account safe too: switch on 2-Step Verification in your ',h('a',{href:'https://myaccount.google.com/security',target:'_blank',rel:'noopener noreferrer'},'Google settings'),'.'))))))}
 /* ---------- the clients ---------- */
 let C=new Map(),lastU='',LOG=[],KNOCK=[],TEAM=null,SEEN=new Map(),ASKS=[],OPEN=null,LEFT=[],Q={t:'',f:'all',s:'seen',n:50},full=true,readAt=0,PICK=null,LASTIN=null;
 const UID=/^[A-Za-z0-9_-]{1,128}$/;
@@ -667,13 +755,13 @@ $('fresh').addEventListener('click',async()=>{if(!S)return;const b=$('fresh');b.
 const young=c=>c.age<18,inc=c=>c.s&&c.s.i>0?c.s.i:0,spent=c=>c.s&&c.s.m===ymNow()?c.s.sm:0,net_=c=>c.s?c.s.ow-c.s.oe:0,place=c=>c.s&&c.s.ct||'';
 
 /* ---------- pages ---------- */
-const PAGES={overview:'Overview',clients:'Clients',problems:'Problems',log:'Log',team:'Team'},M=$('m');
+const PAGES={overview:'Overview',clients:'Clients',problems:'Problems',log:'Log',team:'Team',security:'Security'},M=$('m');
 const put=(...k)=>{M.replaceChildren(...k.flat().filter(Boolean));$('tip').hidden=true},wait=()=>put(h('div.spin',{'aria-label':'Loading'}));
 let turn=0;
 async function route(){
-  if(!S||!S.open)return;const[p,id]=location.hash.slice(1).split('/'),me=++turn,v=p==='c'&&UID.test(id||'')?'c':PAGES[p]?p:'overview';
+  if(!S||!S.open)return;const[p,id]=location.hash.slice(1).split('/'),me=++turn,v=p==='c'&&UID.test(id||'')?'c':PAGES[p]&&(p!=='security'||S.own)?p:'overview';
   document.querySelectorAll('.tabs a').forEach(a=>{const on=a.hash==='#'+(v==='c'?'clients':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});document.title=(v==='c'?'Client':PAGES[v])+' | Fundora admin';scrollTo(0,0);backdrop();if(!calm){M.classList.remove('in');M.offsetWidth;M.classList.add('in')}
-  try{if(v==='overview')overview();else if(v==='clients')clients();else if(v==='problems')pbPage();else{wait();if(v==='log')await logPage(me);else if(v==='team')await teamPage(me);else await clientPage(id,me)}}
+  try{if(v==='overview')overview();else if(v==='clients')clients();else if(v==='problems')pbPage();else{wait();if(v==='log')await logPage(me);else if(v==='team')await teamPage(me);else if(v==='security')await secPage(me);else await clientPage(id,me)}}
   catch(e){ownBug(e);if(S&&me===turn&&!await refused(e)&&S&&me===turn)put(h('div.none',null,h('p',null,say(e)),h('p.more',null,h('button.btn',{type:'button',on:{click:route}},'Try again'))))}}
 addEventListener('hashchange',()=>{route();M.focus({preventScroll:true})});
 /* after new figures came in: the page is drawn again, but nobody loses what they are typing */
@@ -829,20 +917,21 @@ async function sweep(){
   for(let t=0;LEFT.length&&t<4;t++)try{while(LEFT.length&&S){const w=LEFT.slice(0,24);await Promise.all([0,4,8,12,16,20].map(i=>w.slice(i,i+4)).filter(x=>x.length).map(x=>fs(':commit',{writes:x.map(d=>({delete:d}))})));LEFT=LEFT.slice(w.length)}}catch(e){await new Promise(r=>setTimeout(r,600*(t+1)))}}
 
 /* ---------- the log and the team ---------- */
-const DID={add:['ok','Gave access to '],del:['out','Removed the access of '],rst:['key','Deleted the admin password of '],no:['no','Refused the request of '],can:['ok','Allowed to give and take access: '],not:['out','No longer allowed to give and take access: ']};
+const DID={add:['ok','Gave access to '],del:['out','Removed the access of '],rst:['key','Deleted the admin password of '],no:['no','Refused the request of '],can:['ok','Allowed to give and take access: '],not:['out','No longer allowed to give and take access: '],con:['ok','Needs a code by email now: '],cof:['out','Needs no code by email any more: ']};
 async function loadLog(){
   const[l,k]=await Promise.all([run('',{from:[{collectionId:'log'}],orderBy:BYT,limit:100}),run('',{from:[{collectionId:'knock'}],orderBy:BYT,limit:50})]);LOG=l;KNOCK=k}
-/* the last try with the password before a login was the right one, and so are the ones just before and after a new password. All others were wrong */
+/* the last try with the password before a login, or before a code was asked for, was the right one. So are the ones just before and after a new password.
+   The last code before a login was right as well. All others were wrong */
 function wrongs(L){
-  const X=L.map(d=>({n:d.name,w:F_(d,'w').toLowerCase(),x:F_(d,'x'),t:T_(d)})),R=new Set(),near=(y,s)=>{const c=X.filter(t=>t.x==='try'&&t.w===y.w&&(t.t-y.t)*s>=0&&(t.t-y.t)*s<12e4).sort((a,b)=>(a.t-b.t)*s)[0];if(c)R.add(c.n)};
-  for(const y of X){if(y.x==='in'||y.x==='key')near(y,-1);if(y.x==='key')near(y,1)}return new Set(X.filter(t=>t.x==='try'&&!R.has(t.n)).map(t=>t.n))}
+  const X=L.map(d=>({n:d.name,w:F_(d,'w').toLowerCase(),x:F_(d,'x'),t:T_(d)})),R=new Set(),near=(y,s,k='try',ms=12e4)=>{const c=X.filter(t=>t.x===k&&t.w===y.w&&(t.t-y.t)*s>=0&&(t.t-y.t)*s<ms).sort((a,b)=>(a.t-b.t)*s)[0];if(c)R.add(c.n)};
+  for(const y of X){if(y.x==='in'||y.x==='key'||y.x==='snd')near(y,-1,'try',y.x==='snd'?9e5:12e4);if(y.x==='key')near(y,1);if(y.x==='in')near(y,-1,'code');if(y.x==='con')near({...y,x:'in'},-1,'code')}return new Set(X.filter(t=>(t.x==='try'||t.x==='code')&&!R.has(t.n)).map(t=>t.n))}
 function sawLast(){
   const me=S.em.toLowerCase(),mine=LOG.filter(d=>F_(d,'w').toLowerCase()===me),ins=mine.filter(d=>F_(d,'x')==='in'),bad_=wrongs(LOG),last=ins[1]?T_(ins[1]):0,now=ins[0]?T_(ins[0]):Date.now();
   /* wrong tries in the last three minutes before this login were most likely the admin's own */
   LASTIN={t:last,wrong:mine.filter(d=>bad_.has(d.name)&&T_(d)>last&&T_(d)<now-18e4).length};badge()}
 async function logPage(me){
   if(!LOG.length)await loadLog();if(!S||me!==turn)return;const W=wrongs(LOG),old=LOG.length?T_(LOG[LOG.length-1]):0;
-  const what=d=>{const x=F_(d,'x');if(x==='in')return['door','Logged in'];if(x==='key')return['key','Chose a new admin password'];if(x==='era')return['bin',['Deleted all data of client ',h('b.cid',null,cidOf(F_(d,'i')))]];if(DID[x])return[DID[x][0],DID[x][1]+F_(d,'i')];if(x==='try')return W.has(d.name)?['no','Typed a wrong admin password',1]:null;const c=C.get(F_(d,'i'));return['eye',c?['Opened ',h('a',{href:'#c/'+c.id},c.name),h('span.small',null,' '+c.email)]:['Opened a client whose account is closed',h('span.small',null,' '+cidOf(F_(d,'i')))]]};
+  const what=d=>{const x=F_(d,'x');if(x==='in')return['door','Logged in'];if(x==='key')return['key','Chose a new admin password'];if(x==='era')return['bin',['Deleted all data of client ',h('b.cid',null,cidOf(F_(d,'i')))]];if(DID[x])return[DID[x][0],DID[x][1]+F_(d,'i')];if(x==='try')return W.has(d.name)?['no','Typed a wrong admin password',1]:null;if(x==='code')return W.has(d.name)?['no','Typed a wrong code',1]:null;if(x==='snd')return['key','Typed the right password and asked for a code'];const c=C.get(F_(d,'i'));return['eye',c?['Opened ',h('a',{href:'#c/'+c.id},c.name),h('span.small',null,' '+c.email)]:['Opened a client whose account is closed',h('span.small',null,' '+cidOf(F_(d,'i')))]]};
   const L=[...LOG.map(d=>[T_(d),F_(d,'w'),what(d)]),...KNOCK.filter(d=>LOG.length%100||T_(d)>old).map(d=>[T_(d),F_(d,'w'),['out','Tried to log in, but is not on the team',1]])].filter(x=>x[2]).sort((a,b)=>b[0]-a[0]);
   put(h('div.head',null,h('h1',null,'Log'),h('p.soft',null,'Who logged in, who opened or deleted a client, who got access, and every wrong try. Nobody can change or delete these lines here.')),table([['When'],['Who'],['What']],L.map(([t,w,[i,x,b]])=>h('tr'+(b?'.wr':''),null,h('td',null,day(new Date(t)),h('span.small',null,' '+clock(new Date(t)))),h('td',null,w),h('td',null,h('span.lw',null,ico(i),h('span',null,x))))),'.big.log'),
     LOG.length%100===0&&LOG.length?h('p.more',null,h('button.btn',{type:'button',on:{click:async e=>{e.currentTarget.disabled=true;const l=LOG[LOG.length-1];try{LOG=LOG.concat(await run('',{from:[{collectionId:'log'}],orderBy:BYT,startAt:{values:[{timestampValue:l.fields.t.timestampValue}],before:false},limit:100}));if(S)logPage(turn)}catch(x){if(S&&!await refused(x))toast(say(x))}}}},'Show older')):null)}
@@ -856,13 +945,13 @@ function askHint(){
 /* the owner and the people the owner has chosen can do these. The database checks it too, and it asks for a line in the log each time */
 const who_=(c,id)=>FN+'/'+c+'/'+id,MAILOK=/^[a-z0-9._%+-]{1,64}@[a-z0-9.-]{3,100}$/;
 const lineOf=(x,id)=>{const l=logLine(x,id);return[l,S_(idOf(l.update))]};
-const letIn=(id,n,asked,[l,i]=lineOf('add',id))=>fs(':commit',{writes:[l,{update:{name:who_('team',id),fields:{name:S_(n),by:S_(S.em.toLowerCase()),l:i}},updateTransforms:[now_],currentDocument:{exists:false}},
+const letIn=(id,n,asked,[l,i]=lineOf('add',id))=>fs(':commit',{writes:[l,{update:{name:who_('team',id),fields:{name:S_(n),by:S_(S.em.toLowerCase()),l:i,...(S.mc?{mc:B_(true)}:{})}},updateTransforms:[now_],currentDocument:{exists:false}},
   asked?{update:{name:who_('ask',id),fields:{s:S_('ok'),m:I_(0)}},updateMask:{fieldPaths:['s','m']},currentDocument:{exists:true}}:{update:{name:who_('ask',id),fields:{w:S_(id),n:S_(n),s:S_('ok'),m:I_(0)}},updateTransforms:[now_]}]});
 const refuse=id=>fs(':commit',{writes:[logLine('no',id),{update:{name:who_('ask',id),fields:{s:S_('no'),m:I_(0)}},updateMask:{fieldPaths:['s','m']},currentDocument:{exists:true}}]});
 async function takeOut(id){
   const[l,i]=lineOf('del',id);await fs(':commit',{writes:[l,{update:{name:who_('gone',id),fields:{l:i}},updateTransforms:[now_]},{delete:who_('team',id)}]});
   /* now they are out. Their password and the rest are of no use any more */
-  await fs(':commit',{writes:['key','door','look','ask'].map(c=>({delete:who_(c,id)}))}).catch(()=>{});await fs(':commit',{writes:[{delete:who_('seen',id)}]}).catch(()=>{})}
+  await fs(':commit',{writes:['key','door','look','ask'].map(c=>({delete:who_(c,id)}))}).catch(()=>{});await fs(':commit',{writes:['seen','want'].map(c=>({delete:who_(c,id)}))}).catch(()=>{})}
 /* the switch on a card. Only for the owner */
 const mayGive=(id,on,[l,i]=lineOf(on?'can':'not',id))=>fs(':commit',{writes:[l,{update:{name:who_('team',id),fields:{can:B_(on),l:i}},updateMask:{fieldPaths:['can','l']},currentDocument:{exists:true}}]});
 const newKey=id=>fs(':commit',{writes:[logLine('rst',id),...['key','door'].map(c=>({delete:who_(c,id)}))]});
