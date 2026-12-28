@@ -11,4 +11,4 @@ There is no password and no secret key in these files. Who may open what is deci
 - Every login, every wrong password, every client that someone opens or deletes and every change of the team is written in the table `log`. The portal can not change or delete those lines.
 - What a client enters is private. The team sees only name, email, age, client ID, when somebody joined and was last here, and how long the website was in use. The entries open only when the client has pressed "Share with support" in the last 7 days, and the database itself refuses everything else.
 - Fundora is for people of 18 and older.
-- The page Inbox holds the messages from the Help form, the waiting list and the form for companies. Only the team can read them.
+- The page Inbox holds the messages from the Help form and the waiting list. Only the team can read them.
