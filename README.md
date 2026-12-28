@@ -4,8 +4,10 @@ The page for the Fundora team. Clients use a different page: https://hellofundor
 
 There is no password and no secret key in these files. Who may open what is decided by the rules inside the database:
 
-- Two locks: a Google account whose email stands in the table `team`, and that person's own admin password. The database keeps only a fingerprint of the password.
-- A third lock, switched on by the owner on the page Security: a new 6-digit code for every login. It goes by email to the owner of Fundora only, works for 10 minutes and for one login, and allows 5 tries. The database keeps only a fingerprint of it, and it opens nothing before the right code is typed. If no email comes, the owner can switch it off in the Firebase console: table `team`, the line with the own email, `mc` to `false`.
+- Three locks: a Google account whose email stands in the table `team`, that person's own admin password, and one saved device (phone or computer). The database keeps only a fingerprint of the password and of the device.
+- The first login saves the device. Another one can not take its place by itself: the owner first lets the old one go on the page Security ("I change my device", or "Forget this device" for somebody on the team). The next login saves the new one.
+- The old device is lost or broken? The owner opens the database in the Firebase console, table `dev`, and deletes the line with that email. The next login saves the new device.
+- Someone new on the team starts without any page. The owner switches on, page by page, what each person may open: Clients, Inbox, Problems, Log. The database checks it as well.
 - Someone new has to ask for access. The owner approves and removes people, and so do the people the owner has chosen with the switch on the Team page. Nobody can remove the owner, and only the owner can choose people. The owner is marked by hand in the Firebase console, never from a website.
 - Only the owner can delete a client's data. The portal asks three times, and the last answer has to be typed.
 - Every login, every wrong password, every client that someone opens or deletes and every change of the team is written in the table `log`. The portal can not change or delete those lines.
