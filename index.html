@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-sNoze/MjuI1ynYNOpD/8gfy9mzR9EGfdIQme4AB/gdE='; style-src 'sha256-OO0BxSuN22BkGlik8zB9WcUJWkp8DoR+j0Ml+RC/2ZA='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://hellofundora2-oss.github.io/fundoraai/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-OTxDiEbbhT/pi7OOnAAVIa/4mjUSxcPwTSUMyQT6ac0='; style-src 'sha256-QM1pPxAY+XzaVTbGLymQj7yuzohcelwsKKR3CikiAGE='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://hellofundora2-oss.github.io/fundoraai/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="color-scheme" content="dark light">
-<meta name="fundora-admin-version" content="2026-12-28.2018">
+<meta name="fundora-admin-version" content="2026-12-28.2044">
 <title>Fundora admin</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI3MiAyNDQgNzMyIDczMiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48c3R5bGU+QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspeyNhe3N0b3AtY29sb3I6IzFjYzRiNH0jYntzdG9wLWNvbG9yOiMxNWFkOWZ9I2N7c3RvcC1jb2xvcjojMGY5NThhfX08L3N0eWxlPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMjg4IiB4Mj0iMCIgeTI9IjkzMCI+PHN0b3AgaWQ9ImEiIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzEyYTk5ZiIvPjxzdG9wIGlkPSJiIiBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzBkOTc4ZiIvPjxzdG9wIGlkPSJjIiBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwOTgxNzkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2cpIiBkPSJNMjg0IDcwNyAzOTYgNjA3VjkzMEgyODRaIE00MzggNTYyIDU1MCA0NjFWOTMwSDQzOFogTTU5MiAzOTAgNjk0IDI4OEg5OTFMOTIxIDQwMUg3MDRWNTIySDg4NEw4MTYgNjM0SDcwNFY5MzBINTkyWiIvPjwvc3ZnPg==">
 <script>if(window.top!==window.self)document.documentElement.style.display='none';try{if(localStorage.getItem('fdadm:theme')==='light')document.documentElement.dataset.fnd='light'}catch(e){}</script>
@@ -83,12 +83,12 @@ html.cov body>:not(#intro){filter:blur(22px)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 40px}.cols h3{margin-bottom:10px}.cols.art{margin-top:34px;align-items:start}.cols.art>section{margin-top:0}
 .br{display:grid;grid-template-columns:minmax(92px,38%) minmax(0,1fr) auto;gap:12px;align-items:center;padding:5px 0;font-size:15px}.br i{height:14px;background:var(--cell);border-radius:4px;overflow:hidden}.br i::before{content:"";display:block;height:100%;width:var(--w,0);background:var(--coral);border-radius:4px}.br b{min-width:2ch;text-align:right;font-weight:600}
 .wk{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;align-items:end}.wk div{display:grid;gap:5px;justify-items:center;font-size:13px;color:var(--soft)}.wk span{white-space:nowrap}.wk i{width:100%;max-width:58px;height:calc(var(--h,0)*1px + 2px);background:var(--coral);border-radius:4px 4px 0 0;transform-origin:bottom}.wk b{color:var(--ink);font-weight:600;min-height:20px}.wk.dd i{background:var(--amb)}
-@media(prefers-reduced-motion:no-preference){main.in .wk i{animation:gr .7s cubic-bezier(.2,.8,.2,1) .15s backwards}main.in .br i::before{animation:gw .7s cubic-bezier(.2,.8,.2,1) .15s backwards;transform-origin:left}}@keyframes gr{from{transform:scaleY(0)}}@keyframes gw{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:no-preference){main.in .wk i{animation:gr .35s cubic-bezier(.2,.8,.2,1) backwards}main.in .br i::before{animation:gw .35s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:left}}@keyframes gr{from{transform:scaleY(0)}}@keyframes gw{from{transform:scaleX(0)}}
 .river{display:block;width:100%;background:none}.river text{font:600 13px Inter,sans-serif;fill:var(--ink)}.river .s{font-weight:400;fill:var(--soft);font-size:12px}.river .bed{opacity:.3}
 .gau{display:grid;justify-items:start;gap:2px}.gau svg{width:min(250px,100%)}.gau p{color:var(--soft)}.gau b{font-size:30px;letter-spacing:-.02em;color:var(--ink)}
 .heat{display:grid;grid-template-columns:76px repeat(7,minmax(0,1fr));gap:5px;font-size:13px;color:var(--soft);align-items:center}.heat .d{text-align:center}.heat i{height:28px;border-radius:7px}
 .tow{overflow-x:auto;scrollbar-width:thin}.tow svg{display:block}.tow text{font:600 13px Inter,sans-serif;fill:var(--ink)}.tow .s{font-weight:400;fill:var(--soft)}.tow .fl{fill:var(--coral)}.tow .d{fill:var(--good)}.tow .wn{fill:var(--c-l)}.tow .bp{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:3 5}.tow .cr{fill:none;stroke:var(--c-fl);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-@media(prefers-reduced-motion:no-preference){.tow .dr{animation:drop .5s cubic-bezier(.3,1.3,.5,1) backwards;animation-delay:calc(var(--d)*1ms)}}@keyframes drop{from{transform:translateY(-54px);opacity:0}}
+@media(prefers-reduced-motion:no-preference){.tow .dr{animation:drop .3s cubic-bezier(.3,1.3,.5,1) backwards;animation-delay:calc(var(--d)*.4ms)}}@keyframes drop{from{transform:translateY(-54px);opacity:0}}
 .av{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;color:#fff;font-weight:700;font-size:16px}.av.b{width:58px;height:58px;font-size:25px}.who{display:flex;gap:12px;align-items:center}.who>div{min-width:0}.who.b{gap:16px}
 .new{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}.new a{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}.new b{display:block;overflow-wrap:anywhere}@media(hover:hover){.new a:hover{transform:translateY(-3px);border-color:var(--mint)}}
 /* problems */
@@ -193,7 +193,7 @@ html.wave::view-transition-old(root),html.wave::view-transition-new(root){animat
 <div id="toast" role="status" hidden></div>
 <script>'use strict';
 /* the project's public names. They open nothing by themselves: the lock inside the database decides who may read what */
-const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://hellofundora2-oss.github.io/fundora-admin/',site:'https://hellofundora2-oss.github.io/fundoraai/'},VER='2026-12-28.2018';
+const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://hellofundora2-oss.github.io/fundora-admin/',site:'https://hellofundora2-oss.github.io/fundoraai/'},VER='2026-12-28.2044';
 const $=i=>document.getElementById(i);
 /* every piece of this page is made of elements and plain text, so nothing that a client typed can ever run as code */
 function h(tag,o,...kids){
@@ -236,7 +236,7 @@ function bsVal(it,ym){
   let v=it.h[b||ms[0]];if(b)for(let i=ymDiff(b,ym);i>0;i--)v=Math.max(0,v*g+a);else for(let i=ymDiff(ym,ms[0]);i>0;i--)v=Math.max(0,(v-a)/g);return v}
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,TW={};let landAt=0;
 const stopTw=k=>{const o=TW[k];if(o){cancelAnimationFrame(o.r);clearTimeout(o.t);delete TW[k]}};
-function tw(k,to,cb,ms=1000){const o=TW[k]||(TW[k]={v:0});cancelAnimationFrame(o.r);clearTimeout(o.t);const from=o.v,end=()=>{cancelAnimationFrame(o.r);o.v=to;cb(to)};
+function tw(k,to,cb,ms=450){const o=TW[k]||(TW[k]={v:0});cancelAnimationFrame(o.r);clearTimeout(o.t);const from=o.v,end=()=>{cancelAnimationFrame(o.r);o.v=to;cb(to)};
   if(calm||document.hidden||from===to)return end();
   const t0=Math.max(performance.now(),landAt),f=n=>{const p=Math.min(1,Math.max(0,(n-t0)/ms));if(p>=1){clearTimeout(o.t);return end()}o.v=from+(to-from)*(1-Math.pow(1-p,3));cb(o.v);o.r=requestAnimationFrame(f)};
   cb(from);o.r=requestAnimationFrame(f);o.t=setTimeout(end,t0-performance.now()+ms+400)}
@@ -390,7 +390,7 @@ function river(v,G,inc,head){
   draw(v,`<clipPath id="${id}"><rect x="-2" y="-2" width="9999" height="9999"/></clipPath><g class="bed">${o}</g><g class="rv" clip-path="url(#${id})">${o}</g><rect x="0" y="${T(mid)}" width="${nw}" height="${T(all*a)}" rx="3" fill="var(--ink)"/>${lab}<text x="${nw+6}" y="${T(H/2-1)}">${cut(head,sm?12:22)}</text><text class="s" x="${nw+6}" y="${T(H/2+15)}">${inr(inc)}</text>`);
   v.setAttribute('role','img');v.setAttribute('aria-label',`${head} ${inr(inc)}: `+G.map(g=>g.n+' '+g.b.map(q=>q[0]+' '+inr(inc*q[1]/100)).join(', ')).join('. '))}
 /* the money runs from left to right over a pale copy of the river */
-function pour(v,ms=1500){
+function pour(v,ms=650){
   const q=v.querySelector('clipPath rect'),W=v.clientWidth,L=[...v.querySelectorAll('[data-x]')];if(calm||document.hidden||!q||!W)return;const t0=performance.now(),ez=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
   (function st(n){if(!q.isConnected)return;const p=Math.min(1,Math.max(0,(n-t0)/ms)),x=W*1.12*ez(p);q.setAttribute('width',p<1?x.toFixed(1):'9999');L.forEach(t=>t.style.opacity=p<1?Math.max(0,Math.min(1,(x-t.dataset.x)/(W*.1))).toFixed(2):'');if(p<1)v._p=requestAnimationFrame(st)})(t0)}
 const seen=(e,cb)=>{const io=new IntersectionObserver(l=>{if(l.some(x=>x.isIntersecting)){io.disconnect();cb()}},{threshold:.3});io.observe(e)};
@@ -439,9 +439,9 @@ function switchTheme(b){
   v.ready.then(()=>H.animate({clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},{duration:620,easing:'cubic-bezier(.4,0,.2,1)',pseudoElement:'::view-transition-new(root)'}),()=>{});const end=()=>H.classList.remove('wave');v.finished.then(end,end)}
 function confetti(){if(calm)return;$('conf')?.remove();const c=document.createElement('canvas');c.id='conf';c.width=innerWidth;c.height=innerHeight;document.body.append(c);const x=c.getContext('2d'),co=['#2ED3A8','#F4B544','#5DADE2','#FF7A83','#ffffff'],q=Array.from({length:110},(_,i)=>({x:innerWidth/2+(Math.random()-.5)*160,y:innerHeight*.45,vx:(Math.random()-.5)*15,vy:-6-Math.random()*11,a:Math.random()*6,c:co[i%5]})),t0=performance.now();
   (function f(n){const t=n-t0;if(t>1900||!c.isConnected)return c.remove();x.clearRect(0,0,c.width,c.height);x.globalAlpha=Math.max(0,Math.min(1,(1900-t)/600));q.forEach(o=>{o.x+=o.vx;o.y+=o.vy;o.vy+=.42;o.vx*=.985;o.a+=.18;x.save();x.translate(o.x,o.y);x.rotate(o.a);x.fillStyle=o.c;x.fillRect(-5,-3,10,6);x.restore()});requestAnimationFrame(f)})(t0)}
-/* ---------- one speed for every text ----------
+/* ---------- the soft movement of every text ----------
    Where a text should be hangs on the place where the page stands. It goes there softly, and never faster than the whole way in one and a half seconds. This is the same
-   for the big and for the small texts, on the way down and on the way up, on the welcome page, in the clients' portal and in the admin portal.
+   for the big and for the small texts, on the way down and on the way up. The pages of the two portals do the same movement, only quicker (FAST in pages.js).
    o.z is where it is, o.v how fast it moves */
 const glide=(o,to,dt)=>{dt=Math.min(50,dt)/2000;for(let i=0;i<2;i++){o.v=Math.max(-.67,Math.min(.67,(o.v||0)+(60*(to-o.z)-15.5*(o.v||0))*dt));o.z+=o.v*dt}if(Math.abs(to-o.z)<.002&&Math.abs(o.v)<.02){o.z=to;o.v=0}return o.z!==to};
 const gently=p=>{p=Math.min(1,Math.max(0,p));return p*p*(3-2*p)};
@@ -460,12 +460,12 @@ function snDraw(i){
   i.h.classList.toggle('snp',(i.m||[i]).some(o=>o.z<1))}
 /* where a heading should be: how much of its way it has come up from the lower edge, and how much of it is still below the top bar. The screen is h high,
    the bar ends at t, the page ends at end. A heading that can never go under the bar, because the page ends before, stays closed */
-const snIn=(top,h,end)=>(h*.98-top)/Math.max(30,Math.min(h*.34,end-top-h*.02-6)),snOut=(bot,own,h,t,end)=>bot-(end-h)>t?1:(bot-t)/(own+h*.06);
+const snIn=(top,h,end,a=.34)=>(h*.98-top)/Math.max(30,Math.min(h*a,end-top-h*.02-6)),snOut=(bot,own,h,t,end)=>bot-(end-h)>t?1:(bot-t)/(own+h*.06);
 /* ---------- a card or a line of text. z: 1 is out below, 0 is there, -1 is out above. x: how far it comes from the side. u: how far it goes up at the top: a line
    under a big heading only a little, so it never lies over the big words ---------- */
 function fvPut(m){const a=Math.abs(m.z),o=1-a*a*(3-2*a);m.y=m.z*(m.z<0?m.u:44);m.e.style.opacity=a?o.toFixed(3):'';m.e.style.transform=a?`translate3d(${((m.x||0)*a).toFixed(1)}px,${m.y.toFixed(1)}px,0)`:''}
 /* the same two questions for a card: how far is it still out below (a), and how far is it out above (b) */
-const fvIn=(top,h,end)=>1-(h*.98-top)/Math.max(30,Math.min(h*.34,end-top-h*.02-6)),fvOut=(bot,h,t)=>1-(bot-t)/(h*.1),fvTo=(a,b)=>a>0?Math.min(1,a):b>0?-Math.min(1,b):0;
+const fvIn=(top,h,end,a=.34)=>1-(h*.98-top)/Math.max(30,Math.min(h*a,end-top-h*.02-6)),fvOut=(bot,h,t)=>1-(bot-t)/(h*.1),fvTo=(a,b)=>a>0?Math.min(1,a):b>0?-Math.min(1,b):0;
 /* ---------- every page of the portal moves like the client site: s4/glide.js holds the speed, s4/pages.js the rules ----------
    Here stands only which parts move. The city stands still, and so do the windows in front of a page. PGN: a page was opened and its content is still on the way,
    PGK: which page is open. A page that is only drawn again, after a button or with new figures, does not move */
@@ -476,9 +476,12 @@ let PGN=false,PGK='';
 /* ---------- every page moves like the welcome page ----------
    The big title of a page stands wide apart and closes. Its cards and texts come in softly from below and go out softly under the top bar (glide.js). What stands on the first screen comes in when the page is opened. Everything further down hangs on the scrolling, so up is down played backwards.
    Nobody has to wait for it: every field and every button works from the first moment, a card in which somebody types stands still, and what is only drawn anew
-   (new figures, a new list) is simply there. There is only one speed in all of Fundora, that of the welcome page (glide.js). The owner wants it so: do not give
-   the portals a speed of their own. Only the way of a card is shorter here (FAR), so it is there sooner and a page stays readable while somebody scrolls fast. On paper and with motion switched off everything stands at its place */
-const FAR=.6;
+   (new figures, a new list) is simply there. On paper and with motion switched off everything stands at its place.
+   About the speed: on the welcome page the texts run with the hand that scrolls. Here a page is opened with one click and nothing scrolls, so the same movement
+   looked slow (28 Dec, the owner said it three times). It has to be over in less than half a second after the click: FAST is how many times quicker it is than on
+   the welcome page, FAR the way of a card, REACH the part of the screen a card comes up until it is complete while somebody scrolls. t_speed.py measures it */
+const FAR=.8,FAST=4,REACH=.16;
+const pgGo=(o,to,dt)=>{const all=Math.min(400,Math.max(1,dt))*FAST,n=Math.ceil(all/50);let r=false;for(let j=0;j<n;j++)r=glide(o,to,all/n);return r};
 const PGM={at:-1e9,L:new Map(),T:new Map(),q:0,n:0,s:0,off:calm},pgAsk=()=>{if(!PGM.off&&!PGM.q)PGM.q=requestAnimationFrame(pgStep)};
 const PGW=calm?null:new IntersectionObserver(pgAsk);
 if(!calm){addEventListener('scroll',pgAsk,{passive:true});addEventListener('resize',pgAsk);new ResizeObserver(pgAsk).observe(document.body);
@@ -498,12 +501,12 @@ function pgSync(){
   P.forEach(e=>{if(PGM.L.has(e))return;
     const r=e.getBoundingClientRect(),m={e,v:0,y:0,z:0,u:e.matches('p,.act')?10:44};e.classList.add('fv');
     /* on the first screen the upper parts have the shorter way, so they arrive one after the other */
-    if(!r.width||now)m.z=r.top>=h||!r.width?FAR:Math.min(FAR,.3+.16*Math.max(0,(r.top-t)/(h-t))+.04*r.left/innerWidth);else m.z=pgTo(m,r,h,t,end);
+    if(!r.width||now)m.z=r.top>=h||!r.width?FAR:Math.min(FAR,.5+.24*Math.max(0,(r.top-t)/(h-t))+.06*r.left/innerWidth);else m.z=pgTo(m,r,h,t,end);
     PGM.L.set(e,m);PGW.observe(e);if(m.z)fvPut(m)});
   Q.forEach(e=>{if(PGM.T.has(e))return;
-    const i={h:e,e,s:1.5,v:0,z:now?0:1,no:parseFloat(getComputedStyle(e).fontSize)<23.5||!!e.closest('.fv')};PGM.T.set(e,i);if(i.no)return;PGW.observe(e);if(!i.z){snCut(i);snDraw(i)}})}
+    const i={h:e,e,s:1.5,v:0,z:now?.25:1,no:parseFloat(getComputedStyle(e).fontSize)<23.5||!!e.closest('.fv')};PGM.T.set(e,i);if(i.no)return;PGW.observe(e);if(i.z<1){snCut(i);snDraw(i)}})}
 /* what stands on the first screen of a page is there without scrolling, however low it stands, and also however close it stands to the top bar */
-const pgTo=(m,r,h,t,end)=>{const top=r.top-m.y,bot=r.bottom-m.y;return top>=h?FAR:bot<=t?-FAR:Math.max(-FAR,Math.min(FAR,fvTo(top+scrollY<h*.98?0:fvIn(top,h,end),1-(bot-t)/Math.max(1,Math.min(h*.1,bot+scrollY-t)))))};
+const pgTo=(m,r,h,t,end)=>{const top=r.top-m.y,bot=r.bottom-m.y;return top>=h?FAR:bot<=t?-FAR:Math.max(-FAR,Math.min(FAR,fvTo(top+scrollY<h*.98?0:fvIn(top,h,end,REACH),1-(bot-t)/Math.max(1,Math.min(h*.1,bot+scrollY-t)))))};
 function pgStep(n){
   PGM.q=0;if(PGM.off||$('intro'))return;
   try{
@@ -512,11 +515,11 @@ function pgStep(n){
     A.forEach(([m,r])=>{if(!r.width)return;
       const was=m.z,to=m.e.contains(at)?0:pgTo(m,r,h,t,end),top=r.top-m.y;
       /* nobody can see it: at once */
-      if(top>=h||r.bottom-m.y<=t&&to<0){m.z=to;m.v=0}else if(glide(m,to,dt))go=true;
+      if(top>=h||r.bottom-m.y<=t&&to<0){m.z=to;m.v=0}else if(pgGo(m,to,dt))go=true;
       if(m.z!==was)fvPut(m)});
     B.forEach(([i,r])=>{if(r.width<2)return;
-      const was=i.z,out=r.top>=h||r.bottom<=t,to=out?0:Math.min(1,Math.max(0,Math.min(r.top+scrollY<h*.98?1:snIn(r.top,h,end),r.bottom-(end-h)>t?1:(r.bottom-t)/Math.max(1,Math.min(r.height+h*.06,r.bottom+scrollY-t)))));
-      if(out){i.z=i.v=0}else if(glide(i,to,dt))go=true;
+      const was=i.z,out=r.top>=h||r.bottom<=t,to=out?0:Math.min(1,Math.max(0,Math.min(r.top+scrollY<h*.98?1:snIn(r.top,h,end,REACH),r.bottom-(end-h)>t?1:(r.bottom-t)/Math.max(1,Math.min(r.height+h*.06,r.bottom+scrollY-t)))));
+      if(out){i.z=i.v=0}else if(pgGo(i,to,dt))go=true;
       if(i.z!==was){if(!i.w||i.w.some(x=>!x.isConnected))snCut(i);snDraw(i)}});
     if(go)PGM.q=requestAnimationFrame(pgStep);else PGM.n=0}
   catch(e){pgOff();throw e}}
@@ -612,7 +615,7 @@ setInterval(()=>{if(S&&S.open&&S.sn)fs(':commit',{writes:[seenW(true)]}).catch((
 /* both locks are open */
 async function enter(){
   if(S.mc){S.cok=true;$('lk3').classList.add('on');if(!S.look)try{const d=await fs('/look/'+mailP());S.look={d:intF(d,'d'),c:intF(d,'c')}}catch(e){if(e.code!=='NOT_FOUND')throw e;S.look={d:0,c:0}}}
-  S.open=true;used=Date.now();$('lk2').classList.add('on');$('sect').hidden=!S.own;lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});const you=S;await fs(':commit',{writes:[seenW(true,true)]}).then(()=>{you.sn=true},()=>{});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk(),loadTeam(),loadShare(),loadInbox()]);const me=S,w=calm?0:900-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
+  S.open=true;used=Date.now();$('lk2').classList.add('on');$('sect').hidden=!S.own;lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});const you=S;await fs(':commit',{writes:[seenW(true,true)]}).then(()=>{you.sn=true},()=>{});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk(),loadTeam(),loadShare(),loadInbox()]);const me=S,w=calm?0:300-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
   if(S!==me)return;$('login').hidden=true;$('app').hidden=false;$('bye').title='Logged in as '+S.em;sawLast();route();setTimeout(checks,800)}
 /* logging out shuts the door in the database too, takes everything off the page and out of the memory */
 function out(t){
@@ -902,7 +905,7 @@ addEventListener('hashchange',()=>{route();M.focus({preventScroll:true})});
 function redraw(){const p=location.hash.slice(1);if(p==='clients')rows();else if(p==='inbox')inRows();else if(p===''||p==='overview')ovFill()}
 const nums=(...l)=>h('div.nums',null,l.map(([a,b,c])=>h('div',null,h('span',null,a),h('b',null,b),c?h('span.sub',null,c):null)));
 /* a figure that counts up to its value */
-const up=(k,v,f)=>{const e=h('em');tw(k,v,x=>e.textContent=f(x),900);return e},cnt=x=>Math.round(x).toLocaleString('en-IN');
+const up=(k,v,f)=>{const e=h('em');tw(k,v,x=>e.textContent=f(x),450);return e},cnt=x=>Math.round(x).toLocaleString('en-IN');
 const bars=(l,f=String)=>{const mx=Math.max(1,...l.map(x=>x[1]));return h('div',null,l.map(([n,v])=>h('div.br',null,h('span',null,n),h('i',{css:{'--w':(v/mx*100).toFixed(1)+'%'},'aria-hidden':'true'}),h('b',null,f(v)))))};
 const go=c=>h('a',{href:'#c/'+c.id},c.name),week=t=>t>Date.now()-7*864e5,isToday=t=>days0(new Date(t))<=0,HUE=['#16A085','#2E86C1','#B7791F','#C2505A','#6F74C9','#2F855A'],av=(c,cl='')=>h('span.av'+cl,{'aria-hidden':'true',css:{background:HUE[parseInt(numOf(c.id).slice(-4),16)%HUE.length]}},([...c.name.trim()][0]||'?').toUpperCase(),here(c)&&!cl?h('i.on'):null);
 
