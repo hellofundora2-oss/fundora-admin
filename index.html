@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-OeWGeg3EDvB3A3goSp6Jh25WVsLMw3HM0RdadEDrA6c='; style-src 'sha256-v4Lhpii6vnJsmPtfHIIQm5UlX/xT1yKcp8WTX5aGLs4='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://hellofundora2-oss.github.io/fundoraai/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-nygINtSlBmZY587bUiNm6r9k8mJ/Ig+thWMKv8dnAKk='; style-src 'sha256-v4Lhpii6vnJsmPtfHIIQm5UlX/xT1yKcp8WTX5aGLs4='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://hellofundora2-oss.github.io/fundoraai/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="color-scheme" content="dark light">
-<meta name="fundora-admin-version" content="2026-12-28.0921">
+<meta name="fundora-admin-version" content="2026-12-28.0954">
 <title>Fundora admin</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI3MiAyNDQgNzMyIDczMiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48c3R5bGU+QG1lZGlhKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspeyNhe3N0b3AtY29sb3I6IzFjYzRiNH0jYntzdG9wLWNvbG9yOiMxNWFkOWZ9I2N7c3RvcC1jb2xvcjojMGY5NThhfX08L3N0eWxlPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMjg4IiB4Mj0iMCIgeTI9IjkzMCI+PHN0b3AgaWQ9ImEiIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzEyYTk5ZiIvPjxzdG9wIGlkPSJiIiBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzBkOTc4ZiIvPjxzdG9wIGlkPSJjIiBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwOTgxNzkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2cpIiBkPSJNMjg0IDcwNyAzOTYgNjA3VjkzMEgyODRaIE00MzggNTYyIDU1MCA0NjFWOTMwSDQzOFogTTU5MiAzOTAgNjk0IDI4OEg5OTFMOTIxIDQwMUg3MDRWNTIySDg4NEw4MTYgNjM0SDcwNFY5MzBINTkyWiIvPjwvc3ZnPg==">
 <script>if(window.top!==window.self)document.documentElement.style.display='none';try{if(localStorage.getItem('fdadm:theme')==='light')document.documentElement.dataset.fnd='light'}catch(e){}</script>
@@ -174,7 +174,7 @@ html.wave::view-transition-old(root),html.wave::view-transition-new(root){animat
 <div id="toast" role="status" hidden></div>
 <script>'use strict';
 /* the project's public names. They open nothing by themselves: the lock inside the database decides who may read what */
-const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://hellofundora2-oss.github.io/fundora-admin/',site:'https://hellofundora2-oss.github.io/fundoraai/'},VER='2026-12-28.0921';
+const FB={key:'AIzaSyCzzlyHu3duPl8eZgWSQHdmEBJa6y_pJJk',project:'fundoraai',client:'56243816808-89nfjb1j5rfv9f0lfqujr7jou6pn2p5v.apps.googleusercontent.com',home:'https://hellofundora2-oss.github.io/fundora-admin/',site:'https://hellofundora2-oss.github.io/fundoraai/'},VER='2026-12-28.0954';
 const $=i=>document.getElementById(i);
 /* every piece of this page is made of elements and plain text, so nothing that a client typed can ever run as code */
 function h(tag,o,...kids){
@@ -502,13 +502,17 @@ $('lg2').addEventListener('submit',async e=>{
   try{const k=await codeOf(w);if(nu)await setKey(k);await openDoor(k);if(S!==me)return;$('pw').value=$('pw2').value='';await enter()}
   catch(x){if(S===me){if(nu&&x.code==='PERMISSION_DENIED')step('pass','There is already a password for this email. Type that one.');else{$('pwb').textContent=nu?'Save and open the portal':'Open the portal';$('pw').select();$('lx').textContent=PWX(x)}}}
   finally{pwOn=false;$('pwb').disabled=false}});
+/* the own line in the table of logins: when it began, and every two minutes a sign of life */
+const seenW=(o,first)=>({update:{name:FN+'/seen/'+S.em.toLowerCase(),fields:{o:B_(o)}},...(first?{}:{updateMask:{fieldPaths:['o']}}),updateTransforms:[...(first?[{fieldPath:'s',setToServerValue:'REQUEST_TIME'}]:[]),{fieldPath:'u',setToServerValue:'REQUEST_TIME'}]});
+setInterval(()=>{if(S&&S.open&&S.sn)fs(':commit',{writes:[seenW(true)]}).catch(()=>{})},12e4);
 /* both locks are open */
 async function enter(){
-  S.open=true;used=Date.now();$('lk2').classList.add('on');lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk()]);const me=S,w=calm?0:900-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
+  S.open=true;used=Date.now();$('lk2').classList.add('on');lights(2);const t=performance.now();await fs(':commit',{writes:[logLine('in')]});const you=S;await fs(':commit',{writes:[seenW(true,true)]}).then(()=>{you.sn=true},()=>{});await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk(),loadTeam()]);const me=S,w=calm?0:900-(performance.now()-t);if(w>0)await new Promise(r=>setTimeout(r,w));
   if(S!==me)return;$('login').hidden=true;$('app').hidden=false;$('bye').title='Logged in as '+S.em;sawLast();route();setTimeout(checks,800)}
 /* logging out shuts the door in the database too, takes everything off the page and out of the memory */
 function out(t){
-  const me=S;S=null;tkP=null;if(me&&me.open)net(FS+':commit',{writes:[{update:{name:FN+'/door/'+me.em.toLowerCase(),fields:{a:I_(0),k:S_(''),n:I_(0)}},updateMask:{fieldPaths:['a','k','n']}}]},{tok:me.it,keep:true}).catch(()=>{});
+  const me=S,bye=me&&me.open?[...(me.sn?[seenW(false)]:[]),{update:{name:FN+'/door/'+me.em.toLowerCase(),fields:{a:I_(0),k:S_(''),n:I_(0)}},updateMask:{fieldPaths:['a','k','n']}}]:[],go_=w=>net(FS+':commit',{writes:w},{tok:me.it,keep:true});S=null;tkP=null;
+  if(bye.length)go_(bye).catch(()=>bye.length>1?go_(bye.slice(1)):0).catch(()=>{});
   wipe();$('m').replaceChildren();$('tip').hidden=true;history.replaceState(null,'',location.pathname);door(t||'You are logged out.')}
 $('bye').addEventListener('click',()=>out());
 for(const k of['pointerdown','keydown','wheel','touchmove'])addEventListener(k,()=>{if(S&&Date.now()-used>QUIET)out('You were logged out after 15 quiet minutes.');else used=Date.now()},{passive:true,capture:true});
@@ -621,10 +625,10 @@ function ownBug(e,w){
 let selfW=null;const SELF=()=>selfW=selfW||new Set([].concat(...[...document.scripts].map(s=>s.textContent.match(/[A-Za-z_$][\w$]*/g)||[])));
 addEventListener('error',e=>ownBug(e.error));addEventListener('unhandledrejection',e=>ownBug(e.reason));
 /* ---------- the clients ---------- */
-let C=new Map(),lastU='',LOG=[],KNOCK=[],TEAM=null,ASKS=[],OPEN=null,LEFT=[],Q={t:'',f:'all',s:'seen',n:50},full=true,readAt=0,PICK=null,LASTIN=null;
+let C=new Map(),lastU='',LOG=[],KNOCK=[],TEAM=null,SEEN=new Map(),ASKS=[],OPEN=null,LEFT=[],Q={t:'',f:'all',s:'seen',n:50},full=true,readAt=0,PICK=null,LASTIN=null;
 const UID=/^[A-Za-z0-9_-]{1,128}$/;
 /* everything that came from the database goes out of the memory */
-function wipe(){C.clear();LOG=[];KNOCK=[];TEAM=null;ASKS=[];OPEN=null;LEFT=[];lastU='';Q={t:'',f:'all',s:'seen',n:50};PICK=null;LASTIN=null;BN=[];DN=new Map();bugT='';CK=null;ckOn=false;for(const k in TW)delete TW[k]}
+function wipe(){C.clear();LOG=[];KNOCK=[];TEAM=null;SEEN=new Map();ASKS=[];OPEN=null;LEFT=[];lastU='';Q={t:'',f:'all',s:'seen',n:50};PICK=null;LASTIN=null;BN=[];DN=new Map();bugT='';CK=null;ckOn=false;for(const k in TW)delete TW[k]}
 /* the time on the website: seconds in total, and for each of the last days. The client's own page counts them */
 const timeOf=v=>isO(v)?{a:Math.max(0,nn(v.a,1e10)),d:Object.fromEntries(Object.entries(isO(v.d)?v.d:{}).filter(([k,x])=>DRE.test(k)&&nn(x)>0).slice(-60).map(([k,x])=>[k,Math.min(86400,Math.round(x))]))}:null;
 function client(d){
@@ -646,10 +650,20 @@ async function loadNew(){
   const r=await run('',{from:[{collectionId:'clients'}],where:{fieldFilter:{field:{fieldPath:'u'},op:'GREATER_THAN',value:{timestampValue:lastU}}},orderBy:[{field:{fieldPath:'u'},direction:'ASCENDING'}],limit:300}),nu=[];for(const d of r){const c=client(d);if(UID.test(c.id)){if(!C.has(c.id))nu.push(c);C.set(c.id,c);if(c.ut>lastU)lastU=c.ut}}readAt=Date.now();if(nu.length)hail(nu);return r.length}
 /* someone new: a window lights up */
 function hail(l){if(!S||document.hidden)return;confetti();toast(l.length===1?'New client: '+l[0].name:l.length+' new clients')}
-const poll=()=>Promise.all([loadNew(),newBugs(),S.may?newAsk():0]).then(([n,b])=>{if(!S)return;if(n)redraw();if(b){badge();pbDraw();if(!n)ovState()}});
+/* who is on the team, and when each of them logged in last. Only the owner and people the owner has chosen see the times */
+async function loadTeam(){
+  if(!S)return;const[t,s]=await Promise.all([run('',{from:[{collectionId:'team'}],limit:100}),S.may?run('',{from:[{collectionId:'seen'}],limit:100}).catch(()=>[]):[]]);if(!S)return;TEAM=t;SEEN=new Map(s.map(d=>[idOf(d),{s:T_(d,'s'),u:T_(d,'u'),o:d.fields?.o?.booleanValue===true}]))}
+const lastIn=id=>{const d=LOG.find(d=>F_(d,'x')==='in'&&F_(d,'w').toLowerCase()===id);return Math.max(d?T_(d):0,SEEN.get(id)?.s||0)};
+/* the exact time of the last login, and how long it was. For a login from before this was counted only the time is known */
+const exact=t=>{const d=new Date(t);return day(d,true)+', '+clock(d)},inNow=q=>!!q&&q.o&&q.u>S.at+performance.now()-S.p0-21e4,spanOf=id=>{const q=SEEN.get(id),t=lastIn(id);return !q||t-q.s>6e4?'':dur((q.u-q.s)/1000)};
+function teamLast(){
+  if(!S.may||!TEAM)return null;const L=TEAM.map(d=>{const id=idOf(d);return{id,n:F_(d,'name').slice(0,60)||id,own:d.fields?.own?.booleanValue===true,t:lastIn(id),q:SEEN.get(id)}}).sort((a,b)=>b.t-a.t);
+  return h('section',{id:'ov-in'},h('h2',null,'Team: last login'),table([['Who'],['Last login'],['Logged in for',1]],L.map(p=>h('tr',null,h('td',null,h('div.who',null,(()=>{const a=av({id:p.id,name:p.n});if(inNow(p.q))a.append(h('i.on'));return a})(),h('div',null,h('b',null,p.n),p.own?h('span.tag',null,' owner'):'',h('span.small',null,p.id)))),h('td',null,p.t?exact(p.t):'Not yet'),h('td.r',null,!p.t?'–':inNow(p.q)?[h('span.now',null,'Logged in now'),h('span.small',null,spanOf(p.id))]:spanOf(p.id)||'–'))),'.lin'),
+    L.length<2?h('p.small.gapt',null,'When you give someone access on the Team page, their last login shows up here.'):null)}
+const poll=()=>Promise.all([loadNew(),newBugs(),S.may?newAsk():0,S.may&&/^#?(overview|team)?$/.test(location.hash)?loadTeam():0]).then(([n,b])=>{if(!S)return;const e=$('ov-in');if(e)e.replaceWith(teamLast());if(n)redraw();if(b){badge();pbDraw();if(!n)ovState()}});
 /* on the pages of the clients twice a minute, so that the dots are right. Everywhere else once */
 let pN=0;setInterval(()=>{if(S&&S.open&&!document.hidden&&(++pN%2===0||/^#c/.test(location.hash)))poll().then(dots).catch(refused)},30000);setInterval(()=>{if(S&&S.open&&!document.hidden)dots()},10000);
-$('fresh').addEventListener('click',async()=>{if(!S)return;const b=$('fresh');b.disabled=true;b.classList.add('go');try{await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk()]);TEAM=null;OPEN=null;if(S){badge();await route();checks(true);toast('Up to date.')}}catch(e){if(S&&!await refused(e))toast(say(e))}b.disabled=false;b.classList.remove('go')});
+$('fresh').addEventListener('click',async()=>{if(!S)return;const b=$('fresh');b.disabled=true;b.classList.add('go');try{await Promise.all([loadAll(),loadLog(),loadBugs(),loadAsk(),loadTeam()]);OPEN=null;if(S){badge();await route();checks(true);toast('Up to date.')}}catch(e){if(S&&!await refused(e))toast(say(e))}b.disabled=false;b.classList.remove('go')});
 const young=c=>c.age<18,inc=c=>c.s&&c.s.i>0?c.s.i:0,spent=c=>c.s&&c.s.m===ymNow()?c.s.sm:0,net_=c=>c.s?c.s.ow-c.s.oe:0,place=c=>c.s&&c.s.ct||'';
 
 /* ---------- pages ---------- */
@@ -706,12 +720,12 @@ function warn(){
 let rvK='';
 function ovFill(){
   const box=$('ov');if(!box)return;const L=[...C.values()],n=new Date(),I=L.map(inc).filter(Boolean),of=f=>L.filter(f).length,towns=()=>{const G=placesOf().filter(g=>g.f),o=L.filter(c=>c.s).length-total(G.slice(0,4).map(g=>g.l.length));return[...G.slice(0,4).map(g=>[g.n,g.l.length]),['Other or not set',o]]};drawCity();
-  if(!L.length)return box.replaceChildren(h('p.none.box',null,'No clients yet. A client shows up here after their next visit to Fundora, once they have seen the new privacy note.'));
+  if(!L.length)return box.replaceChildren(teamLast()||'',h('p.none.box',null,'No clients yet. A client shows up here after their next visit to Fundora, once they have seen the new privacy note.'));
   const W=Array.from({length:12},(_,i)=>{const a=new Date(n.getFullYear(),n.getMonth(),n.getDate()-((n.getDay()+6)%7)-7*(11-i)),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+7);return[day(a,false),of(c=>c.at>=a&&c.at<b)]}),mx=Math.max(1,...W.map(x=>x[1])),sumI=total(I),avg=I.length?sumI/I.length:0,tw7=total(L.map(c=>timeIn(c,7))),on7=of(c=>timeIn(c,7)>0);
   /* the money of all clients together: from salary or pocket money to the places where they live */
   const grp=(k,n,c)=>{const l=L.filter(x=>x.s&&x.s.k===k&&inc(x)),m=new Map();for(const x of l){const p=x.s.ct||'No city yet';m.set(p,(m.get(p)||0)+inc(x))}const no=m.get('No city yet')||0;m.delete('No city yet');const a=[...m].sort((x,y)=>y[1]-x[1]),o=total(a.slice(4).map(x=>x[1]));return{n,c,b:[...a.slice(0,4),...(o?[['Other places',o]]:[]),...(no?[['No city yet',no]]:[])].map(([q,v])=>[q,v/sumI*100])}},G=I.length>1?[grp('s','Salary','#2E86C1'),grp('p','Pocket money','#F4B544')].filter(g=>g.b.length):[],rv=G.length?svgEl('svg',{class:'river'}):null;
   box.replaceChildren(nums(['Clients',up('ov1',L.length,cnt)],['Joined in the last 7 days',up('ov2',of(c=>week(c.at)),cnt)],['Used Fundora in the last 7 days',up('ov3',of(c=>week(c.u)),cnt)],['Time on the website, last 7 days',up('ov5',tw7,dur),on7?'about '+dur(tw7/on7)+' for each client':''],['Average money in, a month',I.length?up('ov4',avg,inr):'–']),
-    h('section',null,h('h2',null,'Joined, week by week'),h('div.wk',null,W.map(([d,v])=>h('div',null,h('b',null,v||''),h('i',{css:{'--h':(v/mx*120).toFixed(0)},'aria-hidden':'true'}),h('span',null,d))))),
+    teamLast(),h('section',null,h('h2',null,'Joined, week by week'),h('div.wk',null,W.map(([d,v])=>h('div',null,h('b',null,v||''),h('i',{css:{'--h':(v/mx*120).toFixed(0)},'aria-hidden':'true'}),h('span',null,d))))),
     rv?h('section',null,h('div.head',null,h('h2',null,'Money of all clients in a month'),h('p.soft',null,'From where it comes to where they live')),rv):null,
     h('section.cols',null,h('div',null,h('h3',null,'Money comes from'),bars([['Salary',of(c=>c.s&&c.s.k==='s')],['Pocket money',of(c=>c.s&&c.s.k==='p')],['Not set yet',of(c=>c.s&&!c.s.k)]])),h('div',null,h('h3',null,'They live in'),bars(towns())),h('div',null,h('h3',null,'Age'),bars([['13 to 17',of(c=>c.age<18)],['18 to 21',of(c=>c.age>17&&c.age<22)],['22 to 25',of(c=>c.age>21&&c.age<26)],['26 and older',of(c=>c.age>25)]]))),
     of(young)?h('p.small.more',null,`Money and city leave out ${many(of(young),'client')} under 18: their amounts are not shown here.`):'',
@@ -848,7 +862,7 @@ const refuse=id=>fs(':commit',{writes:[logLine('no',id),{update:{name:who_('ask'
 async function takeOut(id){
   const[l,i]=lineOf('del',id);await fs(':commit',{writes:[l,{update:{name:who_('gone',id),fields:{l:i}},updateTransforms:[now_]},{delete:who_('team',id)}]});
   /* now they are out. Their password and the rest are of no use any more */
-  await fs(':commit',{writes:['key','door','look','ask'].map(c=>({delete:who_(c,id)}))}).catch(()=>{})}
+  await fs(':commit',{writes:['key','door','look','ask'].map(c=>({delete:who_(c,id)}))}).catch(()=>{});await fs(':commit',{writes:[{delete:who_('seen',id)}]}).catch(()=>{})}
 /* the switch on a card. Only for the owner */
 const mayGive=(id,on,[l,i]=lineOf(on?'can':'not',id))=>fs(':commit',{writes:[l,{update:{name:who_('team',id),fields:{can:B_(on),l:i}},updateMask:{fieldPaths:['can','l']},currentDocument:{exists:true}}]});
 const newKey=id=>fs(':commit',{writes:[logLine('rst',id),...['key','door'].map(c=>({delete:who_(c,id)}))]});
@@ -861,18 +875,18 @@ async function act(b,f,t){
 function sure(b,q,yes,f,t){
   const a=b.closest('.act'),old=[...a.childNodes],no=h('button.btn',{type:'button',on:{click:()=>{a.replaceChildren(...old);b.focus()}}},'No'),y=h('button.btn.no',{type:'button',on:{click:e=>act(e.currentTarget,f,t)}},yes);a.replaceChildren(h('p.small',null,q),y,no);no.focus()}
 async function teamPage(me){
-  const[tm]=await Promise.all([TEAM||run('',{from:[{collectionId:'team'}],limit:100}),LOG.length?0:loadLog(),loadAsk()]);if(!S||me!==turn)return;TEAM=tm;const mine=S.em.toLowerCase(),ownL=tm.find(d=>idOf(d)===mine),yes=(d,k)=>d?.fields?.[k]?.booleanValue===true;if(ownL){S.own=yes(ownL,'own');S.may=S.own||yes(ownL,'can');askBadge()}const con='https://console.firebase.google.com/project/'+FB.project+'/firestore';
+  await Promise.all([loadTeam(),LOG.length?0:loadLog(),loadAsk()]);if(!S||me!==turn)return;const tm=TEAM,mine=S.em.toLowerCase(),ownL=tm.find(d=>idOf(d)===mine),yes=(d,k)=>d?.fields?.[k]?.booleanValue===true;if(ownL){S.own=yes(ownL,'own');S.may=S.own||yes(ownL,'can');askBadge()}const con='https://console.firebase.google.com/project/'+FB.project+'/firestore';
   const fld=(i,l,o)=>h('div',null,h('label',{for:i},l),h('input',{id:i,type:'password',autocomplete:'one-time-code',autocapitalize:'none',autocorrect:'off',spellcheck:'false',maxlength:128,...o}));
   const er=h('p.err',{role:'alert'}),hint=h('p.small',{'aria-live':'polite'},'10 characters or more. Three words and a number work well.'),btn=h('button.btn.go',{type:'submit'},'Save the new password');
   const form=h('form.npw',{novalidate:true,on:{submit:async e=>{
     e.preventDefault();if(btn.disabled||!S)return;const[a,b,c]=['np0','np1','np2'].map(i=>$(i).value),no=(t,i)=>{er.textContent=t;$(i).focus()};er.textContent='';if(!a)return no('Type your old password first.','np0');const q=pwBad(b);if(q)return no(q,'np1');if(b!==c)return no('The two new passwords are not the same.','np2');if(a===b)return no('That is the old one. Choose another.','np1');
     btn.disabled=true;btn.textContent='One moment…';const who=S;try{await openDoor(await codeOf(a));const k=await codeOf(b);await setKey(k);await openDoor(k);LOG=[];if(S===who){form.reset();hint.textContent='';toast('Your new admin password is saved.')}}
     catch(x){if(S===who){if(x.code==='WRONG'||x.code==='WAIT')out(x.code==='WAIT'?PWX(x):'That was not your old password, so we logged you out.');else er.textContent=say(x)}}btn.disabled=false;btn.textContent='Save the new password'},input:e=>{er.textContent='';if(e.target.id==='np1')hint.textContent=pwBad(e.target.value)||pwInfo(e.target.value,S.em,'').t}}},fld('np0','Your old password'),h('div',null,fld('np1','New password'),hint),fld('np2','New password once more'),er,btn);
-  const bt=(t,f,c='')=>h('button.btn'+c,{type:'button',on:{click:e=>f(e.currentTarget)}},t),lastIn=id=>{const d=LOG.find(d=>F_(d,'x')==='in'&&F_(d,'w').toLowerCase()===id);return d?T_(d):0};
+  const bt=(t,f,c='')=>h('button.btn'+c,{type:'button',on:{click:e=>f(e.currentTarget)}},t);
   const asks=ASKS.map(a=>h('li.tm',null,av({id:a.id,name:a.n}),h('div',null,h('b',null,a.n),h('span.em',null,a.id),h('span.small',null,'Asked '+ago(a.t))),S.may?h('div.act',null,bt('Approve',b=>act(b,()=>letIn(a.id,a.n,true),a.n+' can log in now and gets an email.'),'.go'),bt('Refuse',b=>act(b,()=>refuse(a.id),'Refused. '+a.n+' can not log in.'))):null));
   const nameOf=m=>{const d=TEAM.find(d=>idOf(d)===m);return d&&F_(d,'name').slice(0,60)||m};
   const row=d=>{const id=idOf(d),own=yes(d,'own'),can=!own&&yes(d,'can'),n=F_(d,'name').slice(0,60)||id,t=lastIn(id),by=F_(d,'by');
-    return h('li.tm',null,av({id,name:n}),h('div',null,h('b',null,n,own||can||id===mine?h('span.tag',null,' '+[own?'owner':'',can?'gives access':'',id===mine?'you':''].filter(Boolean).join(', ')):''),h('span.em',null,id),h('span.small',null,(t?'Last login: '+ago(t)+'.':'No login lately.')+(by&&!own?' Let in by '+(by===mine?'you':nameOf(by))+'.':''))),
+    return h('li.tm',null,av({id,name:n}),h('div',null,h('b',null,n,own||can||id===mine?h('span.tag',null,' '+[own?'owner':'',can?'gives access':'',id===mine?'you':''].filter(Boolean).join(', ')):''),h('span.em',null,id),h('span.small',null,(t?'Last login: '+(S.may?exact(t)+(inNow(SEEN.get(id))?', logged in now':spanOf(id)?', for '+spanOf(id):''):ago(t))+'.':S.may?'No login yet.':'No login lately.')+(by&&!own?' Let in by '+(by===mine?'you':nameOf(by))+'.':''))),
       S.may&&!own&&id!==mine&&(S.own||!can)?h('div.act',null,S.own?bt('Reset password',b=>sure(b,'At the next login '+n+' chooses a new admin password.','Yes, reset it',()=>newKey(id),n+' can now choose a new admin password.')):null,bt('Remove access',b=>sure(b,n+' is logged out at once and can not come in again.','Yes, remove',()=>takeOut(id),n+' has no access any more.'),'.no')):null,
       S.own&&!own?h('div.act.swr',null,h('button.swt',{type:'button',role:'switch','aria-checked':String(can),on:{click:e=>{const b=e.currentTarget;if(can)act(b,()=>mayGive(id,false),n+' can not give or take access any more.');else sure(b,n+' can then let people in and remove them. Only you can remove '+n+'.','Yes, allow it',()=>mayGive(id,true),n+' can now give and take access.')}}},h('i',{'aria-hidden':'true'}),'Can give and take access')):null)};
   const ae=h('p.err',{role:'alert'}),add=h('form.npw',{novalidate:true,on:{input:()=>ae.textContent='',submit:e=>{e.preventDefault();const m=$('ad-m').value.trim().toLowerCase(),n=$('ad-n').value.replace(/[<>]/g,'').replace(/\s+/g,' ').trim(),no=(t,i)=>{ae.textContent=t;$(i).focus()};if(!MAILOK.test(m))return no('Write the full Google email, like name@gmail.com.','ad-m');if(!n)return no('Write the name.','ad-n');if(TEAM.some(d=>idOf(d)===m))return no('This person already has access.','ad-m');act(e.submitter||add.querySelector('button'),()=>letIn(m,n,false),n+' can log in now and gets an email.')}}},
