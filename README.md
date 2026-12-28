@@ -9,4 +9,6 @@ There is no password and no secret key in these files. Who may open what is deci
 - Someone new has to ask for access. The owner approves and removes people, and so do the people the owner has chosen with the switch on the Team page. Nobody can remove the owner, and only the owner can choose people. The owner is marked by hand in the Firebase console, never from a website.
 - Only the owner can delete a client's data. The portal asks three times, and the last answer has to be typed.
 - Every login, every wrong password, every client that someone opens or deletes and every change of the team is written in the table `log`. The portal can not change or delete those lines.
-- Clients under 18 show only their name, email and age. Their time on the website is not counted.
+- What a client enters is private. The team sees only name, email, age, client ID, when somebody joined and was last here, and how long the website was in use. The entries open only when the client has pressed "Share with support" in the last 7 days, and the database itself refuses everything else.
+- Fundora is for people of 18 and older.
+- The page Inbox holds the messages from the Help form, the waiting list and the form for companies. Only the team can read them.
