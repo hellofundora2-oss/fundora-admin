@@ -1,18 +1,49 @@
 {
- "v": "2026-12-28.1202",
- "files": [
-  {
-   "name": "index.html",
-   "size": 224787,
-   "sha": "d540f9ed6d15d4ca1982db1995ba17a7aaab86c7e3b1c5b06c719363fba0e269",
-   "type": "text/html; charset=utf-8"
+ "v": "2026-12-30.1311",
+ "pages": [
+  "clients",
+  "clients/calculator",
+  "clients/client",
+  "inbox",
+  "log",
+  "login",
+  "mylogin",
+  "news",
+  "overview",
+  "problems",
+  "security",
+  "settings",
+  "tasks",
+  "team"
+ ],
+ "base": {
+  "X-Frame-Options": "DENY",
+  "X-Content-Type-Options": "nosniff",
+  "X-Permitted-Cross-Domain-Policies": "none",
+  "Referrer-Policy": "no-referrer",
+  "Permissions-Policy": "accelerometer=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), display-capture=(), encrypted-media=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Cross-Origin-Opener-Policy": "same-origin",
+  "Cross-Origin-Resource-Policy": "same-origin",
+  "Cache-Control": "no-cache"
+ },
+ "files": {
+  "index.html": {
+   "size": 381780,
+   "sha": "e3864b5021837ad1342effd749fab0535b20f44b7edd6f8aee78159847a0baca",
+   "type": "text/html; charset=utf-8",
+   "head": {
+    "Content-Security-Policy": "default-src 'none'; script-src 'sha256-avxRKWtgQF3B8F5WYkKGVLTm5biJiilbCdLXUD8k4VU=' 'sha256-ldc8heS+0ZgcUy/GalBWOroGL68p+ikmR+cFq6rcxNE='; style-src 'sha256-OYGVW359WnJAlc67k5Hbjez+J1RDfAR6ndE9mwjrL7c='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://my.fundora-app.workers.dev/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'; frame-ancestors 'none'; upgrade-insecure-requests",
+    "X-Robots-Tag": "noindex, nofollow, noarchive"
+   }
   },
-  {
-   "name": "robots.txt",
+  "robots.txt": {
    "size": 26,
    "sha": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
-   "type": "text/plain; charset=utf-8"
+   "type": "text/plain; charset=utf-8",
+   "head": {
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'"
+   }
   }
- ],
- "headers": "/\n  Content-Security-Policy: default-src 'none'; script-src 'sha256-rFfEiVlnLeehG9HZoUNtQfAQJTgYAwJBGkJZKYyanTY=' 'sha256-HCJm1J4xQshEoHh7dB0nNeo++wKS2jjtLJu5a85z7/o='; style-src 'sha256-i2H84Nxn9IzDGmdmMYsCSExI/HyD+z+HeixYOwvPLdk='; font-src data:; img-src data:; connect-src https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp https://identitytoolkit.googleapis.com/v1/accounts:delete https://identitytoolkit.googleapis.com/v1/projects https://securetoken.googleapis.com/v1/token https://firestore.googleapis.com/v1/projects/fundoraai/ https://my.fundora-app.workers.dev/; form-action 'none'; base-uri 'none'; trusted-types 'none'; require-trusted-types-for 'script'; frame-ancestors 'none'; upgrade-insecure-requests\n  X-Frame-Options: DENY\n  X-Content-Type-Options: nosniff\n  X-Permitted-Cross-Domain-Policies: none\n  Referrer-Policy: no-referrer\n  Permissions-Policy: accelerometer=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), display-capture=(), encrypted-media=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin\n  Cross-Origin-Resource-Policy: same-origin\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex, nofollow, noarchive\n/robots.txt\n  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'\n  X-Frame-Options: DENY\n  X-Content-Type-Options: nosniff\n  X-Permitted-Cross-Domain-Policies: none\n  Referrer-Policy: no-referrer\n  Permissions-Policy: accelerometer=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), display-capture=(), encrypted-media=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin\n  Cross-Origin-Resource-Policy: same-origin\n  Cache-Control: no-cache\n"
+ }
 }
