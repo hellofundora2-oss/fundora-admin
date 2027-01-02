@@ -1,5 +1,5 @@
 {
- "v": "2027-01-02.1857",
+ "v": "2027-01-02.1903",
  "pages": [
   "clients",
   "clients/calculator",
@@ -49,11 +49,11 @@
    }
   },
   "family.html": {
-   "size": 181613,
-   "sha": "51764c029e52b4d38613842061e08140d4ddc65b80bd0f9ae3e802d6bd19df28",
+   "size": 182946,
+   "sha": "d5f3c51af874c96373a56de853b667009f189365a3b224bc243c5902e63f3d61",
    "type": "text/html; charset=utf-8",
    "head": {
-    "Content-Security-Policy": "default-src 'none'; script-src 'sha256-Pql7ADijqoY26b6DpwVbwZqqeIyV/xQjFVucWPPfAdE=' 'sha256-l5Uj7NBLIEKJdlK2tWardimzJeK7erbChvFZOmBXkFk=' 'sha256-0QETp387vYMm3tCONWqFyFeJtQdutdAvfx8K4e5wVVQ=' 'sha256-xNL4UWMwOHPtCvuiIANPxWAokaluOmcNpoEHGHf0zyI=' 'sha256-3BI65FyfF4LmBb4rXNyZK2qQD8Soe0KHxptni6d+SEQ=' 'sha256-HFrQbQ8gbxlF/LOXRdxEQMtpcLvG6Hm5g5+qogIfkE0=' 'sha256-HNIbMlv3YFv5qsyWB2Ksfhfgw96hTzSHddNzn0aDjas='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src https://raw.githubusercontent.com/hellofundora2-oss/fundoraai/live/rates.json; form-action 'none'; base-uri 'none'; frame-ancestors 'self'; upgrade-insecure-requests",
+    "Content-Security-Policy": "default-src 'none'; script-src 'sha256-Pql7ADijqoY26b6DpwVbwZqqeIyV/xQjFVucWPPfAdE=' 'sha256-l5Uj7NBLIEKJdlK2tWardimzJeK7erbChvFZOmBXkFk=' 'sha256-0QETp387vYMm3tCONWqFyFeJtQdutdAvfx8K4e5wVVQ=' 'sha256-xNL4UWMwOHPtCvuiIANPxWAokaluOmcNpoEHGHf0zyI=' 'sha256-3BI65FyfF4LmBb4rXNyZK2qQD8Soe0KHxptni6d+SEQ=' 'sha256-WiEvoxA0ZeVElxfM2KIglVWLweWHshYZ/E3fp5qd+PU=' 'sha256-HNIbMlv3YFv5qsyWB2Ksfhfgw96hTzSHddNzn0aDjas='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src https://raw.githubusercontent.com/hellofundora2-oss/fundoraai/live/rates.json; form-action 'none'; base-uri 'none'; frame-ancestors 'self'; upgrade-insecure-requests",
     "X-Robots-Tag": "noindex, nofollow, noarchive",
     "X-Frame-Options": "SAMEORIGIN"
    }
